@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-11-28T10:10:04+00:00",
+ "updated_at": "2026-11-28T18:48:55+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "weather",
-   "headline": "Hundreds of thousands still without power after severe Thanksgiving weather",
-   "question": "What steps should utilities take to improve grid resilience during extreme weather events?",
-   "source": "Google News"
+   "category": "world",
+   "headline": "Argentina's attempt to halt Falklands oil drilling rejected",
+   "question": "Should Argentina's concerns about Falklands oil drilling be given more weight in international policy?",
+   "source": "BBC News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "Premier League's ultimate free‑kick specialists ranked",
-   "question": "Should free‑kick ability be a major factor in evaluating a player's overall value?",
+   "headline": "All Blacks defeat England in rainy Twickenham match",
+   "question": "Will the All Blacks' victory signal a shift in England's rugby strategy?",
    "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Wilshere and Ramsey: Arsenal legends on parallel managerial journeys",
-   "question": "Can former top players succeed as managers without prior coaching experience?",
+   "headline": "Wales beats Japan to win Nations Championship match",
+   "question": "How significant is Wales' win for the development of rugby in emerging nations?",
    "source": "BBC Sport"
   },
   {
    "id": "t3",
    "category": "tech",
-   "headline": "Asia places massive AI bet on Nvidia: implications for the region",
-   "question": "Will heavy investment in Nvidia AI chips give Asian tech firms a sustainable competitive edge?",
+   "headline": "Asia's major AI investment in Nvidia raises questions about impact",
+   "question": "What are the potential economic and ethical implications of Asia's heavy AI investment in Nvidia?",
    "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "tech",
-   "headline": "EA introduces AI‑generated John Motson commentary in FC 27",
-   "question": "Does AI‑generated sports commentary enhance or diminish the gaming experience for fans?",
+   "category": "science",
+   "headline": "Satellite data reveals rapid sinking of several African coastal cities",
+   "question": "What measures should be taken to address the sinking of African coastal cities?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "science",
-   "headline": "Satellite data reveals rapid sinking rates of several African coastal cities",
-   "question": "What policies are most effective to address the accelerating subsidence of African coastal cities?",
+   "category": "health",
+   "headline": "Factors driving the recent surge in severe flu cases examined",
+   "question": "Are current flu vaccination strategies sufficient to curb the surge in severe cases?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "science",
-   "headline": "Floating nature islands installed in Glasgow parks as lasting Games legacy",
-   "question": "Can artificial floating habitats meaningfully contribute to urban biodiversity?",
+   "category": "business",
+   "headline": "Average UK mortgage payments expected to rise by £100 next month",
+   "question": "Will the projected mortgage payment increase affect housing affordability in the UK?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "health",
-   "headline": "Should I get a flu vaccine now?",
-   "question": "Is it still beneficial to receive a flu shot later in the season for most people?",
-   "source": "BBC News"
+   "category": "trending",
+   "headline": "Tua Tagovailoa's future plans spark debate among fans",
+   "question": "Should Tua Tagovailoa stay with his current team or seek new opportunities?",
+   "source": "Google Trends"
   },
   {
    "id": "t8",
-   "category": "business",
-   "headline": "Average monthly mortgage payments set to rise by £100 for millions",
-   "question": "How will the projected mortgage payment increase affect home‑ownership rates in the UK?",
+   "category": "tech",
+   "headline": "EA introduces AI-generated commentator John Motson in FIFA 27",
+   "question": "Does using AI-generated commentary enhance the gaming experience or diminish authenticity?",
    "source": "BBC News"
   },
   {
    "id": "t9",
-   "category": "trending",
-   "headline": "NVDA stock sees peak decline: analysis of performance trends",
-   "question": "Is the recent drop in Nvidia's stock price a temporary correction or a sign of longer‑term market shift?",
-   "source": "Google Trends"
+   "category": "weather",
+   "headline": "Southern California warned of incoming storms by weather officials",
+   "question": "How should residents prepare for the forecasted storms in Southern California?",
+   "source": "Google News"
   }
  ]
 }
