@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261129-2204",
+   "started_at": "2026-11-29T22:04:08+00:00",
+   "question_en": "Should traditional hand‑written software development be replaced by AI‑generated and low‑code solutions?"
+  },
+  {
    "id": "20261129-1138",
    "started_at": "2026-11-29T11:38:42+00:00",
    "question_en": "Should AI developers prioritize low‑precision integer formats such as INT8 over high‑precision floating‑point formats for model training and inference to maximize efficiency?"
