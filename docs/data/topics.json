@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-11-29T00:25:44+00:00",
+ "updated_at": "2026-11-29T08:35:51+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "world",
-   "headline": "Argentina's bid to stop Falklands oil drilling rejected",
-   "question": "Should Argentina pursue further diplomatic or legal avenues to protect the Falklands' environment?",
-   "source": "BBC News"
+   "category": "weather",
+   "headline": "Severe storm forecast for Southern California threatens flash flooding",
+   "question": "How should local authorities balance emergency preparedness with public disruption during severe storms?",
+   "source": "Google News"
   },
   {
    "id": "t1",
-   "category": "tech",
-   "headline": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-   "question": "Do such high-profile tech lawsuits ultimately benefit innovation or hinder competition?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Arsenal and Manchester City set to clash in Premier League title decider",
+   "question": "Should the Premier League consider alternative formats to determine the champion in close title races?",
+   "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
-   "question": "Can Pochettino realistically turn Manchester United's defense around this season?",
+   "headline": "Liverpool aim to regain confidence ahead of Derby day with Iraola",
+   "question": "Can a single match reignite Liverpool's season momentum, or are deeper changes needed?",
    "source": "BBC Sport"
   },
   {
    "id": "t3",
-   "category": "sports",
-   "headline": "New Zealand produce fine display to dispatch sloppy England",
-   "question": "What does New Zealand's performance indicate about the current balance of power in international rugby?",
-   "source": "BBC Sport"
+   "category": "world",
+   "headline": "Argentina's request to halt oil drilling near the Falklands rejected",
+   "question": "What are the environmental and geopolitical implications of continuing oil drilling near the Falklands?",
+   "source": "BBC News"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "Asia made a big AI bet on Nvidia. What happens now?",
-   "question": "Will Asia's investment in Nvidia-driven AI infrastructure close the global technology gap?",
+   "headline": "OpenAI files lawsuit against Apple alleging trade secret theft",
+   "question": "Do lawsuits over trade secrets effectively protect innovation in the tech industry?",
    "source": "BBC News"
   },
   {
    "id": "t5",
    "category": "science",
-   "headline": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
-   "question": "How should communities respond to ensure long-term water safety after industrial accidents?",
+   "headline": "Satellite analysis reveals rapid sinking rates in several African cities",
+   "question": "What strategies should be prioritized to address the rapid sinking of African coastal cities?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "weather",
-   "headline": "Severe Thanksgiving storms leave roads flooded and trees fallen",
-   "question": "What measures can cities implement to better prepare for sudden severe weather events?",
+   "category": "health",
+   "headline": "Experts investigate causes behind recent surge in severe flu cases",
+   "question": "Are current flu vaccination strategies sufficient to curb the rise in severe cases?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "health",
-   "headline": "Should I get a flu vaccine now?",
-   "question": "Is getting a flu vaccine this season advisable for most people despite varying strain predictions?",
+   "category": "business",
+   "headline": "Mortgage payments expected to increase by £100 for millions of borrowers",
+   "question": "Will the projected rise in mortgage payments significantly affect housing affordability?",
    "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "business",
-   "headline": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
-   "question": "What regulatory changes are needed to prevent large-scale financial scams targeting consumers?",
-   "source": "BBC News"
+   "category": "trending",
+   "headline": "El Niño phenomenon draws global attention as it intensifies",
+   "question": "How might the strengthening of El Niño impact global weather patterns and economies?",
+   "source": "Google Trends"
   },
   {
    "id": "t9",
-   "category": "trending",
-   "headline": "katy perry",
-   "question": "How has Katy Perry's recent musical direction impacted her relevance in today's pop landscape?",
-   "source": "Google Trends"
+   "category": "world",
+   "headline": "Google stops construction of Belgian AI data centre over legal concerns",
+   "question": "Is halting AI data centre construction a necessary precaution for regulatory compliance?",
+   "source": "BBC News"
   }
  ]
 }
