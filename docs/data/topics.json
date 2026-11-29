@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-11-29T17:39:20+00:00",
+ "updated_at": "2026-11-29T23:57:12+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Powerful storm threatens Southern California with flooding next week",
-   "question": "How should local authorities balance emergency preparedness with minimizing economic disruption?",
+   "headline": "Los Angeles faces rare, life‑threatening flood threat this week",
+   "question": "What measures should local authorities prioritize to mitigate flood risks in Los Angeles?",
    "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "Crocombe's fast bowling clinches series win for his team",
-   "question": "Does relying on a single bowler's performance risk team dynamics in future matches?",
+   "headline": "Man City upset after controversial draw with Arsenal",
+   "question": "Should football governing bodies introduce clearer rules to address controversial on‑field incidents?",
    "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Scotland suffers heavy defeat to Argentina in Nations Championship",
-   "question": "What strategic changes should Scotland implement to improve their international performance?",
+   "headline": "France defeats Springboks to claim Nations Championship title",
+   "question": "How will France's victory influence the future development of rugby in the nation?",
    "source": "BBC Sport"
   },
   {
    "id": "t3",
    "category": "world",
-   "headline": "Switzerland votes to relax its strict arms export regulations",
-   "question": "Will easing arms export rules enhance Switzerland's economy without compromising its neutrality?",
+   "headline": "Switzerland votes to relax strict arms export regulations",
+   "question": "Will easing arms export rules affect Switzerland's reputation for neutrality?",
    "source": "BBC News"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "OpenAI files counter‑suit against Apple over alleged trade‑secret theft",
-   "question": "How might this legal battle shape future collaborations between AI firms and hardware manufacturers?",
+   "headline": "OpenAI files counter‑lawsuit against Apple over alleged trade‑secret theft",
+   "question": "What are the broader implications of AI firms suing tech giants over IP disputes?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "science",
-   "headline": "Satellite data reveals rapid sinking of several African coastal cities",
-   "question": "What immediate actions should governments take to mitigate the impacts of urban subsidence?",
+   "category": "tech",
+   "headline": "Asian governments place large AI bets on Nvidia; future implications uncertain",
+   "question": "Can heavy reliance on Nvidia's AI technology benefit or jeopardize Asian economies?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "health",
-   "headline": "Experts discuss timing and benefits of the seasonal flu vaccine",
-   "question": "Is it still worthwhile to get a flu shot later in the season for those who missed early vaccination?",
+   "category": "science",
+   "headline": "Satellite data reveals rapid sinking rates in several African cities",
+   "question": "What policies are needed to address the sinking of African coastal cities?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "business",
-   "headline": "Inside the large‑scale rogue trader scams targeting consumers",
-   "question": "What regulatory reforms could most effectively prevent such widespread financial fraud?",
+   "category": "health",
+   "headline": "Investigating causes behind recent surge in severe flu cases",
+   "question": "Are current vaccination strategies sufficient to combat the rising severe flu cases?",
    "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "trending",
-   "headline": "Erling Haaland tops global search trends this week",
-   "question": "Does Haaland's rising popularity reflect a shift in fan interest toward individual star players over team dynamics?",
-   "source": "Google Trends"
+   "category": "business",
+   "headline": "Harsh European winter expected to push energy prices higher",
+   "question": "How might higher energy prices impact households and businesses across Europe?",
+   "source": "BBC News"
   },
   {
    "id": "t9",
-   "category": "business",
-   "headline": "Harsh European winter expected to push energy prices even higher",
-   "question": "Should governments intervene in energy markets to protect consumers during extreme weather spikes?",
-   "source": "BBC News"
+   "category": "trending",
+   "headline": "New documentary on Princess Kate draws public interest",
+   "question": "Will the Princess Kate documentary shape public perceptions of the royal family?",
+   "source": "Google Trends"
   }
  ]
 }
