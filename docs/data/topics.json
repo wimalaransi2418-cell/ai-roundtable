@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-11-29T08:35:51+00:00",
+ "updated_at": "2026-11-29T17:39:20+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Severe storm forecast for Southern California threatens flash flooding",
-   "question": "How should local authorities balance emergency preparedness with public disruption during severe storms?",
+   "headline": "Powerful storm threatens Southern California with flooding next week",
+   "question": "How should local authorities balance emergency preparedness with minimizing economic disruption?",
    "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "Arsenal and Manchester City set to clash in Premier League title decider",
-   "question": "Should the Premier League consider alternative formats to determine the champion in close title races?",
+   "headline": "Crocombe's fast bowling clinches series win for his team",
+   "question": "Does relying on a single bowler's performance risk team dynamics in future matches?",
    "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Liverpool aim to regain confidence ahead of Derby day with Iraola",
-   "question": "Can a single match reignite Liverpool's season momentum, or are deeper changes needed?",
+   "headline": "Scotland suffers heavy defeat to Argentina in Nations Championship",
+   "question": "What strategic changes should Scotland implement to improve their international performance?",
    "source": "BBC Sport"
   },
   {
    "id": "t3",
    "category": "world",
-   "headline": "Argentina's request to halt oil drilling near the Falklands rejected",
-   "question": "What are the environmental and geopolitical implications of continuing oil drilling near the Falklands?",
+   "headline": "Switzerland votes to relax its strict arms export regulations",
+   "question": "Will easing arms export rules enhance Switzerland's economy without compromising its neutrality?",
    "source": "BBC News"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "OpenAI files lawsuit against Apple alleging trade secret theft",
-   "question": "Do lawsuits over trade secrets effectively protect innovation in the tech industry?",
+   "headline": "OpenAI files counter‑suit against Apple over alleged trade‑secret theft",
+   "question": "How might this legal battle shape future collaborations between AI firms and hardware manufacturers?",
    "source": "BBC News"
   },
   {
    "id": "t5",
    "category": "science",
-   "headline": "Satellite analysis reveals rapid sinking rates in several African cities",
-   "question": "What strategies should be prioritized to address the rapid sinking of African coastal cities?",
+   "headline": "Satellite data reveals rapid sinking of several African coastal cities",
+   "question": "What immediate actions should governments take to mitigate the impacts of urban subsidence?",
    "source": "BBC News"
   },
   {
    "id": "t6",
    "category": "health",
-   "headline": "Experts investigate causes behind recent surge in severe flu cases",
-   "question": "Are current flu vaccination strategies sufficient to curb the rise in severe cases?",
+   "headline": "Experts discuss timing and benefits of the seasonal flu vaccine",
+   "question": "Is it still worthwhile to get a flu shot later in the season for those who missed early vaccination?",
    "source": "BBC News"
   },
   {
    "id": "t7",
    "category": "business",
-   "headline": "Mortgage payments expected to increase by £100 for millions of borrowers",
-   "question": "Will the projected rise in mortgage payments significantly affect housing affordability?",
+   "headline": "Inside the large‑scale rogue trader scams targeting consumers",
+   "question": "What regulatory reforms could most effectively prevent such widespread financial fraud?",
    "source": "BBC News"
   },
   {
    "id": "t8",
    "category": "trending",
-   "headline": "El Niño phenomenon draws global attention as it intensifies",
-   "question": "How might the strengthening of El Niño impact global weather patterns and economies?",
+   "headline": "Erling Haaland tops global search trends this week",
+   "question": "Does Haaland's rising popularity reflect a shift in fan interest toward individual star players over team dynamics?",
    "source": "Google Trends"
   },
   {
    "id": "t9",
-   "category": "world",
-   "headline": "Google stops construction of Belgian AI data centre over legal concerns",
-   "question": "Is halting AI data centre construction a necessary precaution for regulatory compliance?",
+   "category": "business",
+   "headline": "Harsh European winter expected to push energy prices even higher",
+   "question": "Should governments intervene in energy markets to protect consumers during extreme weather spikes?",
    "source": "BBC News"
   }
  ]
