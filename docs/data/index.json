@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261130-1304",
+   "started_at": "2026-11-30T13:04:07+00:00",
+   "question_en": "Should governments mandate a rapid transition to post-quantum encryption standards for all critical infrastructure?"
+  },
+  {
    "id": "20261129-2204",
    "started_at": "2026-11-29T22:04:08+00:00",
    "question_en": "Should traditional hand‑written software development be replaced by AI‑generated and low‑code solutions?"
