@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-11-29T23:57:12+00:00",
+ "updated_at": "2026-11-30T07:54:13+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "weather",
-   "headline": "Los Angeles faces rare, life‑threatening flood threat this week",
-   "question": "What measures should local authorities prioritize to mitigate flood risks in Los Angeles?",
-   "source": "Google News"
+   "category": "world",
+   "headline": "North Korea sees rise of BBQ restaurants amid signs of new wealth",
+   "question": "What are the likely sources of funding behind the recent boom in North Korean BBQ venues?",
+   "source": "BBC News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "Man City upset after controversial draw with Arsenal",
-   "question": "Should football governing bodies introduce clearer rules to address controversial on‑field incidents?",
+   "headline": "Man City expresses frustration after contentious draw with Arsenal",
+   "question": "Should the governing body review the referee's decisions in the Man City‑Arsenal match?",
    "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "France defeats Springboks to claim Nations Championship title",
-   "question": "How will France's victory influence the future development of rugby in the nation?",
+   "headline": "France defeats South Africa to claim Nations Championship title",
+   "question": "Did France's tactical approach give them a decisive edge over the Springboks?",
    "source": "BBC Sport"
   },
   {
    "id": "t3",
-   "category": "world",
-   "headline": "Switzerland votes to relax strict arms export regulations",
-   "question": "Will easing arms export rules affect Switzerland's reputation for neutrality?",
-   "source": "BBC News"
+   "category": "weather",
+   "headline": "Wind advisory issued for Portland as gusts reach 55 mph",
+   "question": "How should residents prepare for the high‑wind conditions forecasted in Portland?",
+   "source": "Google News"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "OpenAI files counter‑lawsuit against Apple over alleged trade‑secret theft",
-   "question": "What are the broader implications of AI firms suing tech giants over IP disputes?",
+   "headline": "OpenAI files counter‑suit against Apple alleging trade‑secret theft",
+   "question": "Will OpenAI's counter‑suit affect the broader AI‑hardware partnership landscape?",
    "source": "BBC News"
   },
   {
    "id": "t5",
    "category": "tech",
-   "headline": "Asian governments place large AI bets on Nvidia; future implications uncertain",
-   "question": "Can heavy reliance on Nvidia's AI technology benefit or jeopardize Asian economies?",
+   "headline": "Regulators approve Musk's plan for a million SpaceX data satellites",
+   "question": "What are the potential environmental and regulatory implications of deploying a million satellites?",
    "source": "BBC News"
   },
   {
    "id": "t6",
    "category": "science",
-   "headline": "Satellite data reveals rapid sinking rates in several African cities",
-   "question": "What policies are needed to address the sinking of African coastal cities?",
+   "headline": "Bottled water scare highlights India's challenges with safe drinking water",
+   "question": "What steps can India take to improve public confidence in drinking water safety?",
    "source": "BBC News"
   },
   {
    "id": "t7",
    "category": "health",
-   "headline": "Investigating causes behind recent surge in severe flu cases",
-   "question": "Are current vaccination strategies sufficient to combat the rising severe flu cases?",
+   "headline": "Severe flu cases surge across regions, prompting concern",
+   "question": "Are current flu vaccination strategies sufficient to curb the rising severe cases?",
    "source": "BBC News"
   },
   {
    "id": "t8",
    "category": "business",
-   "headline": "Harsh European winter expected to push energy prices higher",
-   "question": "How might higher energy prices impact households and businesses across Europe?",
+   "headline": "Chancellor urges households to lock in energy prices before January rise",
+   "question": "Will advising households to fix energy rates effectively protect them from price spikes?",
    "source": "BBC News"
   },
   {
    "id": "t9",
    "category": "trending",
-   "headline": "New documentary on Princess Kate draws public interest",
-   "question": "Will the Princess Kate documentary shape public perceptions of the royal family?",
+   "headline": "Key developments in Russia dominate global news trends",
+   "question": "How might recent events in Russia influence international diplomatic relations?",
    "source": "Google Trends"
   }
  ]
