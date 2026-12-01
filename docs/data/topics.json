@@ -1,74 +1,67 @@
 {
- "updated_at": "2026-11-30T21:12:07+00:00",
+ "updated_at": "2026-12-01T10:39:30+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "weather",
-   "headline": "Los Angeles residents receive evacuation warnings ahead of US winter storm",
-   "question": "Should local authorities issue mandatory evacuations for winter storms in coastal cities?",
-   "source": "Google News"
+   "category": "world",
+   "headline": "Los Angeles braces for life‑threatening storms and flash floods",
+   "question": "What steps should local authorities take to improve preparedness for such extreme weather events?",
+   "source": "BBC News"
   },
   {
    "id": "t1",
-   "category": "sports",
-   "headline": "Tactics, January spending and financial fears as Man Utd face relegation fight",
-   "question": "Will Manchester United's financial strategy be enough to avoid relegation this season?",
-   "source": "BBC Sport"
+   "category": "weather",
+   "headline": "Southern California storm threatens flooding, prompting evacuation warnings",
+   "question": "Are current evacuation protocols sufficient to protect residents during sudden storms?",
+   "source": "Google News"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Deshaun Watson out for remainder of season with knee injury - The Athletic",
-   "question": "How will Deshaun Watson's absence affect the 49ers' playoff prospects?",
+   "headline": "Panthers extend division lead after beating Buccaneers, Hubbard shines",
+   "question": "Will the Panthers' recent performance indicate a sustainable championship run?",
    "source": "Google News"
   },
   {
    "id": "t3",
-   "category": "world",
-   "headline": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
-   "question": "Can the new Israeli government realistically reset its policies toward Gaza?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "NFL playoff picture shifts as Patriots and Rams re‑enter, Browns drop out",
+   "question": "How should teams adjust strategies in the final weeks to secure playoff spots?",
+   "source": "Google News"
   },
   {
    "id": "t4",
-   "category": "world",
-   "headline": "What Spain's election means for Europe",
-   "question": "What are the likely impacts of Spain's election outcome on EU cohesion?",
+   "category": "tech",
+   "headline": "Anthropic reports theoretical weaknesses in encryption technology",
+   "question": "What implications do these theoretical weaknesses have for current data security practices?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "tech",
-   "headline": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-   "question": "Will the legal battle between OpenAI and Apple set new precedents for AI IP?",
+   "category": "science",
+   "headline": "Nearly 200 rescued from flooded retail park amid ongoing rain disruptions",
+   "question": "What infrastructure improvements could prevent similar mass rescues in future floods?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "tech",
-   "headline": "Musk's plan to send a million SpaceX data satellites into space approved",
-   "question": "Is deploying a million satellites a sustainable approach for global internet coverage?",
+   "category": "health",
+   "headline": "NHS warns of a spike in flu cases as hospital admissions surge",
+   "question": "What measures can the NHS implement to better manage the rising flu burden?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "science",
-   "headline": "Why a bottled water scare has exposed India's struggle for safe drinking water",
-   "question": "What steps are needed to ensure safe drinking water access in India after the scare?",
+   "category": "business",
+   "headline": "Thames Water's lenders submit a last‑ditch rescue plan",
+   "question": "Is a lender‑driven rescue plan the best solution for Thames Water's financial woes?",
    "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "health",
-   "headline": "What's behind the surge in severe flu cases?",
-   "question": "Are current flu vaccines adequate to address the recent surge in severe cases?",
-   "source": "BBC News"
-  },
-  {
-   "id": "t9",
    "category": "trending",
-   "headline": "rockstar gta 6 dlc expansion",
-   "question": "Will the upcoming GTA 6 DLC expansion meet player expectations for new content?",
+   "headline": "Estonia trending: implications of recent border shutdown with Russia",
+   "question": "How might Estonia's border closure affect regional stability and families on both sides?",
    "source": "Google Trends"
   }
  ]
