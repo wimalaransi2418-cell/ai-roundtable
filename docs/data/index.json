@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261201-0535",
+   "started_at": "2026-12-01T05:35:51+00:00",
+   "question_en": "Should retailers prioritize the revival of physical media sales despite the dominance of digital streaming?"
+  },
+  {
    "id": "20261130-1304",
    "started_at": "2026-11-30T13:04:07+00:00",
    "question_en": "Should governments mandate a rapid transition to post-quantum encryption standards for all critical infrastructure?"
