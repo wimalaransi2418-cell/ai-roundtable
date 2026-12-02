@@ -1,67 +1,74 @@
 {
- "updated_at": "2026-12-01T10:39:30+00:00",
+ "updated_at": "2026-12-02T08:45:10+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "world",
-   "headline": "Los Angeles braces for life‑threatening storms and flash floods",
-   "question": "What steps should local authorities take to improve preparedness for such extreme weather events?",
-   "source": "BBC News"
+   "category": "weather",
+   "headline": "Southern California storm drenches Los Angeles, prompting rescue efforts",
+   "question": "How should city officials improve emergency response to sudden urban flooding?",
+   "source": "Google News"
   },
   {
    "id": "t1",
-   "category": "weather",
-   "headline": "Southern California storm threatens flooding, prompting evacuation warnings",
-   "question": "Are current evacuation protocols sufficient to protect residents during sudden storms?",
-   "source": "Google News"
+   "category": "sports",
+   "headline": "MLB lockout starts after negotiations between players and owners break down",
+   "question": "What compromises could resolve the MLB labor dispute and benefit both sides?",
+   "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Panthers extend division lead after beating Buccaneers, Hubbard shines",
-   "question": "Will the Panthers' recent performance indicate a sustainable championship run?",
+   "headline": "College Football Playoff rankings reveal teams on the bubble for postseason",
+   "question": "Should the CFP selection committee prioritize win‑loss records or strength of schedule?",
    "source": "Google News"
   },
   {
    "id": "t3",
-   "category": "sports",
-   "headline": "NFL playoff picture shifts as Patriots and Rams re‑enter, Browns drop out",
-   "question": "How should teams adjust strategies in the final weeks to secure playoff spots?",
-   "source": "Google News"
+   "category": "world",
+   "headline": "North Korea and China pledge closer ties during Kim Jong Un's first state visit",
+   "question": "What impact could the strengthened North Korea‑China relationship have on regional stability?",
+   "source": "BBC News"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "Anthropic reports theoretical weaknesses in encryption technology",
-   "question": "What implications do these theoretical weaknesses have for current data security practices?",
+   "headline": "Anthropic reports theoretical weaknesses in current encryption technologies",
+   "question": "How urgent is the need to develop new encryption standards in light of these findings?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "science",
-   "headline": "Nearly 200 rescued from flooded retail park amid ongoing rain disruptions",
-   "question": "What infrastructure improvements could prevent similar mass rescues in future floods?",
+   "category": "tech",
+   "headline": "Canada warns certain public websites may go offline due to AI‑driven cyber threats",
+   "question": "What measures can governments take to protect critical online infrastructure from AI‑powered attacks?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "health",
-   "headline": "NHS warns of a spike in flu cases as hospital admissions surge",
-   "question": "What measures can the NHS implement to better manage the rising flu burden?",
+   "category": "science",
+   "headline": "England's growing waste piles raise concerns about long‑term environmental management",
+   "question": "What policies could effectively reduce the accumulation of waste in England?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "business",
-   "headline": "Thames Water's lenders submit a last‑ditch rescue plan",
-   "question": "Is a lender‑driven rescue plan the best solution for Thames Water's financial woes?",
+   "category": "health",
+   "headline": "Supply issues for a key pancreatic cancer drug have improved after shortages",
+   "question": "How can the pharmaceutical supply chain be made more resilient to prevent future drug shortages?",
    "source": "BBC News"
   },
   {
    "id": "t8",
+   "category": "business",
+   "headline": "Exploring how Warren Buffett's strategies set him apart from other billionaires",
+   "question": "Which of Buffett's investment principles are most applicable to today's market?",
+   "source": "BBC News"
+  },
+  {
+   "id": "t9",
    "category": "trending",
-   "headline": "Estonia trending: implications of recent border shutdown with Russia",
-   "question": "How might Estonia's border closure affect regional stability and families on both sides?",
+   "headline": "Spotify Wrapped 2026 release date sparks anticipation among music fans",
+   "question": "How does Spotify Wrapped influence listeners' music discovery and streaming habits?",
    "source": "Google Trends"
   }
  ]
