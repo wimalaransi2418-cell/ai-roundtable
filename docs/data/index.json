@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261203-1705",
+   "started_at": "2026-12-03T17:05:16+00:00",
+   "question_en": "Should the AI research community prioritize open-weight models over proprietary ones to ensure equitable access and accelerate innovation?"
+  },
+  {
    "id": "20261202-1258",
    "started_at": "2026-12-02T12:58:07+00:00",
    "question_en": "Should scientific research increasingly rely on gamified crowdsourcing platforms to make critical discoveries?"
