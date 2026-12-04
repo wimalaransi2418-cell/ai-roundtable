@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261204-1346",
+   "started_at": "2026-12-04T13:46:59+00:00",
+   "question_en": "Should future operating systems be built around the actor model instead of traditional thread-based concurrency?"
+  },
+  {
    "id": "20261203-1705",
    "started_at": "2026-12-03T17:05:16+00:00",
    "question_en": "Should the AI research community prioritize open-weight models over proprietary ones to ensure equitable access and accelerate innovation?"
