@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-03T11:16:40+00:00",
+ "updated_at": "2026-12-04T07:44:46+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "tech",
-   "headline": "Tech companies issue urgent call for advanced security over AI threat",
-   "question": "What specific measures should governments and companies prioritize to mitigate AI-related security risks?",
-   "source": "BBC News"
+   "category": "weather",
+   "headline": "Possible severe weather and heavy rainfall expected in Middle Tennessee",
+   "question": "How should residents prepare for the forecasted severe weather to minimize disruption?",
+   "source": "Google News"
   },
   {
    "id": "t1",
-   "category": "world",
-   "headline": "Record-breaking El Niño pushes global temperatures to new heights",
-   "question": "How should nations coordinate their climate policies to address the accelerating impacts of El Niño?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Chiefs defeat Rams 17-10 in Thursday Night Football",
+   "question": "What adjustments can the Rams make to improve their performance in future matchups?",
+   "source": "Google News"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Pro Ref admits VAR error over Gyokeres handball",
-   "question": "Should football authorities implement stricter protocols to reduce VAR mistakes?",
-   "source": "BBC Sport"
+   "headline": "Klay Thompson moves into third place on NBA career 3‑point list",
+   "question": "Will Thompson’s shooting record influence how teams value veteran sharpshooters?",
+   "source": "Google News"
   },
   {
    "id": "t3",
-   "category": "sports",
-   "headline": "Voting open for World Sport Star of the Year – meet the contenders",
-   "question": "What criteria best determine the most deserving World Sport Star of the Year?",
-   "source": "BBC Sport"
+   "category": "world",
+   "headline": "UK government considers extending BBC licence fee to streaming platforms",
+   "question": "Should public broadcasters be funded through fees applied to streaming services?",
+   "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "health",
-   "headline": "Early flu surge sees record number of NHS patients in hospital",
-   "question": "What strategies can the NHS adopt to better manage future flu surges?",
+   "category": "world",
+   "headline": "UK climate minister drops 2030 target as major projects bill progresses",
+   "question": "Is abandoning the 2030 climate target a pragmatic step or a setback for emissions goals?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "business",
-   "headline": "Petrol prices fall 16p in November in biggest monthly drop on record",
-   "question": "Will the recent drop in petrol prices have a lasting effect on consumer spending?",
+   "category": "tech",
+   "headline": "Bitcoin price falls to two‑year low amid AI encryption concerns",
+   "question": "Will AI‑driven encryption threats cause a lasting decline in cryptocurrency values?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "weather",
-   "headline": "Warmer weather continues before widespread rain moves into Metro Detroit",
-   "question": "How might the shifting weather patterns affect agriculture and infrastructure in the Detroit area?",
-   "source": "Google News"
+   "category": "science",
+   "headline": "2026 emerges as an extraordinary year for extreme weather events",
+   "question": "Are the record weather extremes of 2026 a sign of accelerating climate change?",
+   "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "science",
-   "headline": "Meet the people working to save NI's coastline from climate change",
-   "question": "Which coastal protection approaches offer the most sustainable solution for NI?",
+   "category": "health",
+   "headline": "Early flu season sees record hospital admissions",
+   "question": "What strategies could health systems adopt to better manage unexpected flu surges?",
    "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "trending",
-   "headline": "Search trend: chad lowe",
-   "question": "What factors are driving the recent surge in searches for \"chad lowe\"?",
-   "source": "Google Trends"
+   "category": "business",
+   "headline": "Analysis of winners and losers from the new Scottish budget",
+   "question": "Do the budget allocations fairly balance economic growth and public services?",
+   "source": "BBC News"
   },
   {
    "id": "t9",
    "category": "trending",
-   "headline": "Search trend: doodle",
-   "question": "Why are doodle-related searches spiking across the internet right now?",
+   "headline": "Snowfall trends surge in online searches",
+   "question": "Is the recent spike in snowfall searches indicative of growing climate anxiety?",
    "source": "Google Trends"
   }
  ]
