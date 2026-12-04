@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261204-2224",
+   "started_at": "2026-12-04T22:24:04+00:00",
+   "question_en": "Should AI systems be allowed to autonomously discover and publicly disclose cryptographic vulnerabilities without human oversight?"
+  },
+  {
    "id": "20261204-1346",
    "started_at": "2026-12-04T13:46:59+00:00",
    "question_en": "Should future operating systems be built around the actor model instead of traditional thread-based concurrency?"

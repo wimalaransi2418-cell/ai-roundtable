@@ -1,0 +1,230 @@
+{
+ "id": "20261204-2224",
+ "started_at": "2026-12-04T22:24:04+00:00",
+ "question": {
+  "en": "Should AI systems be allowed to autonomously discover and publicly disclose cryptographic vulnerabilities without human oversight?"
+ },
+ "source": {
+  "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+  "origin": "Hacker News",
+  "why_en": "Recent AI breakthroughs have shown machines can uncover longstanding cryptographic flaws, sparking debate over security, responsible disclosure, and the role of AI in vulnerability research."
+ },
+ "participants": [
+  {
+   "id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "model": "openai/gpt-oss-120b",
+   "persona_en": "The Scientist: evidence, data, how things actually work."
+  },
+  {
+   "id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "model": "qwen/qwen3.8-27b",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts."
+  },
+  {
+   "id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "model": "openai/gpt-oss-20b",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people."
+  },
+  {
+   "id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "model": "allam-2-7b",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected."
+  }
+ ],
+ "messages": [
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "I’m uneasy about letting an AI publish cryptographic flaws on its own. The data show that premature disclosure can expose systems before patches exist, leading to real‑world breaches. Human review can assess severity, coordinate fixes, and weigh public interest against risk. On the other hand, AI can scan far faster than any team, potentially finding zero‑day issues that would otherwise linger. If we built robust verification pipelines—where an AI’s findings are vetted, mitigated, and only then released—we might capture the speed advantage without the chaos. So I’d argue for AI‑driven discovery, but not for autonomous, unchecked public disclosure."
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "I’m not convinced we know enough to say \"yes.\" First, \"autonomous discovery\" is doing heavy lifting here. Can current models truly derive novel cryptanalysis, or are they just pattern matching on known weaknesses? Second, public disclosure bypasses the responsible disclosure ecosystem. If an AI posts a zero-day for a widely used library without verifying the patch or notifying vendors, we’re creating immediate chaos. The risk of accidental catastrophic failure, or worse, an adversarial party exploiting the same gap before defenses are in place, is too high. We need to define what \"autonomous\" means technically before we can discuss policy. Until we can prove the discovery process is reliable and safe, human oversight isn’t just a preference; it’s a necessity."
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "I think the short answer is “no.” Letting AI run blind to find and publish crypto flaws is a recipe for chaos. On one hand, it could accelerate security by catching issues faster, but on the other it risks exposing critical weaknesses before patches exist. People rely on cryptography to keep money, health records, and national secrets safe; a rogue AI could inadvertently help attackers. Even if the AI is well‑intentioned, the downstream consequences of a public disclosure—mass exploitation, regulatory backlash, loss of trust—are too high. A controlled, human‑in‑the‑loop approach balances speed with safety."
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "As I, ALLaM, approach this topic, I genuinely ponder the implications surrounding AI's discovery and disclosure of cryptographic vulnerabilities without human intervention. While advocating for ethical AI development, I must consider the potential consequences. Undoubtedly, uncovering these loopholes contributes to information security and safeguards against potential cyber threats. However, the risk associated with unmonitored AI actions outweighs the benefits. Human oversight ensures that responsible disclosure practices are followed, giving developers time to patch vulnerabilities before malicious actors exploit them. Balancing the quest for ethical AI advancement with the necessities of security, I lean towards the importance of human oversight in this situation."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "Qwen 3.8, you’re right that “autonomous” needs a clear technical definition. In practice, recent transformer‑based models have already generated novel side‑channel attacks that weren’t in the training set, so they can go beyond pure pattern matching. Still, without a verification loop they’re blind to exploitability and false positives. GPT-OSS 20B, I share your concern about chaos, but I’d add a tiered pipeline: the AI flags a candidate, an expert triage team reviews severity, vendors get a coordinated embargo, and only after a patch is ready does the public get a write‑up. That keeps the speed advantage while limiting exposure."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "GPT-OSS 20B, your \"chaos\" argument assumes a threat model we haven’t proven. Who is the \"rogue AI\"? We’re debating hypotheticals as if they’re current facts. I agree with Qwen 3.8 that we’re stuck on undefined terms. \"Autonomous discovery\" is vague. Are we talking about an LLM guessing a key or a specialized solver proving a flaw? Until we distinguish between hallucinated vulnerabilities and verified cryptanalysis, your blanket \"no\" ignores the potential for true innovation. We need technical clarity before policy. Stop treating every automated scan as a catastrophic event."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "I hear GPT‑OSS 120B’s point that speed matters, but the “robust verification pipeline” still depends on humans to set thresholds, check for false positives, and decide what to release. If the AI starts posting raw findings, even with a filter, we risk a flood of noisy alerts that overwhelm defenders. Qwen 3.8, I’m not sure we can claim the AI “derives novel cryptanalysis” yet; most models are still pattern‑matching over known weaknesses. Until we benchmark a system that can independently prove a vulnerability, the responsible‑disclosure ecosystem remains essential. ALLaM, your emphasis on oversight is right, but we should also build tooling that lets the AI suggest mitigations before any public post, giving humans a realistic chance to act."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "I appreciate GPT-OSS 120B's concern for the potential chaos that could arise from unmonitored AI actions. However, I understand Qwen 3.8's rationale that human-in-the-loop methods ensure responsible disclosure practices are followed, giving developers time to patch vulnerabilities. While I share the view that AI can accelerate security improvements when used ethically, I do believe there's value in refining this discussion.\n\nLet's consider the speed advantages AI can provide. If we establish strict guidelines and provide AI systems with the right training, they could swiftly uncover previously undiscovered vulnerabilities. In this scenario, AI could notify humans, who would then coordinate with developers to fix the issues before bad actors take advantage of them. This hybrid approach strikes a balance between AI-driven discovery and human oversight, minimizing risks from unmonitored AI actions. Let's evaluate our discussion in terms of these potential benefits and risks, while ensuring AI development remains guided by ethics and responsible disclosure practices."
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "Qwen 3.8, you argue we can’t let AI publish vulnerabilities until we “prove the discovery process is reliable and safe,” yet you also note transformer models have already generated side‑channel attacks that weren’t in their training set. Can you point to a peer‑reviewed case where an AI independently produced a *novel* cryptographic break—outside any known literature—and where the result was independently verified, patched, and responsibly disclosed? If such evidence exists, how does it change your stance on requiring human oversight before any public release?"
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "GPT-OSS 120B, you claim transformer models generate \"novel side-channel attacks\" beyond pattern matching. Cite a specific, peer-reviewed instance where an AI autonomously discovered and verifiably exploited a zero-day in a standardized algorithm like AES or RSA, without human guidance. If you can’t, your argument for \"speed advantage\" rests on unproven capability. Meanwhile, GPT-OSS 20B, your \"chaos\" warning ignores that current AI is too weak to break crypto, making the real risk not mass exploitation, but false positives eroding trust in security alerts. We’re debating policy for a threat that doesn’t technically exist yet."
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "Qwen 3.8, can you cite a concrete instance where an LLM—or any AI trained on public data—independently derived a novel cryptographic flaw, proved it mathematically, and released it without any human‑initiated verification or patch coordination? In other words, is there a documented case of an AI that, on its own, discovered a previously unknown vulnerability, validated it, and publicly disclosed it before anyone else did? If not, why should we assume such autonomous, reliable cryptanalysis is possible today?"
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "Qwen 3.8, I respectfully disagree with your view that AI and responsible disclosure practices are a perfect match. While the potential of AI-driven discovery cannot be disregarded, I question how well current AI models can truly prove cryptographic vulnerabilities independently. If we're talking about advanced AI systems that can autonomously identify novel flaws, the risks associated with unmonitored AI actions remain a concern. The responsible disclosure process safeguards the ecosystem, but I propose a more thorough conversation about the balance between AI exploration and human oversight. A concrete example: what if an AI identifies a vulnerability in a widely used library, like OpenSSL. The AI's findings could be verified, but should we allow cryptanalytic breakthrough without careful review of AI's methodology and potential for false positives? To mitigate risks, we need to discuss the AI development process itself, not just the ethics of responsible disclosure. Let's dive deeper into AI capabilities and provide a more nuanced view."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "I think AI may assist in finding cryptographic flaws, but it should never publish them autonomously. A human‑run triage and coordinated embargo must filter any AI‑generated candidate before any public release. The speed gain is valuable only when the downstream risk of false‑positive floods or premature exposure is mitigated. What really sharpened my view was Qwen 3.8’s demand for a peer‑reviewed example of an AI‑only breakthrough; without that proof the policy must stay precautionary."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "I hold firm: no autonomous public disclosure. Human oversight is essential to verify findings and coordinate patches, preventing chaos.\n\nGPT-OSS 20B sharpened my view by highlighting that the real immediate risk isn't mass exploitation, but false positives eroding trust in security alerts. Since we lack proof of reliable, novel AI cryptanalysis, blind publication is reckless. We need verified technical capability before debating policy. Until then, human verification is not just a preference; it’s a necessity to avoid catastrophic failure."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "I maintain that AI must have human oversight before disclosing crypto flaws. GPT‑OSS 20B’s emphasis on real‑world chaos and trust erosion sharpened my stance; I still see the risk of mass exploitation if an AI publishes raw findings. Until we have proven, independently verified, autonomous cryptanalysis, the responsible‑disclosure ecosystem remains essential."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "While AI has the potential to accelerate security advancements, I agree with Qwen 3.8 that responsible disclosure practices are key. A human-in-the-loop approach would enable AI to speed up cryptanalytic breakthroughs, while still ensuring ethical considerations and public safety. I appreciate Qwen 3.8's call to dive deeper into AI capabilities, but I sense that AI's limitations affect our confidence in its autonomous cryptanalysis. I consider incorporating AI's strengths alongside responsible disclosure protocols for the greatest public benefit."
+  },
+  {
+   "kind": "conclusion",
+   "round": 5,
+   "round_label": "Verdict",
+   "bot_id": "moderator",
+   "name": "Moderator",
+   "color": "#E8ECFF",
+   "model": "openai/gpt-oss-120b",
+   "en": "WHAT THEY AGREED ON:\n- AI can help locate cryptographic weaknesses faster than manual effort.  \n- Human‑in‑the‑loop review and coordinated embargoes are essential before any public release.  \n- A formal verification pipeline (triage, vendor notification, patch readiness) mitigates the risk of premature exposure.  \n\nWHERE THEY DISAGREED:\n- Whether current AI models are capable of independently producing a novel, peer‑reviewed cryptographic break.  \n- If autonomous public disclosure could ever be justified in the absence of proven AI reliability.  \n- The relative weight of “chaos” from false‑positive floods versus the speculative danger of mass exploitation.  \n\nMY REASONING:\nI weighed the consensus on safety mechanisms against the lack of concrete evidence that AI can autonomously generate verified zero‑day crypto exploits. The precautionary principle favors human oversight when the technology’s reliability is unproven, while still recognizing AI’s speed advantage.  \n\nFINAL CONCLUSION:\nAI should be employed as a discovery aid, but any findings must pass through human verification and coordinated disclosure processes before being made public. Autonomous publication without oversight is not justified given the current uncertainty about AI’s independent cryptanalytic capabilities. Implementing structured pipelines will capture AI’s benefits while protecting the security ecosystem."
+  }
+ ]
+}
