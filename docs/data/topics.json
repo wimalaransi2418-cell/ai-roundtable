@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-04T07:44:46+00:00",
+ "updated_at": "2026-12-04T16:52:00+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "weather",
-   "headline": "Possible severe weather and heavy rainfall expected in Middle Tennessee",
-   "question": "How should residents prepare for the forecasted severe weather to minimize disruption?",
-   "source": "Google News"
+   "category": "world",
+   "headline": "Five killed in explosion at Russian nuclear centre, officials say",
+   "source": "BBC News",
+   "question": "What do you make of this story: Five killed in explosion at Russian nuclear centre, officials say?"
   },
   {
    "id": "t1",
-   "category": "sports",
-   "headline": "Chiefs defeat Rams 17-10 in Thursday Night Football",
-   "question": "What adjustments can the Rams make to improve their performance in future matchups?",
-   "source": "Google News"
+   "category": "world",
+   "headline": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+   "source": "BBC News",
+   "question": "What do you make of this story: Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder?"
   },
   {
    "id": "t2",
-   "category": "sports",
-   "headline": "Klay Thompson moves into third place on NBA career 3‑point list",
-   "question": "Will Thompson’s shooting record influence how teams value veteran sharpshooters?",
-   "source": "Google News"
+   "category": "world",
+   "headline": "Wall Street to launch all-night share trading",
+   "source": "BBC News",
+   "question": "What do you make of this story: Wall Street to launch all-night share trading?"
   },
   {
    "id": "t3",
    "category": "world",
-   "headline": "UK government considers extending BBC licence fee to streaming platforms",
-   "question": "Should public broadcasters be funded through fees applied to streaming services?",
-   "source": "BBC News"
+   "headline": "Carney abandons 2030 climate target as his major projects bill advances",
+   "source": "BBC News",
+   "question": "What do you make of this story: Carney abandons 2030 climate target as his major projects bill advances?"
   },
   {
    "id": "t4",
-   "category": "world",
-   "headline": "UK climate minister drops 2030 target as major projects bill progresses",
-   "question": "Is abandoning the 2030 climate target a pragmatic step or a setback for emissions goals?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Fernandes needs to show calmness and manners with officials - Pochettino",
+   "source": "BBC Sport",
+   "question": "What do you make of this story: Fernandes needs to show calmness and manners with officials - Pochettino?"
   },
   {
    "id": "t5",
-   "category": "tech",
-   "headline": "Bitcoin price falls to two‑year low amid AI encryption concerns",
-   "question": "Will AI‑driven encryption threats cause a lasting decline in cryptocurrency values?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "England unthinkable without 150-cap Bronze",
+   "source": "BBC Sport",
+   "question": "What do you make of this story: England unthinkable without 150-cap Bronze?"
   },
   {
    "id": "t6",
-   "category": "science",
-   "headline": "2026 emerges as an extraordinary year for extreme weather events",
-   "question": "Are the record weather extremes of 2026 a sign of accelerating climate change?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "'No plans' to loan out teenager Dowman - Arteta",
+   "source": "BBC Sport",
+   "question": "What do you make of this story: 'No plans' to loan out teenager Dowman - Arteta?"
   },
   {
    "id": "t7",
-   "category": "health",
-   "headline": "Early flu season sees record hospital admissions",
-   "question": "What strategies could health systems adopt to better manage unexpected flu surges?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Who is talking rubbish? Sutton's predictions v Count Binface",
+   "source": "BBC Sport",
+   "question": "What do you make of this story: Who is talking rubbish? Sutton's predictions v Count Binface?"
   },
   {
    "id": "t8",
-   "category": "business",
-   "headline": "Analysis of winners and losers from the new Scottish budget",
-   "question": "Do the budget allocations fairly balance economic growth and public services?",
-   "source": "BBC News"
+   "category": "tech",
+   "headline": "Tech giants agree to 10 rules for AI development after meeting with the King",
+   "source": "BBC News",
+   "question": "What do you make of this story: Tech giants agree to 10 rules for AI development after meeting with the King?"
   },
   {
    "id": "t9",
-   "category": "trending",
-   "headline": "Snowfall trends surge in online searches",
-   "question": "Is the recent spike in snowfall searches indicative of growing climate anxiety?",
-   "source": "Google Trends"
+   "category": "tech",
+   "headline": "Game companies told to do more to protect children from loot boxes",
+   "source": "BBC News",
+   "question": "What do you make of this story: Game companies told to do more to protect children from loot boxes?"
   }
  ]
 }
