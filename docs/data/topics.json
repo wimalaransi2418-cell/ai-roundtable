@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-05T17:01:35+00:00",
+ "updated_at": "2026-12-05T23:04:02+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "tech",
-   "headline": "Anthropic investor warns AI must remain under human control",
-   "question": "How can regulators ensure AI development stays safely under human oversight?",
+   "category": "world",
+   "headline": "Greece tax website taken offline after cyber‑attack",
+   "question": "What steps should governments take to protect critical tax infrastructure from cyber threats?",
    "source": "BBC News"
   },
   {
    "id": "t1",
-   "category": "tech",
-   "headline": "Tech giants commit to ten AI development rules after royal meeting",
-   "question": "Are voluntary AI guidelines sufficient to address emerging risks?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Hamilton praises Hadjar's Abu Dhabi pole position",
+   "question": "Does driver support among peers influence team dynamics in Formula 1?",
+   "source": "BBC Sport"
   },
   {
    "id": "t2",
-   "category": "weather",
-   "headline": "El Niño intensifies floods and wildfires worldwide",
-   "question": "What strategies should governments adopt to mitigate El Niño‑driven extreme weather?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Manchester United secures first win under Pochettino against Coventry",
+   "question": "Can a new manager's early victory reliably predict long‑term success for a club?",
+   "source": "BBC Sport"
   },
   {
    "id": "t3",
-   "category": "health",
-   "headline": "Four diet changes that may reduce the severity of hangovers",
-   "question": "Which dietary adjustments are most effective for preventing harsh hangovers?",
+   "category": "tech",
+   "headline": "OpenAI and Anthropic's discovery triggers US encryption warning",
+   "question": "Should breakthroughs in AI prompt immediate regulatory action on encryption standards?",
    "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "business",
-   "headline": "US job market drops by 6,000 in November before Fed decision",
-   "question": "What does the recent job decline indicate about the US economy's health?",
+   "category": "science",
+   "headline": "El Niño linked to increasing floods, wildfires worldwide",
+   "question": "How should policymakers adapt climate strategies to the growing impact of El Niño?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "trending",
-   "headline": "Nvidia co‑founder Curtis Priem sells a portion of his shares",
-   "question": "What impact could insider stock sales have on investor confidence in Nvidia?",
-   "source": "Google Trends"
+   "category": "health",
+   "headline": "Four meal swaps that could worsen hangovers",
+   "question": "Are dietary changes a practical way to reduce hangover severity for most people?",
+   "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "sports",
-   "headline": "Man United vs Coventry delayed 95 minutes due to fan blockade",
-   "question": "How should clubs respond to fan protests that disrupt match schedules?",
-   "source": "BBC Sport"
+   "category": "business",
+   "headline": "US job market sees unexpected drop of 6,000 jobs in November",
+   "question": "What factors could explain the sudden decline in US employment figures?",
+   "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "sports",
-   "headline": "Utah rallies 19 points in final seconds to win Big 12 title over Texas Tech",
-   "question": "What factors contribute to successful last‑minute comebacks in college football?",
+   "category": "weather",
+   "headline": "Hazardous Weather Outlook for parts of North Carolina and Tennessee",
+   "question": "How effective are early hazardous weather outlooks in reducing community risk?",
    "source": "Google News"
   },
   {
    "id": "t8",
-   "category": "science",
-   "headline": "Record number of dolphin sightings reported off Scotland's west coast",
-   "question": "What could the surge in dolphin sightings indicate about marine ecosystem health?",
-   "source": "BBC News"
+   "category": "trending",
+   "headline": "Security tops recent Google Trends searches",
+   "question": "What underlying concerns are driving the surge in public interest about security?",
+   "source": "Google Trends"
   },
   {
    "id": "t9",
-   "category": "tech",
-   "headline": "Regulators urge game makers to better protect children from loot boxes",
-   "question": "Are current loot‑box regulations adequate to safeguard young gamers?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Georgia football releases official depth chart for SEC Championship",
+   "question": "How much impact does a depth chart have on a team's performance in a championship game?",
+   "source": "Google News"
   }
  ]
 }
