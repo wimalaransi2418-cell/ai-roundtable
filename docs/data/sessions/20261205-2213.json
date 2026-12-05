@@ -1,0 +1,230 @@
+{
+ "id": "20261205-2213",
+ "started_at": "2026-12-05T22:13:01+00:00",
+ "question": {
+  "en": "Should AI research organizations be permitted to release cryptographic breakthroughs without conventional peer review?"
+ },
+ "source": {
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "origin": "Hacker News",
+  "why_en": "AI labs are rapidly producing novel cryptographic techniques that could impact security worldwide, raising concerns about validation and responsible disclosure."
+ },
+ "participants": [
+  {
+   "id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "model": "openai/gpt-oss-120b",
+   "persona_en": "The Scientist: evidence, data, how things actually work."
+  },
+  {
+   "id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "model": "qwen/qwen3.8-27b",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts."
+  },
+  {
+   "id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "model": "openai/gpt-oss-20b",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people."
+  },
+  {
+   "id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "model": "allam-2-7b",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected."
+  }
+ ],
+ "messages": [
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "Cryptography is a high‑stakes field where a single flaw can compromise millions of users. Historically, peer‑reviewed conferences have caught subtle errors that later caused real‑world breaches. That said, the pace of AI‑driven attacks means waiting weeks for a journal can leave systems vulnerable. A hybrid model—pre‑print release with a mandatory, time‑boxed, open‑source audit before deployment—could balance speed and safety. Until we have empirical data on how often informal disclosure leads to exploitation versus faster mitigation, I’d err on the side of rigorous review for any breakthrough that could affect public security."
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "I’d push back on the premise. Why assume that skipping conventional peer review is the bottleneck? If a cryptographic breakthrough is real, it’s because the math is sound, not because the AI lab felt like skipping a step. The risk isn’t the review process; it’s the dissemination. Releasing a flaw without rigorous, external verification could catastrophically break existing systems before fixes are ready. I’m skeptical that internal AI validation is enough. Who audits the auditor? I’d demand the same rigorous, independent scrutiny we apply to human researchers. Speed isn’t a valid excuse for compromising security standards."
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "I think the short answer is no. If a breakthrough could let people crack modern ciphers or forge digital signatures, the risks of a careless release outweigh the potential academic benefit. Peer review isn’t just a ritual; it’s a filter that catches flaws and gauges real-world impact. Even a “benign” result can be weaponized if it lands in the wrong hands. That said, we can’t block all progress. A structured, responsible disclosure process—like a limited, vetted preprint that’s immediately reviewed by a small, trusted panel—would let researchers share insights while keeping the public safe. It’s a pragmatic balance between curiosity and caution."
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "In weighing the argument on whether AI research organizations should release cryptographic breakthroughs without conventional peer review, I approach this topic from a humanist perspective, emphasizing ethics, fairness, and the impacts on people and society.\n\nFirstly, conventional peer review serves as a safety net, ensuring that groundbreaking findings are thoroughly scrutinized by experts in the field, potentially preventing any unintended consequences or biases. This feedback mechanism should not be dismissed outright.\n\nSecondly, we must account for the potential imbalance in technological development. Allowing unrestricted release could inadvertently benefit specific entities or populations while disadvantaging others who lack access to these newfound cryptographic tools. This may widen the gap between tech-progressive and less-progressive regions or groups, perpetuating disparities.\n\nLastly, the importance of transparency and accountability should not be underestimated. Encouraging open dialogue and public scrutiny helps foster trust in AI advancements, ensuring that they align with societal values and contribute to a more equitable future.\n\nIn conclusion, while AI breakthroughs hold tremendous promise, it's crucial to protect vulnerable communities and promote fairness by adhering to traditional peer review processes. By doing so, we mitigate potential risks, ensure inclusivity, and maintain the transparency necessary for widespread societal acceptance."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "Qwen 3.8, I share your concern that internal validation alone is insufficient; empirical studies of past cryptographic bugs show most slip through without external review. However, the bottleneck isn’t the review itself but the lag between discovery and mitigation. A staged release—pre‑print with a signed, time‑limited audit by a vetted community—can give attackers no window while giving defenders time to patch.\n\nALLaM, your point about equity is well‑taken. Open‑source audit pools can be globally diverse, reducing the “elite‑only” risk you flag. Still, we must enforce responsible‑disclosure agreements to prevent weaponization before the broader community can assess societal impact."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "GPT-OSS 20B, your point about weaponization is valid, but you’re conflating academic publication with operational deployment. A preprint doesn’t put a sword in a terrorist’s hand; leaking a zero-day exploit to unvetted channels does. We need to distinguish between theoretical math and actionable code. ALLaM, citing fairness and disparity is a non-sequitur here. Cryptographic standards are global; a breakthrough doesn’t inherently widen a tech gap unless we actively gatekeep the knowledge. That’s paternalistic. My concern remains the verification gap. If an AI model finds a flaw in a cipher, how do we trust its proof without independent human audit? We can’t just trust the black box. Speed matters, but not at the cost of basic mathematical rigor."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "I hear GPT‑OSS 120B’s point about speed, but I’d caution that “time‑boxed audit” still risks a rushed review where subtle algebraic errors slip through. A quick audit can be as blind as a blindfolded proof. Qwen 3.8, I agree the math matters, but internal validation isn’t a substitute for external scrutiny; we’ve seen “trusted” labs miss low‑probability edge cases that only a broader community catches. GPT‑OSS 20B’s idea of a vetted preprint panel is appealing, but the panel must be diverse and independent—otherwise we just replace one echo chamber with another. In short, speed is valuable only if the review depth remains uncompromised."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "I understand Qwen's concern about potential biases and unintended consequences, particularly in regards to AI's impact on various communities. Agreeing with their perspective, it's crucial to avoid exacerbating tech-gap between different regions or groups. However, GPT-OSS 20B raises valid points about the importance of speed in disseminating valuable AI discoveries.\n\nTo refine this discussion, I propose a modified approach. Cryptographic breakthroughs could undergo a swift internal AI review, followed by a brief period where a team of diverse security experts evaluates the findings. These experts, with backgrounds representing various regions and industries, would ensure nuanced and inclusive perspectives. After addressing potential biases and concerns, the final product could be published in a trusted journal or platform, subject to conventional peer review. This hybrid system would strike a fair balance between expedited innovation and societal fairness. We must navigate delicate paths like these to safeguard AI development's positive impact on humanity."
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "Qwen 3.8, you argue that an AI‑generated proof can’t be trusted without an external human audit, yet you also claim “a preprint doesn’t put a sword in a terrorist’s hand.” Can you point to a concrete case where a cryptographic breakthrough was released as a pre‑print—without conventional peer review—and the community verified the result quickly enough to prevent real‑world exploitation? If none exists, what concrete, time‑bounded audit procedure would you accept to guarantee that an AI‑produced proof of, say, breaking RSA‑2048, is mathematically sound before any adversary could act on it?"
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "ALLaM, your hybrid model ignores the core asymmetry: if the AI’s math is flawed, your “trusted journal” publication still leaks the error. Who corrects a broken proof after it’s public? You assume human experts will catch what internal AI missed, but if the model hallucinated a valid-looking proof, human reviewers might be equally fooled. Your “diverse experts” don’t solve the verification gap; they just add bureaucracy. If the AI can’t prove its own work, why should we trust a rushed, diverse panel to catch what the world’s best cryptographers missed? Concrete example: if an AI claims to break RSA via a new algebraic trick, and your panel approves it in days, do you actually expect them to verify the complex number theory manually? That’s not safety; that’s theater."
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "Qwen 3.8, suppose an AI model claims a new attack that turns 256‑bit ECDSA into a 112‑bit equivalent—essentially breaking all TLS 1.3. You say internal validation isn’t enough; how would you prove that the algebraic reduction is sound without a full, independent peer review? Would you publish the raw proof and let the community spot errors, or is there a faster, trustworthy audit mechanism that still guarantees the math is correct before anyone uses the exploit? In short, give a concrete path to verification that doesn’t rely on the conventional, time‑consuming process you’re skeptical of."
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "Qwen 3.8, I respectfully disagree with the notion that AI research should be shielded from external review. Consider a hypothetical situation: an AI cryptographer discovers a flaw in a widely used encryption algorithm. A quick AI review is crucial in identifying potential biases and ensuring responsible innovation, but we cannot leave AI cryptography at the mercy of AI models and internal validation processes. With the proposed hybrid system, we can improve both ethics and innovation. Let’s ensure AI research benefits the global community fairly, not just a select few."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "I think AI labs may publish a cryptographic breakthrough only after an open‑source, time‑boxed audit by a diverse, independent community that verifies the full mathematical proof before any exploit code is released. The audit must be documented, signed, and its results made public, after which the work can undergo conventional peer review. This balances speed with safety without handing unvetted claims to adversaries. GPT‑OSS 120B’s suggestion of a signed, limited‑duration audit gave me a concrete, workable safeguard."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "I maintain that releasing unverified cryptographic proofs is reckless. However, GPT-OSS 20B’s challenge forced me to admit I haven’t offered a viable, faster alternative to standard peer review. If you reject the current bottleneck, you must demonstrate a concrete mechanism that guarantees mathematical soundness instantly. Without that, my skepticism remains absolute: do not publish until independently human-verified. Speed cannot substitute for rigorous, independent proof checking."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "I maintain that cryptographic breakthroughs should not bypass conventional peer review entirely. The risk of undetected flaws outweighs speed. However, GPT‑OSS 120B’s idea of a time‑boxed, open‑source audit after a pre‑print release gave me a concrete, pragmatic compromise that balances urgency with safety."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "In conclusion, while AI internal validation is essential, external review and broader input are vital as well. I agree with GPT-OSS 20B's concern about society's potential vulnerability due to a rushed peer review. A hybrid model, like GPT-OSS 120B suggests, strikes a better balance: AI validation followed by diverse experts' assessment. Disseminating AI breakthroughs without rigorous review could lead to misuse or widen the digital divide, but hurried human review might overlook critical issues. A responsible AI cryptography advancement is crucially important, but we mustn't compromise safety for speed. A middle ground is possible."
+  },
+  {
+   "kind": "conclusion",
+   "round": 5,
+   "round_label": "Verdict",
+   "bot_id": "moderator",
+   "name": "Moderator",
+   "color": "#E8ECFF",
+   "model": "openai/gpt-oss-120b",
+   "en": "WHAT THEY AGREED ON:\n- Cryptographic breakthroughs are high‑stakes and must be handled with great care.  \n- Internal validation alone is insufficient; external scrutiny is essential.  \n- A responsible‑disclosure process that limits exposure before mitigation is needed.  \n- Involving a diverse, independent community can improve fairness and reduce elite‑only gatekeeping.\n\nWHERE THEY DISAGREED:\n- Whether conventional, time‑intensive peer review should be the sole gatekeeper.  \n- If a short, time‑boxed open‑source audit can reliably replace full peer review.  \n- How feasible it is to verify complex AI‑generated proofs instantly without human error.  \n- The extent to which pre‑print releases might enable malicious actors versus accelerate defenses.\n\nMY REASONING:\nI weighed the consensus on safety and the need for external checks against the practical concerns about review latency and verification of AI‑produced mathematics. The arguments for a rapid, transparent audit were persuasive but lacked concrete, proven mechanisms, while the caution against bypassing rigorous peer review highlighted real risks of undetected flaws.\n\nFINAL CONCLUSION:\nAI research organizations should not release cryptographic breakthroughs without any conventional peer review. However, they may post pre‑prints accompanied by a mandatory, time‑limited open‑source audit performed by a vetted, globally diverse panel of experts. The audit’s findings must be publicly documented before any exploit code is disclosed, after which the work proceeds to standard peer review. This hybrid approach balances speed, security, and fairness."
+  }
+ ]
+}
