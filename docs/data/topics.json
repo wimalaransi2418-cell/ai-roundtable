@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-04T23:46:36+00:00",
+ "updated_at": "2026-12-05T07:25:42+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Severe weather chances increase with potential damaging winds and tornadoes in Midstate",
-   "question": "How should local authorities balance warning the public about severe weather with avoiding unnecessary panic?",
+   "headline": "Severe weather chances rise with risk of damaging winds and tornadoes in Midstate",
+   "question": "How should communities prepare for increasing severe weather risks in the Midwest?",
    "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "Ranking the top 10 college football conference championship games",
-   "question": "What criteria should be prioritized when ranking college football conference championship games?",
+   "headline": "Utah completes 19-point comeback in final seconds to win Big 12 title",
+   "question": "What factors contribute most to dramatic late-game comebacks in college football?",
    "source": "Google News"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Five ways Victor Wembanyama has elevated his game and the Spurs",
-   "question": "Will Victor Wembanyama's development fundamentally change the NBA's style of play?",
+   "headline": "Ohio State withdraws from bowl consideration citing injuries and draft prospects",
+   "question": "Should college teams prioritize player health over bowl game participation?",
    "source": "Google News"
   },
   {
    "id": "t3",
    "category": "world",
-   "headline": "Botswana Star diamond to tour globally before being cut and auctioned",
-   "question": "Should rare diamonds be displayed publicly before being sold, or sold directly to collectors?",
+   "headline": "South Africans express dissatisfaction as ANC returns to power after elections",
+   "question": "Is the ANC's return to power beneficial for South Africa's future development?",
    "source": "BBC News"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "China moves to regulate relationships between humans and robots",
-   "question": "What ethical considerations should guide China's regulation of human‑robot relationships?",
+   "headline": "Tech giants commit to ten AI development rules after meeting with the King",
+   "question": "Will voluntary AI development rules be enough to ensure safe AI advancement?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "science",
-   "headline": "Dolphin sightings reach record levels off Scotland's west coast",
-   "question": "Do increasing dolphin sightings indicate a healthier marine ecosystem or changes in reporting?",
+   "category": "tech",
+   "headline": "Bitcoin price falls to two-year low amid concerns over AI-driven encryption",
+   "question": "Can cryptocurrency recover from price drops caused by AI security concerns?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "health",
-   "headline": "Early flu surge records highest hospital patient numbers for this season",
-   "question": "What strategies can healthcare systems adopt to better manage early‑season flu surges?",
+   "category": "science",
+   "headline": "2026 marked as one of the most extraordinary weather years on record",
+   "question": "Are extreme weather patterns in 2026 primarily due to climate change or natural variability?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "business",
-   "headline": "OECD upgrades UK growth outlook while noting lingering inflation risks",
-   "question": "How reliable are OECD growth forecasts given current global economic uncertainties?",
+   "category": "health",
+   "headline": "Early flu surge leads to record hospital admissions for this time of year",
+   "question": "Should health systems increase flu vaccination campaigns ahead of early surges?",
    "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "trending",
-   "headline": "Mars dust observations from NASA's Perseverance rover reveal new insights",
-   "question": "What implications do recent Mars dust findings have for future crewed missions?",
-   "source": "Google Trends"
+   "category": "business",
+   "headline": "US jobs drop by 6,000 in November, raising questions before Fed rate decision",
+   "question": "Is the recent job decline a sign of a looming recession or a temporary fluctuation?",
+   "source": "BBC News"
   },
   {
    "id": "t9",
-   "category": "tech",
-   "headline": "Game companies urged to better protect children from loot box practices",
-   "question": "Should loot boxes be classified as gambling and subject to stricter regulation?",
-   "source": "BBC News"
+   "category": "trending",
+   "headline": "Chelsea vs Liverpool match draws massive global interest",
+   "question": "Will the Chelsea‑Liverpool rivalry continue to dominate global football viewership?",
+   "source": "Google Trends"
   }
  ]
 }
