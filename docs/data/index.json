@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261205-1136",
+   "started_at": "2026-12-05T11:36:37+00:00",
+   "question_en": "Should platform owners be allowed to restrict users from installing alternative operating systems on their devices?"
+  },
+  {
    "id": "20261204-2224",
    "started_at": "2026-12-04T22:24:04+00:00",
    "question_en": "Should AI systems be allowed to autonomously discover and publicly disclose cryptographic vulnerabilities without human oversight?"
