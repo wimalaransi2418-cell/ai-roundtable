@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-06T13:12:34+00:00",
+ "updated_at": "2026-12-06T21:45:26+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Weather Authority Alert: December 6, 2026",
-   "question": "How should individuals prepare for potential severe weather on this alert day?",
+   "headline": "Live updates: Monitoring damage across Alabama from severe weather",
+   "question": "What measures should be taken to improve Alabama's preparedness for future severe storms?",
    "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "Euro 2028 draw complexities and implications for co-hosts",
-   "question": "Should the Euro 2028 draw be redrawn to ensure a fairer competition?",
+   "headline": "Verstappen expresses strong emotions after a standout race drive",
+   "question": "Should Verstappen's emotional response be seen as a sign of competitive pressure in F1?",
    "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Manchester United's first win under Pochettino vs Coventry",
-   "question": "Can Pochettino's early win signal a lasting turnaround for Manchester United?",
+   "headline": "Gabriel's late header secures a point for Arsenal against Spurs",
+   "question": "Does Arsenal's reliance on late goals indicate deeper issues in their overall strategy?",
    "source": "BBC Sport"
   },
   {
    "id": "t3",
-   "category": "tech",
-   "headline": "Anthropic investor warns AI must stay under human control",
-   "question": "What mechanisms are most effective to keep advanced AI systems under human oversight?",
+   "category": "world",
+   "headline": "Iran permits women to ride motorcycles if they wear a hijab",
+   "question": "Does this conditional permission advance or hinder women's mobility rights in Iran?",
    "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "science",
-   "headline": "El Niño's role in global floods and wildfires this year",
-   "question": "To what extent should governments invest in climate mitigation to counter El Niño impacts?",
+   "category": "tech",
+   "headline": "Nvidia shares fall as AI concerns cause US market slide",
+   "question": "Are current AI-related market fluctuations a temporary reaction or a sign of longer-term risk?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "health",
-   "headline": "Early flu surge leads to record hospital admissions",
-   "question": "Are current flu vaccination strategies sufficient to handle early surges?",
+   "category": "science",
+   "headline": "El Niño's role in increasing floods and wildfires worldwide",
+   "question": "How should governments adapt climate policies to address El Niño‑driven extreme weather?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "business",
-   "headline": "Lessons from Warren Buffett's billion-dollar investment success",
-   "question": "Is emulating Warren Buffett's investment approach viable for average investors today?",
+   "category": "health",
+   "headline": "Early flu surge leads to record hospital admissions for the season",
+   "question": "What steps can health systems take to better manage unexpected flu surges?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "trending",
-   "headline": "Upcoming Formula 1 race draws global attention",
-   "question": "Will the upcoming F1 race introduce rule changes that affect competition balance?",
-   "source": "Google Trends"
-  },
-  {
-   "id": "t8",
-   "category": "tech",
-   "headline": "Nvidia shares fall as AI concerns weigh on US markets",
-   "question": "Will Nvidia's stock decline signal broader market skepticism about AI hype?",
+   "category": "business",
+   "headline": "Warren Buffett's investment success offers lessons for personal finance",
+   "question": "Which of Buffett's strategies are most applicable to average individual investors today?",
    "source": "BBC News"
   },
   {
-   "id": "t9",
+   "id": "t8",
    "category": "trending",
-   "headline": "NFL Week 13 matchups spark fan debates",
-   "question": "Which NFL Week 13 games will have the biggest impact on playoff races?",
+   "headline": "Search trend shows interest in NFL standings for 2026 season",
+   "question": "Will the 2026 NFL standings reshape fan engagement and league marketing strategies?",
    "source": "Google Trends"
+  },
+  {
+   "id": "t9",
+   "category": "tech",
+   "headline": "Tech giants adopt ten AI development rules after meeting with the King",
+   "question": "Will voluntary AI guidelines be enough to ensure responsible development globally?",
+   "source": "BBC News"
   }
  ]
 }
