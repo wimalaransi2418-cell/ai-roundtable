@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-05T23:04:02+00:00",
+ "updated_at": "2026-12-06T03:52:55+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "world",
-   "headline": "Greece tax website taken offline after cyber‑attack",
-   "question": "What steps should governments take to protect critical tax infrastructure from cyber threats?",
-   "source": "BBC News"
+   "category": "weather",
+   "headline": "Live radar: Tornado watch extended to 5 a.m. for parts of North Texas",
+   "question": "Should authorities issue longer tornado watches to improve public safety?",
+   "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "Hamilton praises Hadjar's Abu Dhabi pole position",
-   "question": "Does driver support among peers influence team dynamics in Formula 1?",
-   "source": "BBC Sport"
+   "headline": "Georgia holds off Texas to win third straight SEC football title",
+   "question": "Does Georgia's recent dominance indicate a shift in SEC power dynamics?",
+   "source": "Google News"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Manchester United secures first win under Pochettino against Coventry",
-   "question": "Can a new manager's early victory reliably predict long‑term success for a club?",
-   "source": "BBC Sport"
+   "headline": "Kopylov defeats Adesanya in UFC Saudi Arabia main event",
+   "question": "What does Kopylov's victory mean for the future of the middleweight division?",
+   "source": "Google News"
   },
   {
    "id": "t3",
-   "category": "tech",
-   "headline": "OpenAI and Anthropic's discovery triggers US encryption warning",
-   "question": "Should breakthroughs in AI prompt immediate regulatory action on encryption standards?",
+   "category": "world",
+   "headline": "Greece tax website taken offline after cyber‑attack",
+   "question": "How can governments better protect critical tax infrastructure from cyber threats?",
    "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "science",
-   "headline": "El Niño linked to increasing floods, wildfires worldwide",
-   "question": "How should policymakers adapt climate strategies to the growing impact of El Niño?",
+   "category": "tech",
+   "headline": "OpenAI and Anthropic claim discovery prompted US encryption warning",
+   "question": "Should AI research be subject to stricter government oversight after encryption concerns?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "health",
-   "headline": "Four meal swaps that could worsen hangovers",
-   "question": "Are dietary changes a practical way to reduce hangover severity for most people?",
+   "category": "science",
+   "headline": "El Niño drives floods, wildfires and severe weather worldwide",
+   "question": "Are current climate policies sufficient to mitigate El Niño‑related disasters?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "business",
-   "headline": "US job market sees unexpected drop of 6,000 jobs in November",
-   "question": "What factors could explain the sudden decline in US employment figures?",
+   "category": "health",
+   "headline": "Four meal swaps that may reduce hangover severity",
+   "question": "Which dietary changes are most effective for preventing hangovers?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "weather",
-   "headline": "Hazardous Weather Outlook for parts of North Carolina and Tennessee",
-   "question": "How effective are early hazardous weather outlooks in reducing community risk?",
-   "source": "Google News"
+   "category": "business",
+   "headline": "US jobs drop 6,000 in November ahead of Fed rate decision",
+   "question": "Will the recent job decline influence the Federal Reserve's upcoming policy?",
+   "source": "BBC News"
   },
   {
    "id": "t8",
    "category": "trending",
-   "headline": "Security tops recent Google Trends searches",
-   "question": "What underlying concerns are driving the surge in public interest about security?",
+   "headline": "Trending topic: “trust” dominates online searches",
+   "question": "What factors are driving the surge in interest around the concept of trust?",
    "source": "Google Trends"
   },
   {
    "id": "t9",
-   "category": "sports",
-   "headline": "Georgia football releases official depth chart for SEC Championship",
-   "question": "How much impact does a depth chart have on a team's performance in a championship game?",
-   "source": "Google News"
+   "category": "tech",
+   "headline": "Tech giants agree on ten AI development rules after meeting with the King",
+   "question": "Will voluntary AI guidelines from big tech be enough to ensure responsible development?",
+   "source": "BBC News"
   }
  ]
 }
