@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261206-1130",
+   "started_at": "2026-12-06T11:30:59+00:00",
+   "question_en": "Should CPU manufacturers be required to ship hardware‑level mitigations for discovered security flaws even if it reduces performance?"
+  },
+  {
    "id": "20261205-2213",
    "started_at": "2026-12-05T22:13:01+00:00",
    "question_en": "Should AI research organizations be permitted to release cryptographic breakthroughs without conventional peer review?"
