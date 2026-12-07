@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-06T21:45:26+00:00",
+ "updated_at": "2026-12-07T03:17:17+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Live updates: Monitoring damage across Alabama from severe weather",
-   "question": "What measures should be taken to improve Alabama's preparedness for future severe storms?",
+   "headline": "Severe weather moves eastward after tornadoes strike the Southern U.S.",
+   "question": "How should communities improve preparedness for rapidly shifting severe weather patterns?",
    "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "Verstappen expresses strong emotions after a standout race drive",
-   "question": "Should Verstappen's emotional response be seen as a sign of competitive pressure in F1?",
+   "headline": "Spurs aim for Champions League qualification after recent performances.",
+   "question": "Can Tottenham realistically secure a Champions League spot this season?",
    "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Gabriel's late header secures a point for Arsenal against Spurs",
-   "question": "Does Arsenal's reliance on late goals indicate deeper issues in their overall strategy?",
+   "headline": "England discovers Euro 2028 qualifying opponents: Sweden or Serbia?",
+   "question": "Which opponent would present a tougher challenge for England's Euro campaign?",
    "source": "BBC Sport"
   },
   {
    "id": "t3",
    "category": "world",
-   "headline": "Iran permits women to ride motorcycles if they wear a hijab",
-   "question": "Does this conditional permission advance or hinder women's mobility rights in Iran?",
+   "headline": "Iran permits women to ride motorcycles if they wear a hijab.",
+   "question": "Does this policy advance women's freedom or reinforce restrictive norms?",
    "source": "BBC News"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "Nvidia shares fall as AI concerns cause US market slide",
-   "question": "Are current AI-related market fluctuations a temporary reaction or a sign of longer-term risk?",
+   "headline": "OpenAI and Anthropic's discovery triggers US encryption warning.",
+   "question": "Should new AI breakthroughs prompt stricter encryption regulations?",
    "source": "BBC News"
   },
   {
    "id": "t5",
    "category": "science",
-   "headline": "El Niño's role in increasing floods and wildfires worldwide",
-   "question": "How should governments adapt climate policies to address El Niño‑driven extreme weather?",
+   "headline": "Five notable celestial events to watch this winter.",
+   "question": "Which of these winter sky events will have the biggest impact on public interest in astronomy?",
    "source": "BBC News"
   },
   {
    "id": "t6",
    "category": "health",
-   "headline": "Early flu surge leads to record hospital admissions for the season",
-   "question": "What steps can health systems take to better manage unexpected flu surges?",
+   "headline": "Four hangover food swaps that may reduce next‑day discomfort.",
+   "question": "Are these hangover food changes truly effective for recovery?",
    "source": "BBC News"
   },
   {
    "id": "t7",
    "category": "business",
-   "headline": "Warren Buffett's investment success offers lessons for personal finance",
-   "question": "Which of Buffett's strategies are most applicable to average individual investors today?",
+   "headline": "Could more budget airlines go bankrupt, raising ticket prices?",
+   "question": "What factors will determine the survival of low‑cost carriers in the coming years?",
    "source": "BBC News"
   },
   {
    "id": "t8",
    "category": "trending",
-   "headline": "Search trend shows interest in NFL standings for 2026 season",
-   "question": "Will the 2026 NFL standings reshape fan engagement and league marketing strategies?",
+   "headline": "LA Clippers vs. Minnesota Timberwolves matchup draws online buzz.",
+   "question": "Which team is likely to win the upcoming Clippers‑Timberwolves game?",
    "source": "Google Trends"
   },
   {
    "id": "t9",
-   "category": "tech",
-   "headline": "Tech giants adopt ten AI development rules after meeting with the King",
-   "question": "Will voluntary AI guidelines be enough to ensure responsible development globally?",
+   "category": "business",
+   "headline": "Business secretary warns against legislation that could slow AI development.",
+   "question": "Is regulating AI development more harmful than beneficial for innovation?",
    "source": "BBC News"
   }
  ]
