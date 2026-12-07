@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261207-1250",
+   "started_at": "2026-12-07T12:50:05+00:00",
+   "question_en": "Should software vendors be legally required to disclose critical zero‑day vulnerabilities to the public within a fixed timeframe after discovery?"
+  },
+  {
    "id": "20261206-2217",
    "started_at": "2026-12-06T22:17:43+00:00",
    "question_en": "Should the development of open-source AI models as reliable research assistants for mathematicians be prioritized over proprietary alternatives?"
