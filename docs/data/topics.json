@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-07T03:17:17+00:00",
+ "updated_at": "2026-12-07T15:00:15+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Severe weather moves eastward after tornadoes strike the Southern U.S.",
-   "question": "How should communities improve preparedness for rapidly shifting severe weather patterns?",
+   "headline": "Sunny and cooler weather returns, first alert weather day",
+   "question": "How will the shift to cooler, sunnier conditions affect local economies and daily routines?",
    "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "Spurs aim for Champions League qualification after recent performances.",
-   "question": "Can Tottenham realistically secure a Champions League spot this season?",
-   "source": "BBC Sport"
+   "headline": "NFL Week 13: Justin Jefferson shines as Bears continue win streak",
+   "question": "What factors are most influencing the Bears' sustained success this season?",
+   "source": "Google News"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "England discovers Euro 2028 qualifying opponents: Sweden or Serbia?",
-   "question": "Which opponent would present a tougher challenge for England's Euro campaign?",
-   "source": "BBC Sport"
+   "headline": "2026 CFP betting preview: strengths, faults and early predictions for every team",
+   "question": "Which college football team is most likely to defy the betting odds and win the championship?",
+   "source": "Google News"
   },
   {
    "id": "t3",
    "category": "world",
-   "headline": "Iran permits women to ride motorcycles if they wear a hijab.",
-   "question": "Does this policy advance women's freedom or reinforce restrictive norms?",
+   "headline": "OpenAI CEO says US government seeks closer ties with AI firms over security risks",
+   "question": "Should governments have a more direct role in overseeing AI development to mitigate security concerns?",
    "source": "BBC News"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "OpenAI and Anthropic's discovery triggers US encryption warning.",
-   "question": "Should new AI breakthroughs prompt stricter encryption regulations?",
+   "headline": "Anthropic investor warns AI must stay under human control to avoid extinction risk",
+   "question": "What regulatory measures could effectively ensure human oversight of advanced AI systems?",
    "source": "BBC News"
   },
   {
    "id": "t5",
    "category": "science",
-   "headline": "Five notable celestial events to watch this winter.",
-   "question": "Which of these winter sky events will have the biggest impact on public interest in astronomy?",
+   "headline": "From floods to wildfires, El Niño drives severe weather worldwide",
+   "question": "How should societies adapt their infrastructure to cope with the increasing impacts of El Niño?",
    "source": "BBC News"
   },
   {
    "id": "t6",
    "category": "health",
-   "headline": "Four hangover food swaps that may reduce next‑day discomfort.",
-   "question": "Are these hangover food changes truly effective for recovery?",
+   "headline": "Early flu surge sets record for hospital patients at this time of year",
+   "question": "What strategies could improve flu prevention and reduce hospital strain during early surges?",
    "source": "BBC News"
   },
   {
    "id": "t7",
    "category": "business",
-   "headline": "Could more budget airlines go bankrupt, raising ticket prices?",
-   "question": "What factors will determine the survival of low‑cost carriers in the coming years?",
+   "headline": "New 23‑hour‑a‑day Wall Street trading session launches",
+   "question": "Will extending trading hours benefit investors or increase market volatility?",
    "source": "BBC News"
   },
   {
    "id": "t8",
    "category": "trending",
-   "headline": "LA Clippers vs. Minnesota Timberwolves matchup draws online buzz.",
-   "question": "Which team is likely to win the upcoming Clippers‑Timberwolves game?",
+   "headline": "Taxes trending: public interest spikes amid policy debates",
+   "question": "What tax reforms would most effectively balance revenue needs with economic growth?",
    "source": "Google Trends"
   },
   {
    "id": "t9",
    "category": "business",
-   "headline": "Business secretary warns against legislation that could slow AI development.",
-   "question": "Is regulating AI development more harmful than beneficial for innovation?",
+   "headline": "India aims to become a chip powerhouse; obstacles examined",
+   "question": "Which obstacles are most critical for India to overcome to achieve global chip leadership?",
    "source": "BBC News"
   }
  ]
