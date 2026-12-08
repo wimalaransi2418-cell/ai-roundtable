@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-08T04:13:18+00:00",
+ "updated_at": "2026-12-08T16:31:28+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Can cold weather make you sick? Common cold myths debunked",
-   "question": "How much does cold weather actually affect susceptibility to colds?",
+   "headline": "El Niño causes unusually warm weather on US East Coast",
+   "question": "How should communities adapt to the increasing frequency of El Niño‑driven heatwaves?",
    "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "Former England cricket captain Knight announces retirement",
-   "question": "What impact will Knight's retirement have on England's future batting line‑up?",
+   "headline": "Pochettino's attacking tactics show promise but need more time",
+   "question": "Will Manchester City's new offensive approach translate into sustained success this season?",
    "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Two MLB pitchers convicted in six‑figure gambling scheme",
-   "question": "Should professional sports leagues impose stricter penalties for gambling violations?",
+   "headline": "16‑year‑old F1 prospect signals a shift in McLaren's development focus",
+   "question": "Can young talent like the 16‑year‑old driver accelerate McLaren's performance turnaround?",
    "source": "BBC Sport"
   },
   {
    "id": "t3",
-   "category": "world",
-   "headline": "New stained‑glass windows unveiled in Notre‑Dame Cathedral",
-   "question": "Do the new windows honor the cathedral’s heritage while embracing modern art?",
+   "category": "tech",
+   "headline": "OpenAI CEO says US seeks closer ties with AI firms over security concerns",
+   "question": "Should the government impose stricter oversight on AI companies to mitigate security risks?",
    "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "tech",
-   "headline": "OpenAI CEO says US wants closer ties with AI firms over security risks",
-   "question": "Is increased government collaboration with AI companies essential for national security?",
+   "category": "science",
+   "headline": "NASA releases first images from its new space telescope, revealing deep‑space details",
+   "question": "What scientific breakthroughs could arise from the new telescope's observations?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "science",
-   "headline": "NASA releases first images of the universe from new space telescope",
-   "question": "What new discoveries might these first images lead to about the early universe?",
+   "category": "health",
+   "headline": "Early flu season sees record hospital admissions for this time of year",
+   "question": "What measures can health systems take to better handle unexpected flu surges?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "health",
-   "headline": "Hospitals given two years to eradicate corridor care",
-   "question": "Can the target of eliminating corridor care be achieved without compromising patient safety?",
+   "category": "business",
+   "headline": "Parcel delivery companies may face tighter regulations amid service concerns",
+   "question": "Will stricter rules improve delivery reliability without harming industry growth?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "business",
-   "headline": "Wall Street launches new 23‑hour‑a‑day trading session",
-   "question": "Will continuous trading improve market efficiency or increase volatility?",
+   "category": "world",
+   "headline": "North Korea urges citizens to donate via app for new warships",
+   "question": "What are the implications of using digital platforms for military fundraising in authoritarian regimes?",
    "source": "BBC News"
   },
   {
    "id": "t8",
    "category": "trending",
-   "headline": "Google Trends shows surge in searches for George Pickens",
-   "question": "What factors are driving the recent spike in interest around George Pickens?",
+   "headline": "Arkheron game announced to leave Xbox Game Pass, sparking player backlash",
+   "question": "Should subscription services guarantee long‑term availability of games they host?",
    "source": "Google Trends"
   },
   {
    "id": "t9",
-   "category": "tech",
-   "headline": "India aims to become a chip powerhouse – challenges ahead",
-   "question": "What are the biggest obstacles India must overcome to lead in semiconductor manufacturing?",
+   "category": "business",
+   "headline": "Over 10,000 homes constructed on flood‑risk land this year, raising safety worries",
+   "question": "How can policymakers balance housing demand with the need to avoid flood‑prone development?",
    "source": "BBC News"
   }
  ]
