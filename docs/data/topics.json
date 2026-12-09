@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-08T16:31:28+00:00",
+ "updated_at": "2026-12-09T02:27:37+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "weather",
-   "headline": "El Niño causes unusually warm weather on US East Coast",
-   "question": "How should communities adapt to the increasing frequency of El Niño‑driven heatwaves?",
-   "source": "Google News"
+   "category": "world",
+   "headline": "World on borrowed time with AI safety, Microsoft warns",
+   "question": "How should governments balance AI innovation with safety regulations?",
+   "source": "BBC News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "Pochettino's attacking tactics show promise but need more time",
-   "question": "Will Manchester City's new offensive approach translate into sustained success this season?",
+   "headline": "Man Utd continue with baby steps despite lack of protests",
+   "question": "Is Manchester United’s gradual rebuilding strategy enough to regain top‑flight status?",
    "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "16‑year‑old F1 prospect signals a shift in McLaren's development focus",
-   "question": "Can young talent like the 16‑year‑old driver accelerate McLaren's performance turnaround?",
+   "headline": "Loss to Barca highlights Man City’s perceived decline",
+   "question": "Can Manchester City restore its dominance after the recent defeat to Barcelona?",
    "source": "BBC Sport"
   },
   {
    "id": "t3",
    "category": "tech",
-   "headline": "OpenAI CEO says US seeks closer ties with AI firms over security concerns",
-   "question": "Should the government impose stricter oversight on AI companies to mitigate security risks?",
+   "headline": "Anthropic limits new AI models over hacking concerns",
+   "question": "Do restrictions on advanced AI models hinder progress or protect security?",
    "source": "BBC News"
   },
   {
    "id": "t4",
    "category": "science",
-   "headline": "NASA releases first images from its new space telescope, revealing deep‑space details",
-   "question": "What scientific breakthroughs could arise from the new telescope's observations?",
+   "headline": "NASA releases first images from new space telescope",
+   "question": "What scientific breakthroughs could arise from the new telescope’s observations?",
    "source": "BBC News"
   },
   {
    "id": "t5",
    "category": "health",
-   "headline": "Early flu season sees record hospital admissions for this time of year",
-   "question": "What measures can health systems take to better handle unexpected flu surges?",
+   "headline": "Nigeria declared Ebola‑free after 42‑day monitoring",
+   "question": "What lessons from Nigeria’s eradication can inform future outbreak responses?",
    "source": "BBC News"
   },
   {
    "id": "t6",
    "category": "business",
-   "headline": "Parcel delivery companies may face tighter regulations amid service concerns",
-   "question": "Will stricter rules improve delivery reliability without harming industry growth?",
+   "headline": "Millions to receive £10 Christmas bonus – eligibility details",
+   "question": "Will a modest £10 bonus meaningfully boost consumer spending during the holidays?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "world",
-   "headline": "North Korea urges citizens to donate via app for new warships",
-   "question": "What are the implications of using digital platforms for military fundraising in authoritarian regimes?",
-   "source": "BBC News"
+   "category": "weather",
+   "headline": "NASA selects first vendors for space‑weather constellation",
+   "question": "How will the new space‑weather network improve forecasting of solar storms?",
+   "source": "Google News"
   },
   {
    "id": "t8",
    "category": "trending",
-   "headline": "Arkheron game announced to leave Xbox Game Pass, sparking player backlash",
-   "question": "Should subscription services guarantee long‑term availability of games they host?",
+   "headline": "Google Trends shows rising interest in “kraken vs sharks”",
+   "question": "What drives the surge in searches comparing kraken and sharks?",
    "source": "Google Trends"
   },
   {
    "id": "t9",
    "category": "business",
-   "headline": "Over 10,000 homes constructed on flood‑risk land this year, raising safety worries",
-   "question": "How can policymakers balance housing demand with the need to avoid flood‑prone development?",
+   "headline": "Nvidia’s non‑public China agreement disclosed to US Congress",
+   "question": "Should US policy restrict tech firms from secret deals with foreign governments?",
    "source": "BBC News"
   }
  ]
