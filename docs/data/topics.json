@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-09T02:27:37+00:00",
+ "updated_at": "2026-12-09T16:23:37+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "world",
-   "headline": "World on borrowed time with AI safety, Microsoft warns",
-   "question": "How should governments balance AI innovation with safety regulations?",
-   "source": "BBC News"
+   "category": "weather",
+   "headline": "Winter Weather Preparedness Week tips from GEMA and NWS",
+   "question": "How effective are seasonal preparedness campaigns in reducing weather‑related emergencies?",
+   "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "Man Utd continue with baby steps despite lack of protests",
-   "question": "Is Manchester United’s gradual rebuilding strategy enough to regain top‑flight status?",
+   "headline": "Australian captain Cummins receives boos as debutant Clayton scores century",
+   "question": "Do fan reactions to player performances reflect broader expectations of leadership in cricket?",
    "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Loss to Barca highlights Man City’s perceived decline",
-   "question": "Can Manchester City restore its dominance after the recent defeat to Barcelona?",
+   "headline": "England bowlers excel but recurring errors cost them in warm‑up match",
+   "question": "What changes should England's bowling strategy undergo to avoid repeat mistakes?",
    "source": "BBC Sport"
   },
   {
    "id": "t3",
-   "category": "tech",
-   "headline": "Anthropic limits new AI models over hacking concerns",
-   "question": "Do restrictions on advanced AI models hinder progress or protect security?",
+   "category": "world",
+   "headline": "Iran imposes public shutdown amid flu outbreak and gas shortages",
+   "question": "Should governments prioritize health measures over economic activity during simultaneous crises?",
    "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "science",
-   "headline": "NASA releases first images from new space telescope",
-   "question": "What scientific breakthroughs could arise from the new telescope’s observations?",
+   "category": "tech",
+   "headline": "Anthropic moves to block Claude AI misuse for security cracking",
+   "question": "Can AI developers effectively prevent malicious uses of their models?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "health",
-   "headline": "Nigeria declared Ebola‑free after 42‑day monitoring",
-   "question": "What lessons from Nigeria’s eradication can inform future outbreak responses?",
+   "category": "science",
+   "headline": "Elephant grave provides rare insight into early human life",
+   "question": "What does the elephant grave reveal about human‑elephant interactions in prehistory?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "business",
-   "headline": "Millions to receive £10 Christmas bonus – eligibility details",
-   "question": "Will a modest £10 bonus meaningfully boost consumer spending during the holidays?",
+   "category": "health",
+   "headline": "Nigeria declared Ebola‑free after completing 42‑day monitoring",
+   "question": "What lessons from Nigeria's Ebola response can inform future outbreak containment?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "weather",
-   "headline": "NASA selects first vendors for space‑weather constellation",
-   "question": "How will the new space‑weather network improve forecasting of solar storms?",
-   "source": "Google News"
+   "category": "business",
+   "headline": "UK government removes JCB from event over alleged digger sales to Russia",
+   "question": "How should governments handle companies accused of breaching sanctions?",
+   "source": "BBC News"
   },
   {
    "id": "t8",
    "category": "trending",
-   "headline": "Google Trends shows rising interest in “kraken vs sharks”",
-   "question": "What drives the surge in searches comparing kraken and sharks?",
+   "headline": "Spaceballs 2 official trailer released, sparking fan excitement",
+   "question": "Will the sequel capture the original's humor and appeal to new audiences?",
    "source": "Google Trends"
   },
   {
    "id": "t9",
-   "category": "business",
-   "headline": "Nvidia’s non‑public China agreement disclosed to US Congress",
-   "question": "Should US policy restrict tech firms from secret deals with foreign governments?",
-   "source": "BBC News"
+   "category": "trending",
+   "headline": "Supreme Court of the United States dominates online search trends",
+   "question": "How do recent Supreme Court decisions shape public perception of the judiciary?",
+   "source": "Google Trends"
   }
  ]
 }
