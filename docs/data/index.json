@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261209-1603",
+   "started_at": "2026-12-09T16:03:20+00:00",
+   "question_en": "Should web browsers require post‑quantum cryptographic signatures for all software updates to safeguard against future quantum attacks?"
+  },
+  {
    "id": "20261209-0113",
    "started_at": "2026-12-09T01:13:18+00:00",
    "question_en": "Should governments provide stronger financial incentives to revive antibiotic research and development?"
