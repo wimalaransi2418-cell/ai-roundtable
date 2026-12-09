@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261209-0113",
+   "started_at": "2026-12-09T01:13:18+00:00",
+   "question_en": "Should governments provide stronger financial incentives to revive antibiotic research and development?"
+  },
+  {
    "id": "20261208-0403",
    "started_at": "2026-12-08T04:03:19+00:00",
    "question_en": "Should AI-driven learned solvers replace traditional physics‑based methods for real‑time cloth simulation in interactive graphics?"
