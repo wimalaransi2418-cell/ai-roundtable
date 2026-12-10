@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-10T06:44:10+00:00",
+ "updated_at": "2026-12-10T23:57:11+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "weather",
-   "headline": "Houston weather: sunnier days ahead of weekend showers",
-   "question": "How might the upcoming sunnier weather affect local outdoor activities and energy use?",
-   "source": "Google News"
+   "category": "world",
+   "headline": "AI companies lobby Australia to amend copyright law, artists protest",
+   "question": "Should copyright rules be changed to accommodate AI-generated content?",
+   "source": "BBC News"
   },
   {
    "id": "t1",
-   "category": "sports",
-   "headline": "MLB players push back against salary cap amid lockout concerns",
-   "question": "Should Major League Baseball adopt a salary cap to promote competitive balance?",
-   "source": "Google News"
+   "category": "world",
+   "headline": "Canada reportedly developing its first foreign intelligence service",
+   "question": "Is it appropriate for Canada to establish a new overseas spy agency?",
+   "source": "BBC News"
   },
   {
    "id": "t2",
-   "category": "sports",
-   "headline": "Mbappe sets new Champions League record, Real Madrid defeats Arsenal",
-   "question": "Does Mbappe's record-breaking performance signal a shift in European football dominance?",
-   "source": "Google News"
+   "category": "tech",
+   "headline": "Hargreaves Lansdown customers face service outage after cyber‑attack",
+   "question": "How can financial firms better protect customers from cyber disruptions?",
+   "source": "BBC News"
   },
   {
    "id": "t3",
-   "category": "world",
-   "headline": "Super El Niño sparks fresh debate on climate change impacts",
-   "question": "What policies are most effective in mitigating the effects of extreme El Niño events?",
+   "category": "business",
+   "headline": "Nvidia reduces CEO's salary to $1 amid China spy investigation",
+   "question": "Do punitive pay cuts effectively address corporate governance issues?",
    "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "world",
-   "headline": "Federal Reserve raises US interest rates, hints at more hikes through 2027",
-   "question": "How will continued rate hikes influence the US housing market and consumer borrowing?",
+   "category": "weather",
+   "headline": "Met Office says 2027 likely to be hottest year on record globally",
+   "question": "What actions are needed to mitigate the impacts of record heat in 2027?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "tech",
-   "headline": "Companies urged to patch Microsoft software vulnerability promptly",
-   "question": "Are mandatory security patches a realistic expectation for all businesses?",
+   "category": "science",
+   "headline": "Elephant grave reveals rare insights into early human life",
+   "question": "What can this new fossil evidence tell us about human evolution?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "tech",
-   "headline": "Anthropic seeks to block Claude AI use in security system cracking",
-   "question": "Should AI developers be responsible for preventing misuse of their models?",
+   "category": "health",
+   "headline": "Flu admissions hit record high, NHS warns of a tough winter",
+   "question": "How should health systems prepare for unusually severe flu seasons?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "science",
-   "headline": "2027 projected to be hottest year on record, Met Office says",
-   "question": "What immediate actions should governments take to address record‑breaking heat trends?",
+   "category": "business",
+   "headline": "US inflation holds steady at 3.7%, price trends examined",
+   "question": "Will the current inflation rate ease pressure on consumers in the coming months?",
    "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "science",
-   "headline": "Tiny footprints reveal new nests of elusive dormouse species",
-   "question": "How can the discovery of dormouse nests inform broader conservation strategies?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Fury vs. Joshua fight could usher in a new era for heavyweight boxing",
+   "question": "Will a Fury‑Joshua matchup revitalize interest in heavyweight boxing?",
+   "source": "BBC Sport"
   },
   {
    "id": "t9",
-   "category": "trending",
-   "headline": "Tesla Model 3 continues to dominate searches and consumer interest",
-   "question": "Is the Tesla Model 3 the best‑value electric vehicle for the average driver?",
-   "source": "Google Trends"
+   "category": "sports",
+   "headline": "Real Madrid defeats Arsenal in six‑goal Champions League thriller",
+   "question": "What does this result indicate about the balance of power in European football?",
+   "source": "BBC Sport"
   }
  ]
 }
