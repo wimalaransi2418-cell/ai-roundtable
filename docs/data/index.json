@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261210-1750",
+   "started_at": "2026-12-10T17:50:12+00:00",
+   "question_en": "Should platforms that facilitate charitable donations be prohibited from charging fees that equal or exceed the donated amount?"
+  },
+  {
    "id": "20261209-1603",
    "started_at": "2026-12-09T16:03:20+00:00",
    "question_en": "Should web browsers require post‑quantum cryptographic signatures for all software updates to safeguard against future quantum attacks?"
