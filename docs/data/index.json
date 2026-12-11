@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261211-1907",
+   "started_at": "2026-12-11T19:07:39+00:00",
+   "question_en": "Should law enforcement be permitted to use phone‑extraction technology on activists without a warrant?"
+  },
+  {
    "id": "20261210-1750",
    "started_at": "2026-12-10T17:50:12+00:00",
    "question_en": "Should platforms that facilitate charitable donations be prohibited from charging fees that equal or exceed the donated amount?"
