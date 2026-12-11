@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-10T23:57:11+00:00",
+ "updated_at": "2026-12-11T14:51:51+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "world",
-   "headline": "AI companies lobby Australia to amend copyright law, artists protest",
-   "question": "Should copyright rules be changed to accommodate AI-generated content?",
-   "source": "BBC News"
+   "category": "weather",
+   "headline": "Cold temps hit Central Florida ahead of possible severe storms",
+   "question": "How should residents prepare for sudden temperature drops and storm threats?",
+   "source": "Google News"
   },
   {
    "id": "t1",
-   "category": "world",
-   "headline": "Canada reportedly developing its first foreign intelligence service",
-   "question": "Is it appropriate for Canada to establish a new overseas spy agency?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Hundreds of rugby head‑injury claims dismissed in landmark case",
+   "question": "Will this ruling change how sports organisations handle concussion lawsuits?",
+   "source": "BBC Sport"
   },
   {
    "id": "t2",
-   "category": "tech",
-   "headline": "Hargreaves Lansdown customers face service outage after cyber‑attack",
-   "question": "How can financial firms better protect customers from cyber disruptions?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "World Darts Championship seen as wide open this year",
+   "question": "Which player has the best chance to win the open championship?",
+   "source": "BBC Sport"
   },
   {
    "id": "t3",
-   "category": "business",
-   "headline": "Nvidia reduces CEO's salary to $1 amid China spy investigation",
-   "question": "Do punitive pay cuts effectively address corporate governance issues?",
+   "category": "world",
+   "headline": "India‑Bangladesh water treaty expires with no new agreement",
+   "question": "What impact could the lapse have on regional water security and relations?",
    "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "weather",
-   "headline": "Met Office says 2027 likely to be hottest year on record globally",
-   "question": "What actions are needed to mitigate the impacts of record heat in 2027?",
+   "category": "world",
+   "headline": "Canada reportedly building its first foreign intelligence service",
+   "question": "Is creating a new spy agency justified for Canada's national security?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "science",
-   "headline": "Elephant grave reveals rare insights into early human life",
-   "question": "What can this new fossil evidence tell us about human evolution?",
+   "category": "tech",
+   "headline": "AI firms lobby Australia to amend copyright law, artists protest",
+   "question": "Should copyright laws be updated to address AI‑generated content?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "health",
-   "headline": "Flu admissions hit record high, NHS warns of a tough winter",
-   "question": "How should health systems prepare for unusually severe flu seasons?",
+   "category": "tech",
+   "headline": "ChatGPT identifies possible stroke symptoms during tech support chat",
+   "question": "Can AI reliably detect medical emergencies in everyday conversations?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "business",
-   "headline": "US inflation holds steady at 3.7%, price trends examined",
-   "question": "Will the current inflation rate ease pressure on consumers in the coming months?",
+   "category": "science",
+   "headline": "Met Office scientists shocked by forecasted 2027 record heat",
+   "question": "How should policymakers respond to predictions of unprecedented heat in 2027?",
    "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "sports",
-   "headline": "Fury vs. Joshua fight could usher in a new era for heavyweight boxing",
-   "question": "Will a Fury‑Joshua matchup revitalize interest in heavyweight boxing?",
-   "source": "BBC Sport"
+   "category": "health",
+   "headline": "Study links professional footballers to double risk of motor neurone disease",
+   "question": "What measures should football leagues take to protect players' long‑term health?",
+   "source": "BBC News"
   },
   {
    "id": "t9",
-   "category": "sports",
-   "headline": "Real Madrid defeats Arsenal in six‑goal Champions League thriller",
-   "question": "What does this result indicate about the balance of power in European football?",
-   "source": "BBC Sport"
+   "category": "business",
+   "headline": "NHS Palantir contract projected to cost three times original estimate",
+   "question": "Are such cost overruns acceptable for large public‑sector tech projects?",
+   "source": "BBC News"
   }
  ]
 }
