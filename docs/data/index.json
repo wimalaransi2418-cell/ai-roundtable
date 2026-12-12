@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261212-1750",
+   "started_at": "2026-12-12T17:50:29+00:00",
+   "question_en": "Should companies be prohibited from enrolling customers in auto‑renewing subscriptions without explicit, informed consent?"
+  },
+  {
    "id": "20261211-1907",
    "started_at": "2026-12-11T19:07:39+00:00",
    "question_en": "Should law enforcement be permitted to use phone‑extraction technology on activists without a warrant?"
