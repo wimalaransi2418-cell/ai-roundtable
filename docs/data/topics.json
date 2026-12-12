@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-12T07:35:31+00:00",
+ "updated_at": "2026-12-12T23:57:06+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "weather",
-   "headline": "Houston weather: Heavy rain, strong storms possible this weekend",
-   "question": "How should residents prepare for the forecasted heavy rain and storms?",
-   "source": "Google News"
+   "category": "world",
+   "headline": "Belgium's prime minister resigns after failed budget negotiations",
+   "question": "What are the likely impacts of the Belgian PM's resignation on the country's budget process?",
+   "source": "BBC News"
   },
   {
    "id": "t1",
-   "category": "sports",
-   "headline": "Joshua beats Fury as Cardiff superfight disappoints fans",
-   "question": "What factors contributed to the underwhelming reception of the Joshua‑Fury fight?",
-   "source": "BBC Sport"
+   "category": "tech",
+   "headline": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "question": "How should airlines balance data security with passenger convenience after large breaches?",
+   "source": "BBC News"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "England to face Colombia and Denmark in World Cup draw",
-   "question": "Which opponent offers England the toughest challenge in the upcoming World Cup?",
+   "headline": "Man City draw with Chelsea in six-goal thriller after late own goal",
+   "question": "Did the late own goal unfairly determine the outcome of the Man City vs Chelsea match?",
    "source": "BBC Sport"
   },
   {
    "id": "t3",
-   "category": "world",
-   "headline": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-   "question": "What long‑term measures can the region take to mitigate cyclone and flood impacts?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "UFC 335 prelim results: Oliveira vs Lopes",
+   "question": "Should the UFC consider stricter health protocols for fighters after recent prelim results?",
+   "source": "Google News"
   },
   {
    "id": "t4",
-   "category": "tech",
-   "headline": "Ryanair and Jet2 hit by data breach affecting 575,000 passengers",
-   "question": "How can airlines improve data security to protect passenger information?",
-   "source": "BBC News"
+   "category": "weather",
+   "headline": "Orlando weekend forecast: chilly start, bright later, severe weather Sunday night",
+   "question": "How might the predicted severe weather on Sunday affect weekend plans in Orlando?",
+   "source": "Google News"
   },
   {
    "id": "t5",
    "category": "science",
-   "headline": "Rare bats receive £260,000 for home renovation to protect species",
-   "question": "Is investing in habitat renovation the most effective way to conserve rare bat populations?",
+   "headline": "2027 projected as world's hottest year, Met Office says 'virtually certain'",
+   "question": "What policies should governments adopt to address the projected record heat in 2027?",
    "source": "BBC News"
   },
   {
    "id": "t6",
    "category": "health",
-   "headline": "Outdated 'no water' advice for surgery patients scrapped by NHS",
-   "question": "What impact will the new guidance have on patient outcomes and hospital practices?",
+   "headline": "Flu cases hit record high in hospitals as NHS warns of a tough winter",
+   "question": "Are current NHS strategies sufficient to manage the surge in flu hospitalizations?",
    "source": "BBC News"
   },
   {
    "id": "t7",
    "category": "business",
-   "headline": "UK economy stalls in October but overall growth remains robust",
-   "question": "What are the main drivers behind the UK's stalled growth despite overall robustness?",
+   "headline": "UK economy stalls in October, but overall growth remains robust",
+   "question": "What factors are contributing to the UK's stalled economy despite overall growth?",
    "source": "BBC News"
   },
   {
    "id": "t8",
    "category": "trending",
-   "headline": "Price of gold today",
-   "question": "What factors are influencing today's gold price movements?",
+   "headline": "Havana syndrome: unexplained health incidents affecting diplomats and staff",
+   "question": "What explanations best account for the reported cases of Havana syndrome?",
    "source": "Google Trends"
   },
   {
    "id": "t9",
-   "category": "trending",
-   "headline": "Travel vaccine",
-   "question": "Should travelers be required to show proof of vaccination for international trips?",
-   "source": "Google Trends"
+   "category": "sports",
+   "headline": "Army vs. Navy 2026 game live updates: 127th rivalry clash draws fans",
+   "question": "Does the Army‑Navy game still hold cultural significance for younger audiences?",
+   "source": "Google News"
   }
  ]
 }
