@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261213-1708",
+   "started_at": "2026-12-13T17:08:30+00:00",
+   "question_en": "Should governments subsidize the development and distribution of engineered cooling fabrics to protect workers and vulnerable populations from extreme heat?"
+  },
+  {
    "id": "20261212-1750",
    "started_at": "2026-12-12T17:50:29+00:00",
    "question_en": "Should companies be prohibited from enrolling customers in auto‑renewing subscriptions without explicit, informed consent?"
