@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-14T04:57:02+00:00",
+ "updated_at": "2026-12-14T22:16:24+00:00",
  "items": [
   {
    "id": "t0",
    "category": "world",
-   "headline": "Burnham says he'll confront Putin if he joins G20 via video",
-   "question": "Should world leaders publicly challenge leaders like Putin in multilateral forums?",
-   "source": "BBC News"
+   "headline": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+   "source": "BBC News",
+   "question": "What do you make of this story: Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'?"
   },
   {
    "id": "t1",
-   "category": "tech",
-   "headline": "Anthropic CEO admits uncertainty about how AI models operate",
-   "question": "Is it acceptable for AI companies to deploy models they don't fully understand?",
-   "source": "BBC News"
+   "category": "world",
+   "headline": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+   "source": "BBC News",
+   "question": "What do you make of this story: Israel's new cabinet approves inquiry into 7 October 2023 attack?"
   },
   {
    "id": "t2",
-   "category": "science",
-   "headline": "£100m unused rocket component highlights Europe's space programme challenges",
-   "question": "Can Europe restructure its space strategy to better utilize costly assets?",
-   "source": "BBC News"
+   "category": "world",
+   "headline": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+   "source": "BBC News",
+   "question": "What do you make of this story: Russia confirms Christmas and New Year ceasefires in Ukraine?"
   },
   {
    "id": "t3",
-   "category": "health",
-   "headline": "NHS reports record high flu admissions, warns of a tough winter",
-   "question": "What measures should the NHS prioritize to manage the surge in flu cases?",
-   "source": "BBC News"
+   "category": "world",
+   "headline": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+   "source": "BBC News",
+   "question": "What do you make of this story: Nigeria is world's second-deadliest conflict nation after Ukraine - report?"
   },
   {
    "id": "t4",
-   "category": "business",
-   "headline": "BP agrees $3.6bn deal to exit North Sea after six decades",
-   "question": "Will BP's North Sea exit accelerate the transition to renewable energy?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Fury does not need to fight anymore - Warren",
+   "source": "BBC Sport",
+   "question": "What do you make of this story: Fury does not need to fight anymore - Warren?"
   },
   {
    "id": "t5",
-   "category": "weather",
-   "headline": "South Florida braces for storms with damaging winds and possible tornadoes",
-   "question": "How can communities in South Florida improve resilience against severe weather?",
-   "source": "Google News"
+   "category": "sports",
+   "headline": "Lack of response to Tarling death unbearable, says father",
+   "source": "BBC Sport",
+   "question": "What do you make of this story: Lack of response to Tarling death unbearable, says father?"
   },
   {
    "id": "t6",
    "category": "sports",
-   "headline": "Josh Allen leads Bills to high-scoring victory over Packers",
-   "question": "Does Allen's performance indicate the Bills are true championship contenders?",
-   "source": "Google News"
+   "headline": "Vasseur resigns as Ferrari team boss after difficult season",
+   "source": "BBC Sport",
+   "question": "What do you make of this story: Vasseur resigns as Ferrari team boss after difficult season?"
   },
   {
    "id": "t7",
    "category": "sports",
-   "headline": "NFL Week 14 analysis: key takeaways and fantasy implications",
-   "question": "Which Week 14 outcomes will most reshape the playoff picture?",
-   "source": "Google News"
+   "headline": "'Brain team & the professor' - how Hull City are defying the odds",
+   "source": "BBC Sport",
+   "question": "What do you make of this story: 'Brain team & the professor' - how Hull City are defying the odds?"
   },
   {
    "id": "t8",
-   "category": "trending",
-   "headline": "Meta experiences widespread outage affecting users globally",
-   "question": "What steps should large platforms take to prevent future service disruptions?",
-   "source": "Google Trends"
+   "category": "tech",
+   "headline": "UK must build more data centres to support AI, says ex-PM Blair",
+   "source": "BBC News",
+   "question": "What do you make of this story: UK must build more data centres to support AI, says ex-PM Blair?"
   },
   {
    "id": "t9",
-   "category": "trending",
-   "headline": "Fans question whether the Packers are still in the playoff race",
-   "question": "What factors most influence the Packers' chances of making the playoffs this season?",
-   "source": "Google Trends"
+   "category": "tech",
+   "headline": "Anthropic boss says 'we don't know how' AI models work",
+   "source": "BBC News",
+   "question": "What do you make of this story: Anthropic boss says 'we don't know how' AI models work?"
   }
  ]
 }
