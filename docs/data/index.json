@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261214-1842",
+   "started_at": "2026-12-14T18:42:46+00:00",
+   "question_en": "Should large language models such as DeepSeek‑v4.1 be released publicly without usage restrictions?"
+  },
+  {
    "id": "20261213-1708",
    "started_at": "2026-12-13T17:08:30+00:00",
    "question_en": "Should governments subsidize the development and distribution of engineered cooling fabrics to protect workers and vulnerable populations from extreme heat?"
