@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-13T13:08:17+00:00",
+ "updated_at": "2026-12-14T04:57:02+00:00",
  "items": [
   {
    "id": "t0",
    "category": "world",
-   "headline": "Canada and India to cut most bilateral tariffs, says Carney",
-   "question": "Will removing tariffs boost trade between Canada and India without harming domestic industries?",
+   "headline": "Burnham says he'll confront Putin if he joins G20 via video",
+   "question": "Should world leaders publicly challenge leaders like Putin in multilateral forums?",
    "source": "BBC News"
   },
   {
    "id": "t1",
-   "category": "sports",
-   "headline": "Fans vs owners clash creates Pochettino opening at Manchester United",
-   "question": "Should fan influence be a factor in appointing football managers?",
-   "source": "BBC Sport"
+   "category": "tech",
+   "headline": "Anthropic CEO admits uncertainty about how AI models operate",
+   "question": "Is it acceptable for AI companies to deploy models they don't fully understand?",
+   "source": "BBC News"
   },
   {
    "id": "t2",
-   "category": "sports",
-   "headline": "Australia draws first Test against New Zealand in a tight contest",
-   "question": "Can Australia regain dominance in Test cricket after this draw?",
-   "source": "BBC Sport"
+   "category": "science",
+   "headline": "£100m unused rocket component highlights Europe's space programme challenges",
+   "question": "Can Europe restructure its space strategy to better utilize costly assets?",
+   "source": "BBC News"
   },
   {
    "id": "t3",
-   "category": "tech",
-   "headline": "Ryanair and Jet2 suffer data breach affecting 575,000 passengers",
-   "question": "Are current airline data security measures sufficient to protect traveler information?",
+   "category": "health",
+   "headline": "NHS reports record high flu admissions, warns of a tough winter",
+   "question": "What measures should the NHS prioritize to manage the surge in flu cases?",
    "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "tech",
-   "headline": "Ethical hacker reveals critical flaws in modern cyber systems",
-   "question": "Should companies be required to disclose vulnerabilities found by ethical hackers?",
+   "category": "business",
+   "headline": "BP agrees $3.6bn deal to exit North Sea after six decades",
+   "question": "Will BP's North Sea exit accelerate the transition to renewable energy?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "science",
-   "headline": "Rare spider species discovered in Wales for the first time",
-   "question": "What does the discovery of a new spider species indicate about biodiversity in the UK?",
-   "source": "BBC News"
+   "category": "weather",
+   "headline": "South Florida braces for storms with damaging winds and possible tornadoes",
+   "question": "How can communities in South Florida improve resilience against severe weather?",
+   "source": "Google News"
   },
   {
    "id": "t6",
-   "category": "science",
-   "headline": "Met Office scientists shocked by record heat forecast for 2027",
-   "question": "How should policymakers respond to increasingly extreme heat predictions?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Josh Allen leads Bills to high-scoring victory over Packers",
+   "question": "Does Allen's performance indicate the Bills are true championship contenders?",
+   "source": "Google News"
   },
   {
    "id": "t7",
-   "category": "health",
-   "headline": "Flu cases hit record high in hospitals as NHS warns of tough winter",
-   "question": "What steps can the NHS take to manage the surge in flu admissions this winter?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "NFL Week 14 analysis: key takeaways and fantasy implications",
+   "question": "Which Week 14 outcomes will most reshape the playoff picture?",
+   "source": "Google News"
   },
   {
    "id": "t8",
-   "category": "weather",
-   "headline": "Severe weather threat builds across Florida, bringing heavy rain and tornado risk",
-   "question": "How can residents best prepare for the escalating severe weather risk in Florida?",
-   "source": "Google News"
+   "category": "trending",
+   "headline": "Meta experiences widespread outage affecting users globally",
+   "question": "What steps should large platforms take to prevent future service disruptions?",
+   "source": "Google Trends"
   },
   {
    "id": "t9",
    "category": "trending",
-   "headline": "G20 summit 2026 draws global attention amid economic and climate debates",
-   "question": "Will the 2026 G20 summit produce meaningful agreements on climate and economic policy?",
+   "headline": "Fans question whether the Packers are still in the playoff race",
+   "question": "What factors most influence the Packers' chances of making the playoffs this season?",
    "source": "Google Trends"
   }
  ]
