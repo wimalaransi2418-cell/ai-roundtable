@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-14T22:16:24+00:00",
+ "updated_at": "2026-12-15T16:38:57+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "world",
-   "headline": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-   "source": "BBC News",
-   "question": "What do you make of this story: Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'?"
+   "category": "weather",
+   "headline": "First accumulating snow of the season likely Wednesday for Omaha area",
+   "question": "How should residents prepare for early-season snowfall in the Omaha region?",
+   "source": "Google News"
   },
   {
    "id": "t1",
-   "category": "world",
-   "headline": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-   "source": "BBC News",
-   "question": "What do you make of this story: Israel's new cabinet approves inquiry into 7 October 2023 attack?"
+   "category": "sports",
+   "headline": "Messi thanks fans after winning third straight MVP award",
+   "question": "Does Messi's continued MVP streak reflect his individual brilliance or team dynamics?",
+   "source": "Google News"
   },
   {
    "id": "t2",
-   "category": "world",
-   "headline": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-   "source": "BBC News",
-   "question": "What do you make of this story: Russia confirms Christmas and New Year ceasefires in Ukraine?"
+   "category": "sports",
+   "headline": "49ers clinch NFC West as NFL playoff picture takes shape",
+   "question": "Will the 49ers' division win translate into a deep playoff run this season?",
+   "source": "Google News"
   },
   {
    "id": "t3",
    "category": "world",
-   "headline": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-   "source": "BBC News",
-   "question": "What do you make of this story: Nigeria is world's second-deadliest conflict nation after Ukraine - report?"
+   "headline": "Indian miners trapped underground since Sunday, rescue efforts ongoing",
+   "question": "What safety reforms are needed to prevent future mining accidents in India?",
+   "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "sports",
-   "headline": "Fury does not need to fight anymore - Warren",
-   "source": "BBC Sport",
-   "question": "What do you make of this story: Fury does not need to fight anymore - Warren?"
+   "category": "tech",
+   "headline": "Anthropic CEO admits uncertainty about how AI models work",
+   "question": "Should AI developers be required to fully understand their models before deployment?",
+   "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "sports",
-   "headline": "Lack of response to Tarling death unbearable, says father",
-   "source": "BBC Sport",
-   "question": "What do you make of this story: Lack of response to Tarling death unbearable, says father?"
+   "category": "science",
+   "headline": "Rare spider species discovered in Wales for first time",
+   "question": "How important is documenting new species for biodiversity conservation?",
+   "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "sports",
-   "headline": "Vasseur resigns as Ferrari team boss after difficult season",
-   "source": "BBC Sport",
-   "question": "What do you make of this story: Vasseur resigns as Ferrari team boss after difficult season?"
+   "category": "health",
+   "headline": "NHS scraps outdated 'no water' advice for surgery patients",
+   "question": "Will changing pre-surgery fluid guidelines improve patient outcomes?",
+   "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "sports",
-   "headline": "'Brain team & the professor' - how Hull City are defying the odds",
-   "source": "BBC Sport",
-   "question": "What do you make of this story: 'Brain team & the professor' - how Hull City are defying the odds?"
+   "category": "business",
+   "headline": "Sainsbury's suffers data breach amid rising cyber incidents",
+   "question": "What steps should retailers take to protect customer data from cyber threats?",
+   "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "tech",
-   "headline": "UK must build more data centres to support AI, says ex-PM Blair",
-   "source": "BBC News",
-   "question": "What do you make of this story: UK must build more data centres to support AI, says ex-PM Blair?"
+   "category": "trending",
+   "headline": "US housing market mortgage rates trending upward",
+   "question": "How will rising mortgage rates affect homebuyers and the broader economy?",
+   "source": "Google Trends"
   },
   {
    "id": "t9",
-   "category": "tech",
-   "headline": "Anthropic boss says 'we don't know how' AI models work",
-   "source": "BBC News",
-   "question": "What do you make of this story: Anthropic boss says 'we don't know how' AI models work?"
+   "category": "trending",
+   "headline": "Bob Woodward's latest investigative reports gain public attention",
+   "question": "What impact do high-profile investigative journalists have on public accountability?",
+   "source": "Google Trends"
   }
  ]
 }
