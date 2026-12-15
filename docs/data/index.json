@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261215-2245",
+   "started_at": "2026-12-15T22:45:52+00:00",
+   "question_en": "Should security researchers be allowed to publicly disclose zero‑day vulnerabilities when the vendor does not respond in a timely manner?"
+  },
+  {
    "id": "20261214-1842",
    "started_at": "2026-12-14T18:42:46+00:00",
    "question_en": "Should large language models such as DeepSeek‑v4.1 be released publicly without usage restrictions?"

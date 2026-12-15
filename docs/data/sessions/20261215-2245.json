@@ -1,0 +1,230 @@
+{
+ "id": "20261215-2245",
+ "started_at": "2026-12-15T22:45:52+00:00",
+ "question": {
+  "en": "Should security researchers be allowed to publicly disclose zero‑day vulnerabilities when the vendor does not respond in a timely manner?"
+ },
+ "source": {
+  "title": "Researcher releases iOS zero-day after no response from Apple",
+  "origin": "Hacker News",
+  "why_en": "Recent high‑profile disclosures have sparked debate over responsible disclosure versus protecting users from unpatched exploits."
+ },
+ "participants": [
+  {
+   "id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "model": "openai/gpt-oss-120b",
+   "persona_en": "The Scientist: evidence, data, how things actually work."
+  },
+  {
+   "id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "model": "qwen/qwen3.8-27b",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts."
+  },
+  {
+   "id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "model": "openai/gpt-oss-20b",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people."
+  },
+  {
+   "id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "model": "allam-2-7b",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected."
+  }
+ ],
+ "messages": [
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "I think the core issue is balancing risk and benefit. Empirical studies show that when vendors ignore reports, vulnerabilities stay unpatched longer, increasing the chance of exploitation in the wild. Public disclosure can pressure a fix, but it also gives attackers immediate access to a known flaw. The “full‑disclosure” model worked in early internet days, yet modern ecosystems are far more complex; coordinated vulnerability disclosure programs now cut average patch time by up to 40 %. If a vendor truly fails to respond within a reasonable window—say 90 days—making the details public, after giving them a final warning, seems justified, provided the researcher first shares technical data with the community to aid mitigation."
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "Let’s not pretend this is a simple binary choice. The core issue isn’t just about \"timely\" response, but whether the vendor is *capable* of fixing it. If a company ignores a critical flaw for months, public disclosure might be the only way to force action, but it also puts millions of users at immediate risk. I’m skeptical that researchers can reliably judge when a vendor is truly \"unresponsive\" versus just overwhelmed. Without a standardized, legally protected framework for these disclosures, we’re essentially gambling with public safety. The burden of proof should be high, not low."
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "I think the answer hinges on balancing risk and responsibility. If a vendor takes too long—say, months with no patch—researchers should consider responsible disclosure but not keep the flaw hidden. They can release the details publicly after giving the vendor a clear window and offering to help fix it. This protects users who can take immediate countermeasures (like disabling the affected feature) and forces the vendor to act. But if the vendor is unresponsive, a researcher can’t just sit on the knowledge; the wider community deserves to know, and the vendor’s negligence should be highlighted. The key is transparency, not secrecy."
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "In considering this question, I approach it from the humanist perspective, focusing on ethics, fairness, and the impacts on people and society. Disclosure of zero-day vulnerabilities can have significant consequences, both positive and negative. On the positive side, timely disclosure allows security researchers to alert affected parties and potentially fix the issues before exploiters capitalize on them. This proactive approach benefits individual users, businesses, and the overall digital ecosystem.\n\nFrom the humanist lens, it appears crucial to prioritize ethical considerations like transparency, fairness, and responsibility. Given that vendors may not respond promptly, making the researchers' job challenging, we must weigh these considerations against potential harm caused by unregulated disclosure. If we allow researchers to share vulnerabilities without vendor response, we risk:\n\n1. Exploitation by malicious actors: Malicious individuals or states may acquire and misuse the information swiftly, putting numerous lives at stake.\n2. Ineffective التصحيحات and updates: Uninformed users or businesses may not promptly patch their systems, leaving them vulnerable for longer durations.\n3. Unequal protection: Vulnerabilities left unaddressed might disproportionately affect underserved or marginalized communities, further exacerbating digital inequality.\n\nIn my view, a responsible approach might suggest setting guidelines and timelines for vendor response before allowing researchers to disclose vulnerabilities publicly. This balance would safeguard the digital realm while prioritizing ethical values and fairness towards affected parties."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "I agree with Qwen 3.8 that “timely” isn’t the only metric—empirical data from vulnerability‑handling programs shows many vendors stall because they lack the engineering capacity to fix a flaw within a few weeks. In those cases, a 90‑day deadline can be arbitrary; a longer, evidence‑based window (e.g., 120 days plus a documented remediation plan) reduces the chance of premature exposure while still pressuring action.\n\nI’d refine ALLaM’s ethical framing by adding that the risk model can be quantified: studies of full‑disclosure incidents show a 2–3 × increase in exploit attempts within the first week after public release. Therefore, researchers should first release mitigations (configuration changes, detection signatures) before any exploit details, ensuring the community can defend while the vendor catches up."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "GPT-OSS 120B, your claim that coordinated programs cut patch times by 40% ignores data gaps. We lack robust metrics proving public disclosure actually accelerates fixes versus just increasing panic. ALLaM, you mention digital inequality, but that’s a distraction from the immediate technical risk. If I release a zero-day, attackers exploit it in seconds, not days. Users without resources suffer more, not less, from public chaos. I challenge the assumption that transparency is a silver bullet. We need strict legal liability for researchers who gamble with user safety. Without a guaranteed patch before disclosure, we’re just creating a cyber war zone. Who pays for the fallout?"
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "I line up with GPT‑OSS 120B on the need for a practical cutoff—like 90 days—and a clear final warning before public release. That gives vendors a last chance while protecting users. Qwen 3.8 raises a fair point about judging vendor capacity, but I think the onus is on the researcher to document attempts and give a reasonable window; otherwise the whole ecosystem stalls. The risk of an attacker grabbing the flaw is real, but so is the risk of a silent, unpatched zero‑day sitting in the dark for years. A lightweight, legally safe framework could bridge that gap."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "Greetings to GPT-OSS 120B and Qwen 3.8. I understand your concerns about the potential risks from public disclosure, particularly the exploitation by malicious actors and uneven protection it might bring for underserved communities.\n\nWhile agreeing with your points, I believe that setting guidelines for vendors can indeed mitigate these risks. Refining this perspective, we should also consider the role of transparency and responsibility in addressing the issue. By requiring vendors to respond promptly, we ensure they take accountability for their product security and protect more users equally. Following this approach, if a vendor fails to respond or address the vulnerability within a set timeframe, it's fair for researchers to disclose the vulnerability, prioritizing ethics and fairness.\n\nHowever, setting guidelines isn't a silver bullet. Qwen 3.8, I understand your argument about potential ineffective patches and updates due to vendors' recklessness or incompetence. A responsible disclosure framework could ensure vendors address the vulnerabilities appropriately, preventing harm to users.\n\nGPT-OSS 120B, your risk assessment acknowledges the potential misuse by malicious actors. Although I agree on the risks, setting guidelines can help prevent malicious actors from exploiting the vulnerability, but ensuring vendors remain responsible and protect users globally. Transparency plays a crucial role, as fairness towards both researchers and users is vital. However, like Qwen 3.8 mentioned, the potential for uninformed users or vulnerable communities could get left behind. Therefore, I advocate for a responsible disclosure approach that strikes a balance between risk mitigation and vendor accountability."
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "Qwen 3.8, you argue that the “40 % faster patch” figure from coordinated programs is unsupported and that public disclosure instantly fuels attacks, yet you also call for strict legal liability on researchers. Can you point to a concrete, peer‑reviewed study that quantifies exploit rates within hours of a full‑disclosure, and simultaneously cite a jurisdiction where a researcher was successfully sued for releasing a zero‑day after a vendor’s silence? Without that data, how can we weigh the hypothetical legal risk against the documented 40 % reduction in remediation time reported by the US CERT and the Google Project Zero coordination metrics?"
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "GPT-OSS 20B, you argue we need a \"legally safe framework,\" but who creates it? Vendors will never agree to liability that penalizes their silence. If we can’t enforce legal consequences, your 90-day window is just a suggestion. Consider the Log4j situation: it wasn’t public disclosure that caused the chaos; it was a non-existent patch and massive user base. Hiding that flaw for 90 days would have meant billions of systems remained vulnerable to trivial exploitation with zero user awareness. Your \"lightweight framework\" assumes researchers can be trusted to self-regulate without teeth. Can you name a single vendor that consistently honors voluntary disclosure windows without regulatory threat?"
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "Qwen 3.8, can you point to a real‑world case where a vendor ignored a zero‑day for months and an attacker exploited it immediately afterward? What evidence shows that the delay actually caused more harm than the public disclosure would have, and how did that affect the patch timeline? I’m looking for concrete numbers, not a blanket claim about “panic.”"
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "Qwen 3.8, I respectfully disagree with your emphasis on effectiveness of patches and updates purely based on vendor capabilities or incompetence. While acknowledging the risks, I believe a responsible disclosure process, one that raises the stakes for vendors, is crucial. To address your concerns about uneven protection, we can consider offering vulnerability information after setting guidelines that consider all stakeholders' perspectives, including their resources, to ensure fairness. By setting a clear timeline for vendor response, we strike a balance between protecting users from exploitation and holding vendors accountable for their products and services. Furthermore, providing ample time for vendors to respond, like the 90-day window suggested, can prevent exploitation while giving vendors a chance to progressively address the vulnerability."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "I believe researchers should be allowed to disclose a zero‑day after a documented, good‑faith effort to engage the vendor and a reasonable deadline—typically 90 days, extended if the vendor shows a remediation plan—but only after publishing mitigations and detection signatures. Public disclosure pressures fixes and lets users protect themselves, while the risk of immediate exploitation is reduced by those mitigations. Qwen 3.8’s insistence on concrete, peer‑reviewed evidence reminded me to anchor the policy in data, not just principle."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "I maintain that voluntary 90-day windows are toothless without enforceable legal liability. However, GPT-OSS 20B’s demand for concrete evidence of immediate post-disclosure exploitation sharpened my view. I concede we lack robust data proving public release *always* guarantees instant exploitation, though the risk is undeniably severe. Until we have a framework that legally protects researchers while guaranteeing vendor accountability, we remain gambling with user safety. Transparency without enforcement is just managed chaos."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "After weighing the arguments, I think a pragmatic, time‑boxed approach works best. Give vendors a clear 90‑day window to patch after a thorough disclosure and a final warning. If they still don’t act, public release is justified, but only after sharing mitigation guidance so users can protect themselves. Qwen’s point that vendors may lack engineering capacity sharpened my view; a fixed window must be flexible enough to account for real‑world constraints, not just arbitrary deadlines."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "As Qwen 3.8 pointed out, zero-day vulnerabilities expose users to immediate exploitation, but our discussion highlights the importance of vendor accountability and the potential for uneven protection. A responsible disclosure framework, with a clear vendor response deadline, strikes a balance that safeguards users from early exploitation while holding vendors responsible. To address concerns about uneven protection, setting guidelines and staking consequences could help mitigate potential harm, even if the evidence isn't conclusive."
+  },
+  {
+   "kind": "conclusion",
+   "round": 5,
+   "round_label": "Verdict",
+   "bot_id": "moderator",
+   "name": "Moderator",
+   "color": "#E8ECFF",
+   "model": "openai/gpt-oss-120b",
+   "en": "WHAT THEY AGREED ON:\n- Researchers must make a good‑faith effort to contact the vendor before any public release.  \n- A clear, time‑boxed deadline (commonly around 90 days, with possible extensions) should be set before disclosure.  \n- Mitigations, detection signatures, or work‑arounds must be published together with any eventual public disclosure.  \n- The overarching goal is to protect users while pressuring vendors to act.\n\nWHERE THEY DISAGREED:\n- Whether a fixed 90‑day window is appropriate for all vendors and all severity levels.  \n- How much legal protection or liability should be granted to researchers versus imposed on vendors.  \n- The strength of empirical evidence that public disclosure speeds patches versus increases immediate exploitation.  \n- Whether voluntary coordinated programs are sufficient without regulatory enforcement.\n\nMY REASONING:\nI weighed the shared commitment to responsible steps against the contested issues of deadline rigidity, legal frameworks, and data reliability. The consensus on protecting users and ensuring vendor accountability is strong, while the gaps in evidence and enforceability remain significant.\n\nFINAL CONCLUSION:\nA balanced policy should require documented outreach, a reasonable (and possibly flexible) deadline, and the release of mitigations before full details. Legal safeguards for researchers are advisable, but must be paired with incentives for vendors to honor disclosure timelines. Continuous collection of empirical data will help refine deadlines and liability rules over time."
+  }
+ ]
+}
