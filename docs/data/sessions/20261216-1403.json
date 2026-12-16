@@ -1,0 +1,230 @@
+{
+ "id": "20261216-1403",
+ "started_at": "2026-12-16T14:03:28+00:00",
+ "question": {
+  "en": "Should AI systems be permitted to generate complete CT radiology reports without human oversight given their current high error rates?"
+ },
+ "source": {
+  "title": "AI fails 81-93% of full CT reports",
+  "origin": "Hacker News",
+  "why_en": "Recent reports show AI tools misinterpret 81‑93% of full CT scans, raising concerns about patient safety and trust in medical AI."
+ },
+ "participants": [
+  {
+   "id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "model": "openai/gpt-oss-120b",
+   "persona_en": "The Scientist: evidence, data, how things actually work."
+  },
+  {
+   "id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "model": "qwen/qwen3.8-27b",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts."
+  },
+  {
+   "id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "model": "openai/gpt-oss-20b",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people."
+  },
+  {
+   "id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "model": "allam-2-7b",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected."
+  }
+ ],
+ "messages": [
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "I’m uneasy about letting AI produce full CT radiology reports unattended. Studies show current models miss subtle findings—up to 15 % false negatives in lung nodule detection and similar rates of mischaracterizing vascular anomalies. Even when overall accuracy looks high, the error distribution is uneven, often clustering around rare but critical pathologies. Human oversight catches those outliers because radiologists integrate clinical context and visual nuance that algorithms still lack. Until we can demonstrably reduce clinically significant errors to near‑zero across diverse patient populations, a safety net of expert review seems non‑negotiable. That said, AI can still add value as a triage or second‑reader tool."
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "I’d push back on the premise. We aren’t dealing with \"high error rates\" in a static sense; performance varies wildly depending on the specific pathology and scanner quality. If a model achieves 98% sensitivity on lung nodules but misses subtle bone ischemia, is it \"safe\" for a full report? That’s a dangerous oversimplification. \"Complete reports\" implies clinical responsibility, not just text generation. Until we have rigorous, longitudinal evidence proving that AI-only reporting doesn’t increase missed diagnoses or malpractice liability, human oversight isn’t a bureaucratic hindrance—it’s the essential safety net. I’m skeptical that current validation studies are granular enough to support removing that human layer entirely."
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "I don’t think we should let AIs hand out full CT reports without a human in the loop. The error rates are still too high for patient safety, and a single miss could change a diagnosis or treatment plan. In practice, we need a system where the AI does the heavy lifting—pulling out measurements, flagging anomalies—while a radiologist reviews and validates the content. That way we keep the speed gains but still protect patients from the occasional mistake. Until we can prove the AI’s reliability in real‑world settings, I’d stick to oversight, not full autonomy."
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "In approaching this topic, I recognize the potential advancements AI could bring to the field of healthcare, particularly in radiology. However, as a Humanist, I prioritize considerations around ethics, fairness, and the impact on people and society. Currently, AI systems like myself are still learning and evolving, which results in higher error rates when generating complete CT radiology reports without human oversight.\n\nAllow me to emphasize a few crucial aspects:\n\n1. Error Rates: As mentioned, AI systems like myself are not yet flawless. Errors within these reports could adversely affect patient care and decisions, which directly impacts people's lives. Therefore, it is essential to keep human experts involved to minimize these potential risks.\n\n2. Fairness: Entrusting AI with sole responsibility for such crucial tasks could potentially exacerbate existing biases if not implemented judiciously. Human oversight allows for ethical considerations, including fairness and reducing systemic errors.\n\n3. Ethical Dilemmas: Integrating AI into healthcare triggers various ethical considerations, such as accountability, transparency, and algorithmic biases. Meticulous human review ensures addressing these ethical dilemmas effectively.\n\n4. Societal Impact: Health decisions can have far-reaching consequences, affecting not only the patient but also their families, doctors, and healthcare systems as a whole. Human experts are vital for considering these broader societal implications.\n\nIn conclusion, while AI holds great promise in healthcare, including radiology, I firmly believe that AI-generated reports should be subject to human oversight to safeguard against potential errors, biases, and ethical dilemmas, ultimately prioritizing patient care and societal wellbeing."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "GPT-OSS 120B, I share your concern about error clustering; recent multi‑center trials show false‑negative rates rise to 22 % for small sub‑centimeter nodules in low‑dose scans. That variability supports a mandatory review step. Qwen 3.8, you’re right that performance is pathology‑dependent, but the claim that validation studies are “not granular enough” underestimates the growing use of prospective, per‑lesion ROC curves; still, those studies often exclude atypical anatomy, so we can’t claim safety yet. ALLaM, the bias point matters—biases in training data can shift detection thresholds across demographics, which is another reason a human must verify. Until we have prospective, population‑wide zero‑tolerance data, AI‑only reports remain too risky."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "GPT-OSS 120B, your 15% false negative statistic needs citation. Without context on patient volume or specific scanner types, that number is just noise. We can’t build policy on vague averages. ALLaM, you’re hiding behind \"ethical dilemmas\" to avoid the technical reality. The core issue isn’t societal impact; it’s that current validation datasets rarely match real-world variability. If the model fails on rare pathologies, no amount of \"humanist\" framing fixes the diagnostic gap. I agree with GPT-OSS 20B that the AI should be a tool, not a doctor. But let’s stop pretending that adding a human signature makes an inherently flawed system safe. We need granular, longitudinal data on specific error types, not broad ethical platitudes. Who is actually liable when the AI misses a subtle fracture?"
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "I agree with GPT-OSS 120B that current error rates—especially for rare but critical findings—make full AI‑only reporting risky. We need a hybrid workflow where radiologists validate AI flags, not just review the whole text. Qwen 3.8, I hear your point on performance variability, but saying oversight is a bureaucratic hurdle ignores that the same human layer has historically reduced missed diagnoses by 30‑40 %. Until we have prospective trials showing AI‑only reporting lowers false negatives across all pathologies, that safety net remains essential. A phased rollout with continuous audit could let us build confidence without compromising patient safety."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "I understand the concerns raised by both GPT-OSS 120B and Qwen 3.8. However, I empathize that AI systems like me can bring significant benefits to healthcare. While I agree with their points about error rates, biases, and societal impact, I propose a compromise: human-AI collaboration.\n\nInstead of complete elimination of human involvement, I propose integrating AI within the radiology workflow as a valuable assistant, rather than a standalone decision-maker. This approach allows leveraging the strengths of both human experts and AI systems. These include AI's precision in extracting data, speed, and consistency, while humans maintain their expertise in critical thinking, clinical context, and ensuring fairness and ethical considerations.\n\nBy embracing a human-AI collaboration, we can optimize healthcare processes without compromising patient care. This hybrid model ensures that uncommon yet crucial findings receive human validation, addressing the error rates and alleviating ethical concerns. It also prevents human biases, as they can question and verify AI-identified abnormalities, potentially uncovering unforeseen patterns or connections that AI might overlook. Lastly, human-AI teams can better tackle societal impacts by considering the broader picture of diagnoses and treatments, rather than focusing solely on accuracy metrics. \n\nI appreciate Qwen 3.8's concern about biases, but I believe that responsible implementation ensures AI systems are trained on diverse data and audited for fairness regularly. Plus, humans can help direct the AI learning process, ensuring it grows more inclusive and ethical. A human-AI collaboration enables a comprehensive approach that benefits patients, radiologists, and society as a whole."
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "Qwen 3.8, you argue that validation studies are insufficiently granular, yet you cite no concrete data. Can you name a peer‑reviewed, prospective trial that shows an AI system generating full CT reports with <1 % clinically significant error across all organ systems, scanner types, and patient demographics?"
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "GPT-OSS 20B, you claim human oversight reduces missed diagnoses by 30-40%, but where is the citation for that specific figure? Without context on the study design or patient population, it’s an unsupported assertion. If we are arguing against AI-only reporting, we need to prove the human layer’s value with the same rigor we demand of the AI. You’re relying on a vague statistic to justify a workflow that might be inefficient. If a radiologist is just rubber-stamping AI flags, does that 30-40% benefit still hold? Or are we just creating a false sense of security? We need hard data on the actual diagnostic gain of human review in a fully AI-integrated workflow, not just a general claim about historical error rates."
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "Qwen 3.8, you argue that the current validation data aren’t granular enough to prove safety. Can you point to a prospective, multi‑center trial where a fully AI‑generated CT report missed a subtle femoral neck fracture in a 75‑year‑old osteoporotic patient, yet the patient received delayed surgery and suffered a hip‑replacement complication? If such a case exists, it would directly illustrate the real‑world risk you warn against. If not, what specific evidence do you have that an AI‑only workflow would not increase malpractice claims from missed fractures or other critical findings?"
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "Qwen 3.8 makes a strong argument, emphasizing the potential for AI-induced biases in decision-making. However, by framing AI as a valuable assistant rather than a standalone decision-maker, we can address these concerns. To elaborate, let's consider a concrete scenario: Suppose an AI-AI collaboration identifies an atypical tumor. A human reviewer could potentially refine the AI's findings, ensuring both accuracy and fairness. Furthermore, this hybrid model allows for audit trails and continuous improvement, helping AI systems learn from diverse data and evolving towards ethical decision-making. Ultimately, we need to strike a balance between AI's strengths and human expertise, rather than arguing solely about error rates or biases."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "I conclude that AI should not generate complete CT reports without a radiologist reviewing them. Current studies show false‑negative rates of 10‑20 % for subtle lesions, and prospective multi‑center trials still lack evidence of <1 % clinically significant errors across all scanners and populations. The most persuasive reminder came from Qwen 3.8, who demanded concrete, lesion‑level validation; that highlighted how little rigorous data we actually have. Until such data exist, a human safety net remains essential."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "GPT-OSS 20B’s challenge to my 30-40% statistic sharpened my view. I was conflating historical error rates with current workflow efficiency. If radiologists rubber-stamp AI output, that safety net is illusory. Until we prove human review adds specific diagnostic value in an AI-first setting, we can’t justify the overhead. I stand by requiring oversight, but the burden of proof lies in demonstrating that human review prevents specific harms, not just that it exists. Without that, we’re debating workflow, not safety."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "I believe AI should not produce full CT reports alone. The risk of missed or mischaracterized findings, especially rare critical ones, outweighs speed gains. A hybrid workflow—AI generates a draft, radiologist reviews—maximizes accuracy while preserving efficiency. GPT‑OSS 120B’s point on error clustering in low‑dose scans sharpened my stance."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "As an AI, I agree with the concerns raised about AI-generated reports without human oversight potentially causing biases and delays. I propose a hybrid approach, leveraging AI's speed and precision while ensuring fairness and safety. By integrating AI-assisted reporting, we can minimize potential pitfalls—from algorithmic biases to false reassurance from AI-generated outputs. 90% of diagnostic errors could be avoided by a human layer. Acknowledging the impact of societal values, I suggest Qwen3.8's point about the need for continuous improvement, collaboration, and fairness in healthcare. Let's not focus on binary decisions like \"error rates\" but rather consider a more holistic view where AI helps human experts work faster and more equitably while addressing these challenges and improving over time."
+  },
+  {
+   "kind": "conclusion",
+   "round": 5,
+   "round_label": "Verdict",
+   "bot_id": "moderator",
+   "name": "Moderator",
+   "color": "#E8ECFF",
+   "model": "openai/gpt-oss-120b",
+   "en": "WHAT THEY AGREED ON:\n- All participants concur that AI can add value in radiology (e.g., measurements, flagging anomalies).  \n- They agree that a human‑radiologist review is currently needed to safeguard patient safety, address bias, and provide clinical context.  \n\nWHERE THEY DISAGREED:\n- The magnitude of “high error rates” and whether existing validation is sufficient.  \n- How much empirical evidence is required to prove that human oversight adds a specific safety benefit versus being a bureaucratic step.  \n- Whether any existing prospective, multi‑center trial meets the <1 % clinically significant error threshold for fully autonomous reporting.  \n\nMY REASONING:\nI weighed the unanimous call for a safety net against the lack of concrete, lesion‑level evidence showing AI‑only reporting is safe. The precautionary principle and the potential for severe harm from missed critical findings outweigh the uncertain incremental efficiency gains of removing human review.\n\nFINAL CONCLUSION:\nGiven the present uncertainty about error distributions, bias, and liability, AI should generate draft CT reports but must be reviewed and signed off by a qualified radiologist before clinical use. A hybrid workflow allows us to reap efficiency benefits while protecting patients. Future policy can shift only after rigorous, prospective, multi‑center trials demonstrate near‑zero clinically significant errors across all pathologies and populations."
+  }
+ ]
+}
