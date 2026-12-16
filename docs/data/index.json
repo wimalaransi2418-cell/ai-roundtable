@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261216-2232",
+   "started_at": "2026-12-16T22:32:05+00:00",
+   "question_en": "Should AI-generated problem‑solving methods be accepted as legitimate scientific contributions without prior human verification?"
+  },
+  {
    "id": "20261216-1403",
    "started_at": "2026-12-16T14:03:28+00:00",
    "question_en": "Should AI systems be permitted to generate complete CT radiology reports without human oversight given their current high error rates?"
