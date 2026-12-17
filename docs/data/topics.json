@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-16T18:49:58+00:00",
+ "updated_at": "2026-12-17T00:51:26+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "world",
-   "headline": "US envoys attend largest Ukraine‑Russia prisoner swap",
-   "question": "What impact could this large prisoner exchange have on the ongoing conflict?",
-   "source": "BBC News"
+   "category": "weather",
+   "headline": "Snow moves through much of New Hampshire with high wind gusts ahead",
+   "question": "How should residents prepare for the upcoming snow and wind conditions?",
+   "source": "Google News"
   },
   {
    "id": "t1",
-   "category": "tech",
-   "headline": "US states file lawsuit against OpenAI, Anthropic, Google over AI risks",
-   "question": "Should states be able to restrict AI development to protect public safety?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+   "question": "Will Nyoni's performance signal a lasting change in Anfield's playing style?",
+   "source": "BBC Sport"
   },
   {
    "id": "t2",
-   "category": "science",
-   "headline": "Conservation efforts aim to restore Scotland's rare bird population",
-   "question": "Are current conservation strategies sufficient to ensure the bird's long‑term survival?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "NBA franchise awards: potential new teams in Vegas and Seattle discussed",
+   "question": "What impact would adding NBA teams in Vegas and Seattle have on the league?",
+   "source": "Google News"
   },
   {
    "id": "t3",
-   "category": "health",
-   "headline": "Weight‑loss injections gaining popularity during the holiday season",
-   "question": "Do the benefits of weight‑loss jabs outweigh potential health risks?",
+   "category": "world",
+   "headline": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+   "question": "Do large-scale prisoner swaps improve diplomatic relations in conflicts?",
    "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "business",
-   "headline": "UK inflation steadies as lower fuel prices offset rising food costs",
-   "question": "Will the current inflation trend hold as other economic pressures emerge?",
+   "category": "world",
+   "headline": "Cuba announces release of over 700 prisoners ahead of Christmas",
+   "question": "What are the potential social effects of Cuba's mass prisoner release?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "weather",
-   "headline": "Florida faces extreme weather threats, residents express concern",
-   "question": "How can Florida better prepare for increasingly severe weather events?",
-   "source": "Google News"
+   "category": "tech",
+   "headline": "US states sue OpenAI, Anthropic, Google over alleged 'ultrahazardous' AI",
+   "question": "Should AI developers be legally liable for potential hazards of their models?",
+   "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "sports",
-   "headline": "Welsh clubs deemed unlikely candidates for Premier League promotion",
-   "question": "What barriers prevent Welsh teams from joining the Premier League?",
-   "source": "BBC Sport"
+   "category": "science",
+   "headline": "Charting a comeback for one of Scotland's rarest birds",
+   "question": "What strategies are most effective for restoring rare bird populations?",
+   "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "sports",
-   "headline": "Newcastle United unveils plans for a new stadium development",
-   "question": "Will the new stadium boost Newcastle United's performance and local economy?",
-   "source": "BBC Sport"
+   "category": "health",
+   "headline": "More than £9bn in Covid fraud still unrecovered, MPs warn",
+   "question": "How can governments better prevent large-scale fraud during health emergencies?",
+   "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "sports",
-   "headline": "NFL playoff picture: Bills, Bears among seven teams that can clinch in Week 15",
-   "question": "Which factors will be most decisive in determining the final playoff lineup?",
-   "source": "Google News"
+   "category": "business",
+   "headline": "UK inflation steadies as cheaper fuel offsets higher food costs",
+   "question": "Will the current inflation trend sustain without further economic shocks?",
+   "source": "BBC News"
   },
   {
    "id": "t9",
    "category": "trending",
-   "headline": "Owen Wilson trends across search platforms",
-   "question": "What recent events have sparked the renewed interest in Owen Wilson?",
+   "headline": "Duke vs UCLA matchup draws attention in college basketball",
+   "question": "Which team has the tactical edge in the upcoming Duke-UCLA game?",
    "source": "Google Trends"
   }
  ]
