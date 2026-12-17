@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-17T07:03:22+00:00",
+ "updated_at": "2026-12-17T14:12:50+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "weather",
-   "headline": "Slight chance of snow Wednesday evening in Omaha area",
-   "question": "How should residents prepare for a brief snowfall in terms of travel and safety?",
-   "source": "Google News"
+   "category": "world",
+   "headline": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+   "source": "BBC News",
+   "question": "What do you make of this story: Congress to vote on overriding Trump after he vetoes new Epstein bill?"
   },
   {
    "id": "t1",
-   "category": "sports",
-   "headline": "Nuggets trade Gordon to Clippers for Hachimura, Jones, Dunn",
-   "question": "Will the Nuggets' new roster improve their playoff prospects this season?",
-   "source": "Google News"
+   "category": "world",
+   "headline": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+   "source": "BBC News",
+   "question": "What do you make of this story: Sara Duterte ousted as Philippines vice-president and banned from politics?"
   },
   {
    "id": "t2",
-   "category": "sports",
-   "headline": "Luka Dončić scores 31 first‑quarter points, breaking Kobe Bryant record",
-   "question": "Does Dončić's early scoring surge signal a shift in the Lakers' offensive strategy?",
-   "source": "Google News"
+   "category": "world",
+   "headline": "TikTok fined €1.9bn and told to stop 'addictive features'",
+   "source": "BBC News",
+   "question": "What do you make of this story: TikTok fined €1.9bn and told to stop 'addictive features'?"
   },
   {
    "id": "t3",
-   "category": "tech",
-   "headline": "US states sue OpenAI, Anthropic, Google over alleged 'ultrahazardous' AI",
-   "question": "Should AI developers be legally liable for potential societal risks of their models?",
-   "source": "BBC News"
+   "category": "world",
+   "headline": "Teacher fined for taping children's mouths in Swedish preschool class",
+   "source": "BBC News",
+   "question": "What do you make of this story: Teacher fined for taping children's mouths in Swedish preschool class?"
   },
   {
    "id": "t4",
-   "category": "tech",
-   "headline": "Meta rolls out teen safety changes in US after $18 bn settlement",
-   "question": "Are Meta's new teen protections sufficient to address concerns about platform misuse?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "McIlroy goes close to hole-in-one with putter",
+   "source": "BBC Sport",
+   "question": "What do you make of this story: McIlroy goes close to hole-in-one with putter?"
   },
   {
    "id": "t5",
-   "category": "science",
-   "headline": "UK projected to experience its warmest year on record in 2026",
-   "question": "What policy steps are needed to mitigate the impacts of an increasingly warm UK climate?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Belgian FA considers legal action against Fifa over Balogun",
+   "source": "BBC Sport",
+   "question": "What do you make of this story: Belgian FA considers legal action against Fifa over Balogun?"
   },
   {
    "id": "t6",
-   "category": "science",
-   "headline": "Ursid meteor shower set to illuminate night sky this week",
-   "question": "How can amateur astronomers best observe the upcoming Ursid meteor shower?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Ferrari want 'confident humility' from new team boss",
+   "source": "BBC Sport",
+   "question": "What do you make of this story: Ferrari want 'confident humility' from new team boss?"
   },
   {
    "id": "t7",
-   "category": "health",
-   "headline": "NHS warns critically low blood stocks could force surgery cancellations",
-   "question": "What measures can the NHS take to stabilize blood supplies and avoid cancellations?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "England's World Cup group stage TV picks revealed",
+   "source": "BBC Sport",
+   "question": "What do you make of this story: England's World Cup group stage TV picks revealed?"
   },
   {
    "id": "t8",
-   "category": "business",
-   "headline": "Interest rate decision expected to be on a knife‑edge vote",
-   "question": "How might a marginal change in interest rates affect consumer borrowing this quarter?",
-   "source": "BBC News"
+   "category": "tech",
+   "headline": "TikTok fined €1.9bn and told to stop 'addictive features'",
+   "source": "BBC News",
+   "question": "What do you make of this story: TikTok fined €1.9bn and told to stop 'addictive features'?"
   },
   {
    "id": "t9",
-   "category": "trending",
-   "headline": "SpaceX trending worldwide amid upcoming launch activities",
-   "question": "What are the broader implications of SpaceX's next launch for commercial space travel?",
-   "source": "Google Trends"
+   "category": "tech",
+   "headline": "A company has been hacked and my data has been stolen - what should I do?",
+   "source": "BBC News",
+   "question": "What do you make of this story: A company has been hacked and my data has been stolen - what should I do??"
   }
  ]
 }
