@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261217-0922",
+   "started_at": "2026-12-17T09:22:31+00:00",
+   "question_en": "Should governments be permitted to enact privacy legislation that significantly reduces individual data protection in the name of public interest?"
+  },
+  {
    "id": "20261216-2232",
    "started_at": "2026-12-16T22:32:05+00:00",
    "question_en": "Should AI-generated problem‑solving methods be accepted as legitimate scientific contributions without prior human verification?"
