@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-17T19:40:00+00:00",
+ "updated_at": "2026-12-17T23:30:46+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "world",
-   "headline": "Sicily proposes €500 monthly stipend to retain young residents",
-   "question": "Will a modest financial incentive be enough to curb youth out‑migration from Sicily?",
-   "source": "BBC News"
+   "category": "weather",
+   "headline": "Christmas travel weather: Holiday storm threatens flight delays",
+   "question": "How should travelers adjust their plans in response to the forecasted holiday storm?",
+   "source": "Google News"
   },
   {
    "id": "t1",
-   "category": "world",
-   "headline": "UN loss‑and‑damage climate fund disburses first payments to five nations",
-   "question": "How effective will the initial disbursements be in addressing climate‑related losses in recipient countries?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Third seed Price knocked out of World Championship",
+   "question": "Does Price's early exit signal a shift in competitive balance for the championship?",
+   "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Lazio leads Serie A amid fan protests and relegation fears",
-   "question": "Can Lazio sustain its surprise top‑position despite the unrest among rival clubs' supporters?",
+   "headline": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+   "question": "Will the upcoming EFL Cup semis reshape the expectations for the participating clubs?",
    "source": "BBC Sport"
   },
   {
    "id": "t3",
-   "category": "sports",
-   "headline": "Rory McIlroy nearly scores a hole‑in‑one with his putter",
-   "question": "What does McIlroy’s near hole‑in‑one say about the role of luck versus skill in golf?",
-   "source": "BBC Sport"
+   "category": "world",
+   "headline": "Five countries first to receive cash from UN loss and damage climate fund",
+   "question": "Is the UN loss and damage fund an effective mechanism for supporting vulnerable nations?",
+   "source": "BBC News"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "TikTok fined €1.9 bn and ordered to remove addictive design features",
-   "question": "Will the hefty fine compel TikTok to redesign its platform to prioritize user well‑being?",
+   "headline": "TikTok fined €1.9bn and told to stop 'addictive features'",
+   "question": "Will the €1.9bn fine compel TikTok to redesign its platform to reduce addictive features?",
    "source": "BBC News"
   },
   {
    "id": "t5",
    "category": "tech",
-   "headline": "US states file lawsuit against OpenAI, Anthropic and Google over AI risks",
-   "question": "Should U.S. states have the authority to regulate AI developers to prevent potential hazards?",
+   "headline": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "question": "Should states have the authority to restrict AI development to prevent potential hazards?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "weather",
-   "headline": "2026 projected to be the UK's warmest year on record",
-   "question": "What policies are needed to mitigate the impacts of an increasingly hot UK climate?",
+   "category": "science",
+   "headline": "Why it matters that 2026 will become UK's warmest year on record",
+   "question": "What implications does the projected 2026 heat have for UK climate policy?",
    "source": "BBC News"
   },
   {
    "id": "t7",
    "category": "health",
-   "headline": "Health officials issue flu warning ahead of Christmas celebrations",
-   "question": "How can the public balance holiday gatherings with the risk of spreading influenza?",
+   "headline": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
+   "question": "How can the NHS address critically low blood supplies to avoid surgery cancellations?",
    "source": "BBC News"
   },
   {
    "id": "t8",
    "category": "business",
-   "headline": "UK interest rates held at 4% after a close vote, future rise possible",
-   "question": "What factors will influence whether the Bank of England raises rates in the coming months?",
+   "headline": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+   "question": "Will the rescue of Poundland ensure long-term job security for its workforce?",
    "source": "BBC News"
   },
   {
    "id": "t9",
    "category": "trending",
-   "headline": "Google Trends shows rising interest in Panathinaikos vs Brighton match",
-   "question": "What drives spikes in online searches for lesser‑known football fixtures like Panathinaikos vs Brighton?",
+   "headline": "when is secret wars coming out",
+   "question": "When can fans expect the release of the new Secret Wars series, and what impact will it have on the Marvel universe?",
    "source": "Google Trends"
   }
  ]
