@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-17T14:12:50+00:00",
+ "updated_at": "2026-12-17T19:40:00+00:00",
  "items": [
   {
    "id": "t0",
    "category": "world",
-   "headline": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
-   "source": "BBC News",
-   "question": "What do you make of this story: Congress to vote on overriding Trump after he vetoes new Epstein bill?"
+   "headline": "Sicily proposes €500 monthly stipend to retain young residents",
+   "question": "Will a modest financial incentive be enough to curb youth out‑migration from Sicily?",
+   "source": "BBC News"
   },
   {
    "id": "t1",
    "category": "world",
-   "headline": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-   "source": "BBC News",
-   "question": "What do you make of this story: Sara Duterte ousted as Philippines vice-president and banned from politics?"
+   "headline": "UN loss‑and‑damage climate fund disburses first payments to five nations",
+   "question": "How effective will the initial disbursements be in addressing climate‑related losses in recipient countries?",
+   "source": "BBC News"
   },
   {
    "id": "t2",
-   "category": "world",
-   "headline": "TikTok fined €1.9bn and told to stop 'addictive features'",
-   "source": "BBC News",
-   "question": "What do you make of this story: TikTok fined €1.9bn and told to stop 'addictive features'?"
+   "category": "sports",
+   "headline": "Lazio leads Serie A amid fan protests and relegation fears",
+   "question": "Can Lazio sustain its surprise top‑position despite the unrest among rival clubs' supporters?",
+   "source": "BBC Sport"
   },
   {
    "id": "t3",
-   "category": "world",
-   "headline": "Teacher fined for taping children's mouths in Swedish preschool class",
-   "source": "BBC News",
-   "question": "What do you make of this story: Teacher fined for taping children's mouths in Swedish preschool class?"
+   "category": "sports",
+   "headline": "Rory McIlroy nearly scores a hole‑in‑one with his putter",
+   "question": "What does McIlroy’s near hole‑in‑one say about the role of luck versus skill in golf?",
+   "source": "BBC Sport"
   },
   {
    "id": "t4",
-   "category": "sports",
-   "headline": "McIlroy goes close to hole-in-one with putter",
-   "source": "BBC Sport",
-   "question": "What do you make of this story: McIlroy goes close to hole-in-one with putter?"
+   "category": "tech",
+   "headline": "TikTok fined €1.9 bn and ordered to remove addictive design features",
+   "question": "Will the hefty fine compel TikTok to redesign its platform to prioritize user well‑being?",
+   "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "sports",
-   "headline": "Belgian FA considers legal action against Fifa over Balogun",
-   "source": "BBC Sport",
-   "question": "What do you make of this story: Belgian FA considers legal action against Fifa over Balogun?"
+   "category": "tech",
+   "headline": "US states file lawsuit against OpenAI, Anthropic and Google over AI risks",
+   "question": "Should U.S. states have the authority to regulate AI developers to prevent potential hazards?",
+   "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "sports",
-   "headline": "Ferrari want 'confident humility' from new team boss",
-   "source": "BBC Sport",
-   "question": "What do you make of this story: Ferrari want 'confident humility' from new team boss?"
+   "category": "weather",
+   "headline": "2026 projected to be the UK's warmest year on record",
+   "question": "What policies are needed to mitigate the impacts of an increasingly hot UK climate?",
+   "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "sports",
-   "headline": "England's World Cup group stage TV picks revealed",
-   "source": "BBC Sport",
-   "question": "What do you make of this story: England's World Cup group stage TV picks revealed?"
+   "category": "health",
+   "headline": "Health officials issue flu warning ahead of Christmas celebrations",
+   "question": "How can the public balance holiday gatherings with the risk of spreading influenza?",
+   "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "tech",
-   "headline": "TikTok fined €1.9bn and told to stop 'addictive features'",
-   "source": "BBC News",
-   "question": "What do you make of this story: TikTok fined €1.9bn and told to stop 'addictive features'?"
+   "category": "business",
+   "headline": "UK interest rates held at 4% after a close vote, future rise possible",
+   "question": "What factors will influence whether the Bank of England raises rates in the coming months?",
+   "source": "BBC News"
   },
   {
    "id": "t9",
-   "category": "tech",
-   "headline": "A company has been hacked and my data has been stolen - what should I do?",
-   "source": "BBC News",
-   "question": "What do you make of this story: A company has been hacked and my data has been stolen - what should I do??"
+   "category": "trending",
+   "headline": "Google Trends shows rising interest in Panathinaikos vs Brighton match",
+   "question": "What drives spikes in online searches for lesser‑known football fixtures like Panathinaikos vs Brighton?",
+   "source": "Google Trends"
   }
  ]
 }
