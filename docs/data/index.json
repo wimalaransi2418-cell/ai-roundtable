@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261217-1934",
+   "started_at": "2026-12-17T19:34:44+00:00",
+   "question_en": "Should emerging AI hardware such as Mistral 5 Nano be subject to regulatory oversight before it is widely deployed?"
+  },
+  {
    "id": "20261217-0922",
    "started_at": "2026-12-17T09:22:31+00:00",
    "question_en": "Should governments be permitted to enact privacy legislation that significantly reduces individual data protection in the name of public interest?"
