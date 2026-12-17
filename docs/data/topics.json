@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-17T00:51:26+00:00",
+ "updated_at": "2026-12-17T07:03:22+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Snow moves through much of New Hampshire with high wind gusts ahead",
-   "question": "How should residents prepare for the upcoming snow and wind conditions?",
+   "headline": "Slight chance of snow Wednesday evening in Omaha area",
+   "question": "How should residents prepare for a brief snowfall in terms of travel and safety?",
    "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
-   "question": "Will Nyoni's performance signal a lasting change in Anfield's playing style?",
-   "source": "BBC Sport"
+   "headline": "Nuggets trade Gordon to Clippers for Hachimura, Jones, Dunn",
+   "question": "Will the Nuggets' new roster improve their playoff prospects this season?",
+   "source": "Google News"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "NBA franchise awards: potential new teams in Vegas and Seattle discussed",
-   "question": "What impact would adding NBA teams in Vegas and Seattle have on the league?",
+   "headline": "Luka Dončić scores 31 first‑quarter points, breaking Kobe Bryant record",
+   "question": "Does Dončić's early scoring surge signal a shift in the Lakers' offensive strategy?",
    "source": "Google News"
   },
   {
    "id": "t3",
-   "category": "world",
-   "headline": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-   "question": "Do large-scale prisoner swaps improve diplomatic relations in conflicts?",
+   "category": "tech",
+   "headline": "US states sue OpenAI, Anthropic, Google over alleged 'ultrahazardous' AI",
+   "question": "Should AI developers be legally liable for potential societal risks of their models?",
    "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "world",
-   "headline": "Cuba announces release of over 700 prisoners ahead of Christmas",
-   "question": "What are the potential social effects of Cuba's mass prisoner release?",
+   "category": "tech",
+   "headline": "Meta rolls out teen safety changes in US after $18 bn settlement",
+   "question": "Are Meta's new teen protections sufficient to address concerns about platform misuse?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "tech",
-   "headline": "US states sue OpenAI, Anthropic, Google over alleged 'ultrahazardous' AI",
-   "question": "Should AI developers be legally liable for potential hazards of their models?",
+   "category": "science",
+   "headline": "UK projected to experience its warmest year on record in 2026",
+   "question": "What policy steps are needed to mitigate the impacts of an increasingly warm UK climate?",
    "source": "BBC News"
   },
   {
    "id": "t6",
    "category": "science",
-   "headline": "Charting a comeback for one of Scotland's rarest birds",
-   "question": "What strategies are most effective for restoring rare bird populations?",
+   "headline": "Ursid meteor shower set to illuminate night sky this week",
+   "question": "How can amateur astronomers best observe the upcoming Ursid meteor shower?",
    "source": "BBC News"
   },
   {
    "id": "t7",
    "category": "health",
-   "headline": "More than £9bn in Covid fraud still unrecovered, MPs warn",
-   "question": "How can governments better prevent large-scale fraud during health emergencies?",
+   "headline": "NHS warns critically low blood stocks could force surgery cancellations",
+   "question": "What measures can the NHS take to stabilize blood supplies and avoid cancellations?",
    "source": "BBC News"
   },
   {
    "id": "t8",
    "category": "business",
-   "headline": "UK inflation steadies as cheaper fuel offsets higher food costs",
-   "question": "Will the current inflation trend sustain without further economic shocks?",
+   "headline": "Interest rate decision expected to be on a knife‑edge vote",
+   "question": "How might a marginal change in interest rates affect consumer borrowing this quarter?",
    "source": "BBC News"
   },
   {
    "id": "t9",
    "category": "trending",
-   "headline": "Duke vs UCLA matchup draws attention in college basketball",
-   "question": "Which team has the tactical edge in the upcoming Duke-UCLA game?",
+   "headline": "SpaceX trending worldwide amid upcoming launch activities",
+   "question": "What are the broader implications of SpaceX's next launch for commercial space travel?",
    "source": "Google Trends"
   }
  ]
