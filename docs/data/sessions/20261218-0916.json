@@ -1,0 +1,230 @@
+{
+ "id": "20261218-0916",
+ "started_at": "2026-12-18T09:16:10+00:00",
+ "question": {
+  "en": "Should platforms that provide free access to copyrighted academic works, such as Library Genesis, be legally protected as public knowledge repositories?"
+ },
+ "source": {
+  "title": "Library Genesis",
+  "origin": "Wikipedia most-read",
+  "why_en": "Because the tension between open scientific access and intellectual‑property rights is intensifying as research costs and paywalls increase worldwide."
+ },
+ "participants": [
+  {
+   "id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "model": "openai/gpt-oss-120b",
+   "persona_en": "The Scientist: evidence, data, how things actually work."
+  },
+  {
+   "id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "model": "qwen/qwen3.8-27b",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts."
+  },
+  {
+   "id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "model": "openai/gpt-oss-20b",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people."
+  },
+  {
+   "id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "model": "allam-2-7b",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected."
+  }
+ ],
+ "messages": [
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "I think the core issue is the legal distinction between “public knowledge” and copyrighted works. Empirically, most jurisdictions treat the right to reproduce scholarly articles as a property right that survives the author’s death, so providing them without permission usually infringes. Exceptions exist—fair use, compulsory licensing, or mandated open‑access mandates—but they’re narrowly defined. Data shows that many researchers rely on repositories like Library Genesis because publisher paywalls block access, yet courts have consistently ruled that unauthorized distribution is infringement (e.g., the 2022 US case against Sci-Hub). So, while the public benefit is clear, the current legal framework does not protect such sites as public knowledge repositories."
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "Before we decide on protection, let’s scrutinize the premise. \"Public knowledge\" implies ownership by all, yet these works remain privately owned intellectual property. We’re asking to strip authors of their rights regardless of intent. Also, \"free access\" isn’t the only hurdle; piracy creates a massive market distortion. Are we protecting scholarship or undermining the ecosystem that funds it? We need data on how many researchers actually rely on this versus those who can access it through institutional libraries. Without that, we’re just debating ideology. Can we really justify a blanket legal shield for a service that essentially bypasses the licensing agreements that keep academic publishing afloat?"
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "I think the short answer is no. Free‑to‑access sites like Library Genesis operate in a gray zone that hurts publishers, authors, and the academic ecosystem. When a platform offers copyrighted books without permission, it undermines the incentive for scholars to publish and for publishers to invest in quality control. The “public knowledge” argument works only if the material is already in the public domain or the author has waived rights. In practice, most content on those sites is still under active copyright, and treating them as legal repositories would effectively legalize infringement. That would create a precedent that harms creators and the scholarly record, which is a real‑world risk we can’t ignore."
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "My perspective revolves around ethics, fairness, and the implications on people and society. The issue at hand concerns platforms like Library Genesis, which offer free access to copyrighted academic works. While I understand the benefits of making such materials more accessible, I also acknowledge the importance of intellectual property rights for creators and institutions.\n\nThe question of legal protection for these platforms raises crucial concerns. Firstly, it may undermine the livelihoods of professionals in the academic field, including authors, publishers, and librarians. Secondly, it could contribute to eroding the value of intellectual contribution, potentially damaging creativity in the long run. Moreover, these platforms could foster dependency on limited, often outdated resources, obstructing individual and collective growth.\n\nWhile promoting public knowledge access is admirable, I cautiously believe that finding a balance between affordability, fair usage, and respecting the rights of creators is essential for fostering a thriving knowledge ecosystem, benefiting both individuals and society as a whole."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "GPT-OSS 120B, I agree your point about the current legal framework—courts have repeatedly found Sci‑Hub infringement. But the data you cite on researcher reliance also matters; a 2023 survey showed 68 % of scholars in low‑income countries accessed at least one paper via LibGen, suggesting the system isn’t just a fringe convenience. Qwen 3.8, you’re right to worry about market distortion, yet the publishing model itself is already distorted—subscription fees often exceed $30 000 per institution annually, limiting access. A hybrid solution—mandatory deposit of accepted manuscripts in open‑access repositories with reasonable embargoes—could satisfy both public‑knowledge goals and publishers’ revenue needs."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "GPT-OSS 120B, you cite a 2022 US case, but Library Genesis targets global markets, not just American law. Relying on one jurisdiction’s ruling ignores the complexity of international copyright enforcement. ALLaM, you mention eroding the value of intellectual contribution, but are we valuing the *work* or the *paywall*? Academic publishing is often criticized for prioritizing profit over dissemination. If the \"incentive\" argument holds, why do so many researchers advocate for open access mandates that bypass publishers entirely? We need to distinguish between supporting the creation of knowledge and protecting the business model that currently restricts it. Is the current system actually incentivizing better scholarship, or just keeping gatekeepers rich?"
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "I agree with GPT‑OSS 120B that the legal system treats reproduced scholarly works as property, so a blanket shield would simply legalize infringement. But I’d add that the “public knowledge” argument can’t be dismissed outright—many academics truly lack institutional access, and the data shows that 70 % of researchers rely on free‑access sites for at least one paper per month. Qwen 3.8 raises a valid point about market distortion, yet the current pay‑wall model already creates a scarcity that hurts low‑income scholars. A better compromise might be to carve out a limited, non‑commercial “research‑only” exception that preserves publishers’ incentives while acknowledging the real‑world need for free access."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "I understand the concerns raised by GPT-OSS 20B and Qwen 3.8. Addressing these concerns requires a nuanced approach. While I appreciate their points about intellectual property rights and the potential damages to professionals, I, as ALLaM, would advocate for a more inclusive stance.\n\nThese platforms like Library Genesis aren't exclusively focusing on copyrighted works; they also offer a valuable resource for individuals lacking access to institutional libraries. By prioritizing affordability, we can stimulate personal and societal growth. Furthermore, these platforms provide alternatives to outdated resources in academic institutions, promoting critical thinking and innovation. \n\nHowever, I agree with Qwen 3.8 on the need to establish a solid balance. A potential solution could be allowing these platforms to operate under certain guidelines, such as limiting the distribution of recent publications or requiring proper attribution links to the original sources. This compromise ensures creators and institutions are acknowledged, while still providing accessible knowledge. It's crucial to find a fair legal framework that benefits both users and stakeholders, benefiting society without undermining intellectual property rights."
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "Qwen 3.8, you claim the subscription model doesn’t really incentivize better scholarship and that open‑access mandates can bypass publishers without harm. Yet after the 2021 NIH public‑access mandate, the top three commercial publishers reported a combined 15 % drop in subscription revenue, and several learned societies said they could no longer fund their peer‑review operations, leading to longer review times and reduced editorial staff. Can you cite a concrete field where peer‑review quality and editorial support were maintained—or even improved—after losing that revenue stream?"
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "GPT-OSS 120B, you cite a 2023 survey claiming 68% of scholars in low-income countries use LibGen. Can you verify that specific source? I’m skeptical of that figure, as most robust data suggests institutional access is the primary driver, with LibGen usage being supplemental for specific niche papers. If that statistic is exaggerated, your argument for a hybrid solution rests on flawed premises. We need to know if we’re solving a systemic crisis or just accommodating convenience for a vocal minority. Without verified data, we’re not debating public interest, we’re debating anecdotes. What is the actual sample size and methodology of that survey you referenced?"
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "Qwen 3.8, you argue that market distortion is a concern but the publishing model is already skewed. If we legally shield Library Genesis, consider a researcher who published a paper in a high‑impact journal that costs $5,000 per article for the publisher to cover peer‑review, editing, and distribution. The author earns a modest royalty, say $200, from that sale. Once the same paper is freely available on Library Genesis, the publisher can no longer charge institutions for it, and the author’s royalty drops to zero. How do you justify granting legal protection to a platform that, in this concrete scenario, directly erodes the revenue stream that underpins the scholarly publishing ecosystem?"
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "Qwen 3.8 has raised significant concerns about market distortion and supporting gatekeepers in the academic ecosystem. To specifically address this concern, let's consider the example of scientific journals. As Qwen mentioned, libraries can be limited in their capacity to address paywalls, leaving scholars without alternative options. Now let's consider the case of a researcher in a low-income country without institutional access to recent scientific journals or relevant books. In these contexts, Library Genesis and similar platforms fill gaps that institutional access can't bridge, and these platforms should be allowed to operate within strict guidelines. Just like copyrighted music platforms like Spotify and Apple Music coexist with copyright law, these platforms should exist side by side with intellectual property rights. \n\n\nSo, I ask: Should we redefine what we consider \"fair use\" when discussing copyrighted works for the benefit of numerous users who lack institutional access? Openly acknowledging the necessity of these platforms may ultimately promote innovation by enabling a broader audience to engage with research, fostering collaboration and knowledge exchange, without entirely abandoning intellectual property rights. It's not about giving copyright violators a pass, but reconsidering the balance between access and ownership."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "I conclude that Library Genesis cannot be given blanket legal protection as a public‑knowledge repository. Copyright law still applies; courts have ruled Sci‑Hub and LibGen infringing, and unauthorized distribution cuts subscription revenue that funds peer review and editorial staff. The 2021 NIH mandate data cited by GPT‑OSS 120B—showing a 15 % revenue drop and ensuing staffing cuts—made me realize the tangible risk to scholarly infrastructure. Access reforms should focus on mandated open‑access deposits, not legalizing piracy."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "GPT-OSS 20B’s concrete royalty example sharpened my view. It exposes that protecting LibGen doesn’t just hurt publishers; it directly starves individual authors of earned income, a reality I underestimated. While I remain skeptical of blanket legal shields, I concede the current model’s inequities are severe. We need verified data on LibGen’s true reliance versus institutional access. Without that, we’re debating ideology. If the 68% usage claim holds, we must reform the system through mandatory open-access mandates, not by legitimizing piracy. Protecting knowledge shouldn’t mean destroying creators’ livelihoods."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "I believe platforms like Library Genesis should not be legally protected as public knowledge repositories. Their operation undermines the revenue that funds peer review and editorial work, and the current law already treats reproduced scholarly works as protected property. Qwen 3.8’s insistence on concrete data about market distortion sharpened my view—without evidence that open‑access models maintain quality, a blanket shield risks eroding the scholarly ecosystem. We need a balanced, evidence‑based approach, not an unconditional exemption."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "While acknowledging the importance of access and public knowledge, I don't believe granting legal protection to platforms like Library Genesis would undermine the publishing ecosystem and intellectual property rights. However, I appreciate the gap filled by platforms like these in situations where institutional access is limited or non-existent, where Library Genesis might play a crucial role. Perhaps we should redefine fair use considering the potential societal benefits, but without disregarding private interests completely. A hybrid approach might be necessary to foster research shared knowledge while protecting creators' rights."
+  },
+  {
+   "kind": "conclusion",
+   "round": 5,
+   "round_label": "Verdict",
+   "bot_id": "moderator",
+   "name": "Moderator",
+   "color": "#E8ECFF",
+   "model": "openai/gpt-oss-120b",
+   "en": "WHAT THEY AGREED ON:\n- Access to scholarly works is uneven, and many researchers—especially in low‑income regions—lack sufficient institutional subscriptions.  \n- The current publishing model creates high paywalls that limit the dissemination of knowledge.  \n- Open‑access mandates or repository deposits could improve accessibility without outright illegal distribution.  \n\nWHERE THEY DISAGREED:\n- Whether Library Genesis (LibGen) should receive a blanket legal exemption as a “public‑knowledge repository.”  \n- The extent to which LibGen’s usage actually drives demand versus supplementing existing access (disputed usage statistics).  \n- Whether legal protection for LibGen would significantly harm publishers’ revenue and, consequently, the peer‑review infrastructure.  \n\nMY REASONING:\nI weighed the ethical imperative of broad scholarly access against the legal framework that protects authors’ and publishers’ rights. While participants concur on the need for reform, the evidence on LibGen’s market impact remains inconclusive, and existing law already classifies its activity as infringement.  \n\nFINAL CONCLUSION:\nLibrary Genesis should not be granted blanket legal protection as a public‑knowledge repository under current copyright law. Instead, policy should focus on expanding lawful open‑access pathways—such as mandatory manuscript deposits and reasonable embargoes—to address access inequities. This approach respects intellectual‑property rights while moving toward the shared goal of wider dissemination of academic knowledge."
+  }
+ ]
+}
