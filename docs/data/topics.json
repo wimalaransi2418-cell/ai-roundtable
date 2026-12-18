@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-17T23:30:46+00:00",
+ "updated_at": "2026-12-18T05:01:04+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Christmas travel weather: Holiday storm threatens flight delays",
-   "question": "How should travelers adjust their plans in response to the forecasted holiday storm?",
+   "headline": "Christmas week storm could snarl holiday travel for millions",
+   "question": "How should travelers adjust plans for the upcoming Christmas week storm?",
    "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "Third seed Price knocked out of World Championship",
-   "question": "Does Price's early exit signal a shift in competitive balance for the championship?",
+   "headline": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+   "question": "Which team has the best chance to win the EFL Cup given the current semis?",
    "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
-   "question": "Will the upcoming EFL Cup semis reshape the expectations for the participating clubs?",
-   "source": "BBC Sport"
+   "headline": "England's esports team crowned champions of Europe",
+   "question": "What impact will England's esports championship have on the growth of competitive gaming in Europe?",
+   "source": "BBC News"
   },
   {
    "id": "t3",
    "category": "world",
    "headline": "Five countries first to receive cash from UN loss and damage climate fund",
-   "question": "Is the UN loss and damage fund an effective mechanism for supporting vulnerable nations?",
+   "question": "Will the UN loss and damage climate fund effectively support vulnerable nations?",
    "source": "BBC News"
   },
   {
    "id": "t4",
    "category": "tech",
    "headline": "TikTok fined €1.9bn and told to stop 'addictive features'",
-   "question": "Will the €1.9bn fine compel TikTok to redesign its platform to reduce addictive features?",
+   "question": "Can heavy fines curb TikTok's addictive design features?",
    "source": "BBC News"
   },
   {
    "id": "t5",
    "category": "tech",
-   "headline": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-   "question": "Should states have the authority to restrict AI development to prevent potential hazards?",
+   "headline": "Amazon versus Walmart – the race for faster delivery",
+   "question": "Will Amazon or Walmart win the race for the fastest delivery in the next decade?",
    "source": "BBC News"
   },
   {
    "id": "t6",
    "category": "science",
-   "headline": "Why it matters that 2026 will become UK's warmest year on record",
-   "question": "What implications does the projected 2026 heat have for UK climate policy?",
+   "headline": "2026 will be UK's hottest year on record",
+   "question": "What does the projected 2026 UK heat record mean for climate policy?",
    "source": "BBC News"
   },
   {
    "id": "t7",
    "category": "health",
    "headline": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
-   "question": "How can the NHS address critically low blood supplies to avoid surgery cancellations?",
+   "question": "How can the NHS address critically low blood stocks to avoid surgery delays?",
    "source": "BBC News"
   },
   {
    "id": "t8",
    "category": "business",
-   "headline": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-   "question": "Will the rescue of Poundland ensure long-term job security for its workforce?",
+   "headline": "Interest rates held at 4% in knife-edge vote but February rise possible",
+   "question": "Is holding interest rates at 4% the right move for the economy now?",
    "source": "BBC News"
   },
   {
    "id": "t9",
    "category": "trending",
-   "headline": "when is secret wars coming out",
-   "question": "When can fans expect the release of the new Secret Wars series, and what impact will it have on the Marvel universe?",
+   "headline": "super bowl 2027",
+   "question": "What are the expectations for the Super Bowl 2027 in terms of viewership and cultural impact?",
    "source": "Google Trends"
   }
  ]
