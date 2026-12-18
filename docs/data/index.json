@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261218-1934",
+   "started_at": "2026-12-18T19:34:14+00:00",
+   "question_en": "Should companies be legally required to disclose data breaches to affected individuals within a strict timeframe, even if it may cause reputational damage?"
+  },
+  {
    "id": "20261218-0916",
    "started_at": "2026-12-18T09:16:10+00:00",
    "question_en": "Should platforms that provide free access to copyrighted academic works, such as Library Genesis, be legally protected as public knowledge repositories?"
