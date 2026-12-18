@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-18T05:01:04+00:00",
+ "updated_at": "2026-12-18T11:08:51+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Christmas week storm could snarl holiday travel for millions",
-   "question": "How should travelers adjust plans for the upcoming Christmas week storm?",
+   "headline": "El Niño expected to cause warm temperatures and erratic weather in Philadelphia",
+   "question": "How should residents and local authorities prepare for the predicted weather whiplash?",
    "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
-   "question": "Which team has the best chance to win the EFL Cup given the current semis?",
+   "headline": "Third seed Price eliminated from World Championship",
+   "question": "What factors contributed to Price's early exit and what does it mean for the tournament?",
    "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "England's esports team crowned champions of Europe",
-   "question": "What impact will England's esports championship have on the growth of competitive gaming in Europe?",
-   "source": "BBC News"
+   "headline": "Tenerife dedicate victory to De Miguel, honoring his memory",
+   "question": "Do such tributes enhance team morale or add pressure on players?",
+   "source": "BBC Sport"
   },
   {
    "id": "t3",
-   "category": "world",
-   "headline": "Five countries first to receive cash from UN loss and damage climate fund",
-   "question": "Will the UN loss and damage climate fund effectively support vulnerable nations?",
+   "category": "tech",
+   "headline": "Crypto thefts exceed $9 billion, reaching new record",
+   "question": "What regulatory measures could effectively curb the rise in cryptocurrency thefts?",
    "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "tech",
-   "headline": "TikTok fined €1.9bn and told to stop 'addictive features'",
-   "question": "Can heavy fines curb TikTok's addictive design features?",
+   "category": "business",
+   "headline": "Amazon and Walmart compete to offer faster delivery services",
+   "question": "Will the push for ultra‑fast delivery compromise sustainability or labor conditions?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "tech",
-   "headline": "Amazon versus Walmart – the race for faster delivery",
-   "question": "Will Amazon or Walmart win the race for the fastest delivery in the next decade?",
+   "category": "science",
+   "headline": "2026 projected to be UK's warmest year on record",
+   "question": "What immediate actions should the UK take in response to the projected temperature rise?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "science",
-   "headline": "2026 will be UK's hottest year on record",
-   "question": "What does the projected 2026 UK heat record mean for climate policy?",
+   "category": "health",
+   "headline": "NHS warns critically low blood supplies may force surgery cancellations",
+   "question": "How can the NHS improve blood donation rates to prevent future shortages?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "health",
-   "headline": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
-   "question": "How can the NHS address critically low blood stocks to avoid surgery delays?",
-   "source": "BBC News"
+   "category": "trending",
+   "headline": "Search interest spikes for actor Brad Pitt",
+   "question": "What recent events are driving the renewed public interest in Brad Pitt?",
+   "source": "Google Trends"
   },
   {
    "id": "t8",
    "category": "business",
-   "headline": "Interest rates held at 4% in knife-edge vote but February rise possible",
-   "question": "Is holding interest rates at 4% the right move for the economy now?",
+   "headline": "Japan raises interest rates again, marking most hikes since 1989",
+   "question": "Will Japan's continued rate hikes successfully curb inflation without harming growth?",
    "source": "BBC News"
   },
   {
    "id": "t9",
    "category": "trending",
-   "headline": "super bowl 2027",
-   "question": "What are the expectations for the Super Bowl 2027 in terms of viewership and cultural impact?",
+   "headline": "Sydney FC sees surge in online searches",
+   "question": "What recent performance or news is fueling the increased interest in Sydney FC?",
    "source": "Google Trends"
   }
  ]
