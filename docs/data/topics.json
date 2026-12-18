@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-18T11:08:51+00:00",
+ "updated_at": "2026-12-18T17:38:12+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "weather",
-   "headline": "El Niño expected to cause warm temperatures and erratic weather in Philadelphia",
-   "question": "How should residents and local authorities prepare for the predicted weather whiplash?",
-   "source": "Google News"
+   "category": "world",
+   "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "source": "BBC News",
+   "question": "What do you make of this story: Ukraine strikes Russian bridge to Crimea, Russia says?"
   },
   {
    "id": "t1",
-   "category": "sports",
-   "headline": "Third seed Price eliminated from World Championship",
-   "question": "What factors contributed to Price's early exit and what does it mean for the tournament?",
-   "source": "BBC Sport"
+   "category": "world",
+   "headline": "German states back commission to assess possible ban on far-right AfD",
+   "source": "BBC News",
+   "question": "What do you make of this story: German states back commission to assess possible ban on far-right AfD?"
   },
   {
    "id": "t2",
-   "category": "sports",
-   "headline": "Tenerife dedicate victory to De Miguel, honoring his memory",
-   "question": "Do such tributes enhance team morale or add pressure on players?",
-   "source": "BBC Sport"
+   "category": "world",
+   "headline": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+   "source": "BBC News",
+   "question": "What do you make of this story: Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed?"
   },
   {
    "id": "t3",
-   "category": "tech",
-   "headline": "Crypto thefts exceed $9 billion, reaching new record",
-   "question": "What regulatory measures could effectively curb the rise in cryptocurrency thefts?",
-   "source": "BBC News"
+   "category": "world",
+   "headline": "US man who faced nine execution dates told by judge he can walk free from court",
+   "source": "BBC News",
+   "question": "What do you make of this story: US man who faced nine execution dates told by judge he can walk free from court?"
   },
   {
    "id": "t4",
-   "category": "business",
-   "headline": "Amazon and Walmart compete to offer faster delivery services",
-   "question": "Will the push for ultra‑fast delivery compromise sustainability or labor conditions?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Superb England take charge of first Test in SA",
+   "source": "BBC Sport",
+   "question": "What do you make of this story: Superb England take charge of first Test in SA?"
   },
   {
    "id": "t5",
-   "category": "science",
-   "headline": "2026 projected to be UK's warmest year on record",
-   "question": "What immediate actions should the UK take in response to the projected temperature rise?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
+   "source": "BBC Sport",
+   "question": "What do you make of this story: Nyoni - the teenage midfielder who saved Liverpool a fortune?"
   },
   {
    "id": "t6",
-   "category": "health",
-   "headline": "NHS warns critically low blood supplies may force surgery cancellations",
-   "question": "How can the NHS improve blood donation rates to prevent future shortages?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Debutant Coates, 20, beats two-time winner Wright",
+   "source": "BBC Sport",
+   "question": "What do you make of this story: Debutant Coates, 20, beats two-time winner Wright?"
   },
   {
    "id": "t7",
-   "category": "trending",
-   "headline": "Search interest spikes for actor Brad Pitt",
-   "question": "What recent events are driving the renewed public interest in Brad Pitt?",
-   "source": "Google Trends"
+   "category": "sports",
+   "headline": "'Bring on relegation' - why some Man Utd fans want the drop",
+   "source": "BBC Sport",
+   "question": "What do you make of this story: 'Bring on relegation' - why some Man Utd fans want the drop?"
   },
   {
    "id": "t8",
-   "category": "business",
-   "headline": "Japan raises interest rates again, marking most hikes since 1989",
-   "question": "Will Japan's continued rate hikes successfully curb inflation without harming growth?",
-   "source": "BBC News"
+   "category": "tech",
+   "headline": "We have never seen this many cyber-attacks. This is why they're happening",
+   "source": "BBC News",
+   "question": "What do you make of this story: We have never seen this many cyber-attacks. This is why they're happening?"
   },
   {
    "id": "t9",
-   "category": "trending",
-   "headline": "Sydney FC sees surge in online searches",
-   "question": "What recent performance or news is fueling the increased interest in Sydney FC?",
-   "source": "Google Trends"
+   "category": "tech",
+   "headline": "007 will return - James Bond game sequel revealed to be in the works",
+   "source": "BBC News",
+   "question": "What do you make of this story: 007 will return - James Bond game sequel revealed to be in the works?"
   }
  ]
 }
