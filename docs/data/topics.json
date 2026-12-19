@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-19T13:59:47+00:00",
+ "updated_at": "2026-12-19T18:13:35+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Powerful winter storm expected to impact travel across the U.S. this week",
-   "question": "Should authorities issue mandatory travel restrictions during severe winter storms to enhance safety?",
+   "headline": "Christmas week storm may disrupt holiday travel for millions",
+   "question": "How should authorities balance travel safety with holiday disruptions during severe storms?",
    "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "BYU defeats defending champion Indiana in College Football Playoff opener",
-   "question": "Does BYU's upset signal a shift in power dynamics within college football?",
-   "source": "Google News"
+   "headline": "England's cricket team gains momentum as Root leads before Ackerman's century",
+   "question": "Can England maintain this form to win the upcoming series?",
+   "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Luka Dončić and Austin Reaves post back-to-back 35‑point games",
-   "question": "Will this scoring streak change the NBA's view on the importance of dual star lineups?",
-   "source": "Google News"
+   "headline": "New Zealand batsmen dominate with another century from Head",
+   "question": "Will New Zealand's batting depth give them an edge in the tournament?",
+   "source": "BBC Sport"
   },
   {
    "id": "t3",
-   "category": "world",
-   "headline": "Fiji prolongs state of disaster as El Niño worsens drought conditions",
-   "question": "What long‑term strategies should Fiji adopt to mitigate El Niño‑related water scarcity?",
+   "category": "tech",
+   "headline": "James Bond video game sequel announced, promising new 007 adventure",
+   "question": "Will the new Bond game meet fans' expectations for storytelling and gameplay?",
    "source": "BBC News"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "Meta loses appeal against Ofcom fines under the Online Safety Act",
-   "question": "Do current online safety regulations strike the right balance between user protection and free expression?",
+   "headline": "Anthropic reveals hundreds of AI-generated biological research ideas",
+   "question": "How should the scientific community evaluate AI-suggested discoveries?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "tech",
-   "headline": "Crypto thefts top $9 billion, setting a new record, researchers report",
-   "question": "Are existing cryptocurrency security measures sufficient to prevent escalating thefts?",
+   "category": "science",
+   "headline": "Wales begins UK's first plastic wet‑wipe ban, enforcement remains limited",
+   "question": "What measures are needed to ensure effective enforcement of the wet‑wipe ban?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "science",
-   "headline": "Ursid meteor shower set to illuminate night skies later this week",
-   "question": "How can public outreach improve interest in annual meteor shower events?",
+   "category": "health",
+   "headline": "NHS warns critically low blood supplies could force surgery cancellations",
+   "question": "What strategies can the NHS adopt to secure a stable blood supply?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "health",
-   "headline": "Health officials issue flu warning ahead of Christmas gatherings",
-   "question": "Should workplaces enforce mandatory flu vaccinations during the holiday season?",
+   "category": "business",
+   "headline": "Japan raises interest rates again, marking the most hikes since 1989",
+   "question": "What impact will Japan's rate hikes have on the global economy?",
    "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "business",
-   "headline": "Amazon and Walmart intensify competition for faster delivery services",
-   "question": "Will the push for ultra‑fast delivery compromise environmental sustainability?",
-   "source": "BBC News"
+   "category": "trending",
+   "headline": "Virgil van Dijk tops recent Google search trends",
+   "question": "What factors are driving the renewed interest in Van Dijk?",
+   "source": "Google Trends"
   },
   {
    "id": "t9",
-   "category": "trending",
-   "headline": "Investors eye Nvidia's projected returns through 2027",
-   "question": "Is betting on Nvidia's growth a prudent long‑term investment strategy?",
-   "source": "Google Trends"
+   "category": "world",
+   "headline": "Sydney selected to host the William's Earthshot Prize in 2027",
+   "question": "How might hosting the Earthshot Prize influence Australia's environmental initiatives?",
+   "source": "BBC News"
   }
  ]
 }
