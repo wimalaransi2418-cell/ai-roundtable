@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-19T18:13:35+00:00",
+ "updated_at": "2026-12-19T21:58:53+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "weather",
-   "headline": "Christmas week storm may disrupt holiday travel for millions",
-   "question": "How should authorities balance travel safety with holiday disruptions during severe storms?",
-   "source": "Google News"
+   "category": "world",
+   "headline": "Romania accuses Russia of attacking three cargo ships in NATO waters",
+   "question": "What steps should the international community take to address alleged attacks on commercial shipping in NATO waters?",
+   "source": "BBC News"
   },
   {
    "id": "t1",
-   "category": "sports",
-   "headline": "England's cricket team gains momentum as Root leads before Ackerman's century",
-   "question": "Can England maintain this form to win the upcoming series?",
-   "source": "BBC Sport"
+   "category": "world",
+   "headline": "Fiji extends state of disaster as El Niño drives severe drought",
+   "question": "How can Fiji and the region improve resilience to El Niño‑related droughts?",
+   "source": "BBC News"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "New Zealand batsmen dominate with another century from Head",
-   "question": "Will New Zealand's batting depth give them an edge in the tournament?",
+   "headline": "Gakpo scores twice as Liverpool beat Spurs to stay near league summit",
+   "question": "Will Liverpool’s recent form be enough to challenge for the title this season?",
    "source": "BBC Sport"
   },
   {
    "id": "t3",
-   "category": "tech",
-   "headline": "James Bond video game sequel announced, promising new 007 adventure",
-   "question": "Will the new Bond game meet fans' expectations for storytelling and gameplay?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Haaland nets two goals as Man City defeat Hull, keeping pressure on Arsenal",
+   "question": "Can Manchester City maintain its momentum to clinch the Premier League?",
+   "source": "BBC Sport"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "Anthropic reveals hundreds of AI-generated biological research ideas",
-   "question": "How should the scientific community evaluate AI-suggested discoveries?",
+   "headline": "Meta loses legal challenge against Ofcom fines under the Online Safety Act",
+   "question": "Should regulators impose stricter penalties on platforms that breach online safety rules?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "science",
-   "headline": "Wales begins UK's first plastic wet‑wipe ban, enforcement remains limited",
-   "question": "What measures are needed to ensure effective enforcement of the wet‑wipe ban?",
+   "category": "tech",
+   "headline": "TikTok fined €1.9 bn and ordered to remove addictive design features",
+   "question": "Will heavy fines effectively curb the use of persuasive design in social media apps?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "health",
-   "headline": "NHS warns critically low blood supplies could force surgery cancellations",
-   "question": "What strategies can the NHS adopt to secure a stable blood supply?",
+   "category": "science",
+   "headline": "Ursid meteor shower set to light up night skies this week",
+   "question": "How can public outreach improve interest in annual meteor shower events?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "business",
-   "headline": "Japan raises interest rates again, marking the most hikes since 1989",
-   "question": "What impact will Japan's rate hikes have on the global economy?",
+   "category": "health",
+   "headline": "NHS warns critically low blood stocks could force surgery cancellations",
+   "question": "What measures can the NHS take to secure a stable blood supply for surgeries?",
    "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "trending",
-   "headline": "Virgil van Dijk tops recent Google search trends",
-   "question": "What factors are driving the renewed interest in Van Dijk?",
-   "source": "Google Trends"
+   "category": "business",
+   "headline": "Amazon and Walmart intensify competition to deliver packages faster",
+   "question": "Will the race for ultra‑fast delivery benefit consumers or harm workers?",
+   "source": "BBC News"
   },
   {
    "id": "t9",
-   "category": "world",
-   "headline": "Sydney selected to host the William's Earthshot Prize in 2027",
-   "question": "How might hosting the Earthshot Prize influence Australia's environmental initiatives?",
-   "source": "BBC News"
+   "category": "weather",
+   "headline": "Massive storm threatens travel across the Eastern U.S. ahead of Christmas",
+   "question": "How should travelers and authorities prepare for the impending Eastern U.S. storm?",
+   "source": "Google News"
   }
  ]
 }
