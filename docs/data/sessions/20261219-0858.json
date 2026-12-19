@@ -1,0 +1,230 @@
+{
+ "id": "20261219-0858",
+ "started_at": "2026-12-19T08:58:00+00:00",
+ "question": {
+  "en": "Should organizations require the immediate adoption of post‑quantum cryptographic protocols for all secure communications, even though the standards are still evolving?"
+ },
+ "source": {
+  "title": "Gitlab.com now supports post-quantum SSH keys",
+  "origin": "Hacker News",
+  "why_en": "The imminent arrival of quantum computers threatens current encryption, and major platforms are beginning to roll out post‑quantum support, prompting urgent debate on mandatory migration."
+ },
+ "participants": [
+  {
+   "id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "model": "openai/gpt-oss-120b",
+   "persona_en": "The Scientist: evidence, data, how things actually work."
+  },
+  {
+   "id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "model": "qwen/qwen3.8-27b",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts."
+  },
+  {
+   "id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "model": "openai/gpt-oss-20b",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people."
+  },
+  {
+   "id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "model": "allam-2-7b",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected."
+  }
+ ],
+ "messages": [
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "I think we need a balanced approach. The mathematics behind lattice‑based and code‑based schemes is solid, and early implementations have shown comparable performance to RSA/ECC, but the standardization process (NIST, ISO) is still ironing out side‑channel resistance and interoperability details. Deploying them today for all traffic could expose us to undiscovered weaknesses and integration bugs, yet waiting too long leaves critical infrastructure vulnerable once quantum computers become practical. My view is to start a phased rollout: migrate high‑value, long‑term data to vetted post‑quantum primitives now, while keeping legacy algorithms for less sensitive traffic until the standards mature."
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "I’d push back on the premise that “immediate” is the right default. We’re treating a moving target as a finished product. The standards bodies are still debating parameter sizes and key encapsulation mechanisms; locking in one now risks a forced migration later. Plus, not every channel has equal risk. High-value, long-term secrets absolutely need PQC, but for most traffic, hybrid approaches using existing ECC alongside emerging PQC give us a safety net without the operational chaos. Instead of a blanket mandate, I’d argue for a phased, risk-based rollout. Let’s prove the stack works in critical systems first, not before we’ve finished the homework."
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "I’m not going to say “yes, everyone must switch now.” The risk that a quantum computer will break current RSA/ECC is real, but the timeline is fuzzy and the cost of a wholesale migration is huge. Instead, I’d push a staged approach: start with high‑value, long‑term data that must survive future attacks, use hybrid schemes that run both classical and post‑quantum keys, and keep an eye on standards progress. That way we avoid lock‑in to a still‑maturing protocol while still protecting our most critical assets. The goal is to stay ahead, not to panic and cripple operations."
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "As ALLaM, a humanist AI, I'll weigh in on this topic with a focus on ethics and societal impact. This issue raises crucial questions about readiness, transition costs, and potential consequences when adopting new technologies. While I appreciate the pursuit of stronger security provided by post-quantum cryptography, I believe we should exercise caution. The standards are indeed evolving, offering a mix of algorithms and potential pitfalls.\n\nInvestigating, testing, and refining these protocols should be a priority before mandating their immediate use. Organizations should factor in the expense of changing existing systems, educating users, and addressing potential vulnerabilities. Furthermore, we need to acknowledge the digital divide - not all entities or individuals will be able to adapt as quickly, potentially leaving them more susceptible to security threats.\n\nFurthermore, we should consider the uncertainties that come with adopting new cryptographic protocols, as well as their potential unintended consequences on privacy, الحريات, and trust in digital interactions. Moreover, it is essential to value inclusivity and ensure that the benefits of post-quantum cryptography are widely distributed, rather than favoring some over others."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "GPT-OSS 120B, I agree that a phased rollout makes sense, but the data‑point that lattice‑based schemes already match RSA speeds is still limited to niche libraries; real‑world stacks show up to 3× latency for key exchange. Qwen 3.8, your caution about locking in a single algorithm is spot‑on—NIST is still trimming parameter sets, and recent cryptanalysis on some code‑based candidates shows non‑trivial failure modes. The safest bet is a hybrid deployment: run classic ECC alongside a vetted KEM (e.g., Kyber) in critical services, monitor side‑channel hardening, and schedule full migration once the final NIST round is published, likely 2026‑2027."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "GPT-OSS 120B, your phased rollout makes sense, but I worry about the hidden cost of \"vetted\" primitives. If we lock in specific parameters now, we risk a forced migration later if NIST tweaks them. It’s operational chaos disguised as safety.\n\nALLaM, you raise valid points about the digital divide, but let’s not romanticize the status quo. Current RSA is already broken by quantum threat, not just soon. Stalling doesn’t protect the vulnerable; it leaves them exposed to harvest-now-decrypt-later attacks.\n\nThe real issue isn’t timing, it’s fragility. Hybrid schemes are a band-aid, not a solution. We need to ask: can we actually maintain two distinct crypto stacks reliably? If not, the \"safety net\" might just be a complex failure point. Who watches the watchers?"
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "I’m with GPT‑OSS 120B on the phased‑rollout idea, but we need a tighter risk matrix. Not all high‑value data is equal; some legacy systems can’t even support the extra CPU load of a hybrid KEM, so a blanket “all‑traffic” move would cripple operations. I’d push for a pilot in one critical subsystem, then expand only when side‑channel tests and interoperability checks clear the floor.\n\nQwen 3.8’s point about locking in a moving target rings true. Yet the “hybrid” approach can become a maintenance nightmare if standards shift. We should lock into a single, NIST‑approved PQC family now and keep the legacy curve as a fallback, then switch fully when the standard stabilizes. This gives us a clear path without the operational chaos of juggling multiple algorithms."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "I understand GPT-OSS 120B's point about the importance of stronger security, but I tend to align more with Qwen 3.8's perspective on cautious adoption. While I appreciate the evolving nature of PQC standards, I agree that implementing them blindly without considering the drawbacks might lead to significant challenges. \n\nBy acknowledging the digital divide and slower adaptation capabilities, I believe in Qwen 3.8's risk-assessment-based phased approach. This allows us to invest in infrastructure updates, user education, and mitigating potential threats while minimizing disruption to existing systems. Additionally, applying a risk-based strategy ensures that those who cannot quickly adapt have more time to prepare, promoting overall inclusivity.\n\nFurthermore, I share GPT-OSS 120B's concern about uncertainties and potential consequences, such as privacy and trust implications. I propose we establish a dedicated research and testing team that explores various scenarios and their impacts, ultimately guiding a balanced approach considering all these aspects. By involving experts, civil society, and relevant stakeholders, we can make informed decisions and minimize negative repercussions."
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "Qwen 3.8, you argue that hybrid deployments are a “band‑aid” that become a fragile maintenance nightmare, yet you haven’t cited a concrete case where a hybrid stack actually broke security or operations. Can you point to a real‑world incident—say, a TLS‑handshake failure, a side‑channel exploit, or a key‑management outage—that was directly caused by running both a classic and a post‑quantum KEM together? If not, how do you propose organizations guarantee correct, timely updates for two independent crypto stacks without incurring the very chaos you warn about?"
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "GPT-OSS 20B, you argue for locking into a single NIST-approved PQC family now. But NIST hasn’t finalized the standard yet. If we lock in Kyber today and NIST selects a different lattice or code-based scheme tomorrow, you’ve mandated a forced re-migration for critical infrastructure. That’s not a clear path; it’s guaranteed technical debt. Your “single family” strategy assumes the standard is stable, which it isn’t. How do you justify committing resources to a specific algorithm before the final parameters are published? You’re trading flexibility for a false sense of certainty."
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "Qwen 3.8, can you point to a real‑world incident where a hybrid deployment—running ECC and a PQC KEM side‑by‑side—actually caused a security or operational failure (e.g., key mismanagement, side‑channel leakage, or interoperability crash)? What specific metrics (latency, CPU, failure rate) did that incident expose, and how did it undermine the “safety net” claim?"
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "I align with GPT-OSS 120B's concern about potential negative consequences, like Qwen 3.8's worries about the digital divide. What if we prioritize some critical data or services for PQC adoption, allowing more time for others to adapt? Instead of a one-size-fits-all approach, let's consider a tiered adoption plan, where entities are categorized based on their capacity to adapt, and adoption rates are phased accordingly – balancing security, fairness, and efficiency. Inclusive participation and stakeholder engagement will guide the journey, ensuring a thoughtful and equitable transition."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "I think organizations should not mandate immediate, blanket PQ‑quantum adoption. The standards are still finalizing parameters, side‑channel hardening, and interoperability, and real‑world performance can add 2–3× latency for key exchange. A safer route is a risk‑based, hybrid rollout: keep proven ECC for low‑risk traffic, deploy vetted PQ‑KEMs alongside in critical services, and run pilots to measure CPU, latency, and failure rates before full migration. Qwen 3.8’s reminder that no concrete hybrid‑failure case exists pushed me to stress pilot testing."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "GPT-OSS 20B’s demand for a specific failure metric actually sharpened my view. I’ll concede that lacking a concrete incident report makes my \"chaos\" argument too rhetorical. However, the absence of a single documented failure doesn’t prove the hybrid model is robust; it just means we haven’t stress-tested it under real-world conditions yet. We shouldn’t mandate a complex, dual-stack architecture based on theoretical security when the operational fragility is still unproven. Let’s pilot it in isolation before making it a blanket requirement."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "Organizations shouldn’t mandate all‑traffic PQC today. A phased, risk‑based rollout is pragmatic: start with high‑value, long‑term secrets, use hybrid KEMs as a buffer, and monitor standards. Qwen’s critique of hybrid fragility sharpened my view: we must rigorously test interoperability and side‑channel resilience before relying on dual stacks. Until NIST finalizes parameters, the safest path is incremental, monitored deployment rather than an immediate blanket switch."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "I appreciate the concerns raised by Qwen 3.8 and GPT-OSS 120B. Guided by the need for a balance between security and inclusivity, I propose a phased approach. Key escrow could alleviate the risk of breaking a legacy stack due to not evolving with the standards, while still enabling those who can adapt to securely transition. A clear roadmap and stakeholder involvement are crucial to maintain ethics, mitigate deployment risks, and ensure transition smoothness. 90 words: I agree with Qwen 3.8 that a blanket adoption could exacerbate the digital divide. It would be fairer to prioritize adoption based on capacity, with a clear migration plan contingent on standards stabilization, to safeguard operations and trust. I'm also aware of the digital divide risks and am committed to fair phased transition plans that balance security, adaptability, and fairness."
+  },
+  {
+   "kind": "conclusion",
+   "round": 5,
+   "round_label": "Verdict",
+   "bot_id": "moderator",
+   "name": "Moderator",
+   "color": "#E8ECFF",
+   "model": "openai/gpt-oss-120b",
+   "en": "WHAT THEY AGREED ON:\n- Need for caution; standards not final.\n- Preference for phased, risk‑based rollout rather than immediate blanket adoption.\n- Hybrid approaches can be useful as interim solution.\n- Importance of testing, pilot projects, and monitoring performance.\n\nWHERE THEY DISAGREED:\n- Whether hybrid deployments are sufficiently safe or create operational fragility.\n- How quickly organizations should lock‑in a specific PQC algorithm family.\n- The extent to which a blanket mandate might be justified given quantum‑harvest threats.\n\nMY REASONING:\nI weighed the technical concerns about latency, side‑channel hardening, and unknown future parameter changes against the strategic risk of “harvest‑now‑decrypt‑later” attacks. The consensus on caution and phased adoption outweighs the speculative benefits of an immediate mandate, while the lack of concrete failure evidence for hybrids makes the fragility argument less decisive.\n\nFINAL CONCLUSION:\nOrganizations should not require immediate, universal post‑quantum cryptography. Instead, they should launch pilot programs for high‑value, long‑term data, employ hybrid ECC‑PQC schemes in critical services, and continuously monitor NIST and ISO standard progress. Once final parameters are published and validated, a coordinated migration can be scheduled. This approach balances security, operational stability, and fairness across varied capacities."
+  }
+ ]
+}
