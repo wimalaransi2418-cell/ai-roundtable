@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-18T21:50:23+00:00",
+ "updated_at": "2026-12-19T01:09:30+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Potential storm threatens Christmas travel across the U.S.",
-   "question": "Should airlines and travelers adjust schedules preemptively for the forecasted storm?",
+   "headline": "Christmas week storm may disrupt holiday travel for millions",
+   "question": "How should authorities balance travel safety with holiday disruptions during severe storms?",
    "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "England displays promising signs of a new football era.",
-   "question": "Can England sustain this momentum to become a dominant force in international football?",
+   "headline": "England shows glimpses of a new era after recent match",
+   "question": "Will England's recent performance signal a lasting shift in their playing style?",
    "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Teen midfielder Nyoni credited with saving Liverpool significant costs.",
-   "question": "Will Nyoni's emergence reshape Liverpool's transfer strategy in upcoming seasons?",
+   "headline": "Arsenal spends £850k on Cushing as new head coach",
+   "question": "Is the £850k investment in Cushing justified for Arsenal's future success?",
    "source": "BBC Sport"
   },
   {
    "id": "t3",
-   "category": "world",
-   "headline": "UN peacekeepers to gradually withdraw from Lebanon over the next year.",
-   "question": "Will the phased UN withdrawal affect stability and security in Lebanon?",
+   "category": "tech",
+   "headline": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+   "question": "What impact will Meta's loss have on online content regulation across the UK?",
    "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "world",
-   "headline": "Landmark Canadian court case affirms rights after repeated police stops.",
-   "question": "Could this ruling set a precedent for policing practices across Canada?",
+   "category": "tech",
+   "headline": "Crypto thefts exceed $9bn, hitting new record, researchers report",
+   "question": "What measures can be taken to curb the rising tide of cryptocurrency thefts?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "tech",
-   "headline": "Cyber‑attack frequency hits unprecedented levels, experts explain causes.",
-   "question": "What policies are most effective in curbing the surge of cyber‑attacks?",
+   "category": "science",
+   "headline": "Wales begins UK's first plastic wet wipes ban, enforcement limited",
+   "question": "Will limited enforcement undermine the effectiveness of the plastic wet wipes ban?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "science",
-   "headline": "Ursid meteor shower set to illuminate night skies this week.",
-   "question": "How can amateur astronomers best prepare to observe the Ursid meteor shower?",
+   "category": "health",
+   "headline": "NHS warns critically low blood stocks could force surgery cancellations",
+   "question": "How can the NHS address blood supply shortages to avoid surgery delays?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "health",
-   "headline": "Health officials issue flu warning ahead of Christmas celebrations.",
-   "question": "Should workplaces enforce stricter flu vaccination policies during the holiday season?",
+   "category": "business",
+   "headline": "Japan raises interest rates again, most hikes since 1989",
+   "question": "What are the likely effects of Japan's repeated interest rate hikes on its economy?",
    "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "business",
-   "headline": "Amazon and Walmart intensify competition for faster delivery services.",
-   "question": "Will the race for rapid delivery compromise labor conditions in the logistics sector?",
+   "category": "world",
+   "headline": "UN peacekeepers plan phased withdrawal from Lebanon over next year",
+   "question": "Is the phased UN withdrawal from Lebanon likely to affect regional stability?",
    "source": "BBC News"
   },
   {
    "id": "t9",
    "category": "trending",
-   "headline": "Student loan discussions dominate online searches this week.",
-   "question": "Are current student loan repayment plans sustainable for future graduates?",
+   "headline": "Search interest spikes for 'Dune 2' across Google Trends",
+   "question": "What does the surge in 'Dune 2' searches indicate about audience expectations for the sequel?",
    "source": "Google Trends"
   }
  ]
