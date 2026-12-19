@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261219-1902",
+   "started_at": "2026-12-19T19:02:01+00:00",
+   "question_en": "Should major video platforms be allowed to label self‑hosted media as harmful and restrict its distribution?"
+  },
+  {
    "id": "20261219-0858",
    "started_at": "2026-12-19T08:58:00+00:00",
    "question_en": "Should organizations require the immediate adoption of post‑quantum cryptographic protocols for all secure communications, even though the standards are still evolving?"
