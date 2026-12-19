@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-19T01:09:30+00:00",
+ "updated_at": "2026-12-19T07:43:21+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "weather",
-   "headline": "Christmas week storm may disrupt holiday travel for millions",
-   "question": "How should authorities balance travel safety with holiday disruptions during severe storms?",
-   "source": "Google News"
+   "category": "world",
+   "headline": "Japan approves major defence spending boost amid security concerns",
+   "question": "Should Japan's increased defence spending be prioritized over domestic needs?",
+   "source": "BBC News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "England shows glimpses of a new era after recent match",
-   "question": "Will England's recent performance signal a lasting shift in their playing style?",
+   "headline": "England show glimpses of new era in football",
+   "question": "Does England's recent performance indicate a lasting shift in their football strategy?",
    "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Arsenal spends £850k on Cushing as new head coach",
-   "question": "Is the £850k investment in Cushing justified for Arsenal's future success?",
+   "headline": "Muller helps Vancouver Whitecaps win first MLS Cup",
+   "question": "Will Vancouver Whitecaps' MLS Cup win boost soccer's popularity in Canada?",
    "source": "BBC Sport"
   },
   {
    "id": "t3",
    "category": "tech",
-   "headline": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-   "question": "What impact will Meta's loss have on online content regulation across the UK?",
+   "headline": "James Bond game sequel announced, 007 will return",
+   "question": "How will the new James Bond game sequel influence the franchise's legacy?",
    "source": "BBC News"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "Crypto thefts exceed $9bn, hitting new record, researchers report",
-   "question": "What measures can be taken to curb the rising tide of cryptocurrency thefts?",
+   "headline": "Cyber‑attack frequency at record levels: experts explain why",
+   "question": "What are the main factors driving the recent surge in cyber‑attacks?",
    "source": "BBC News"
   },
   {
    "id": "t5",
    "category": "science",
-   "headline": "Wales begins UK's first plastic wet wipes ban, enforcement limited",
-   "question": "Will limited enforcement undermine the effectiveness of the plastic wet wipes ban?",
+   "headline": "Ursid meteor shower to light up the night sky this week",
+   "question": "How significant is the Ursid meteor shower for amateur astronomers this week?",
    "source": "BBC News"
   },
   {
    "id": "t6",
    "category": "health",
-   "headline": "NHS warns critically low blood stocks could force surgery cancellations",
-   "question": "How can the NHS address blood supply shortages to avoid surgery delays?",
+   "headline": "Flu warning issued ahead of Christmas parties",
+   "question": "Should workplaces enforce stricter health measures during holiday flu season?",
    "source": "BBC News"
   },
   {
    "id": "t7",
    "category": "business",
-   "headline": "Japan raises interest rates again, most hikes since 1989",
-   "question": "What are the likely effects of Japan's repeated interest rate hikes on its economy?",
+   "headline": "Grand Theft Auto VI demand drives up shop sales",
+   "question": "Is the surge in GTA VI demand a sign of broader trends in gaming consumption?",
    "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "world",
-   "headline": "UN peacekeepers plan phased withdrawal from Lebanon over next year",
-   "question": "Is the phased UN withdrawal from Lebanon likely to affect regional stability?",
-   "source": "BBC News"
+   "category": "weather",
+   "headline": "Powerful Christmas week storm threatens holiday travel for millions",
+   "question": "How should travelers prepare for the upcoming Christmas week storm?",
+   "source": "Google News"
   },
   {
    "id": "t9",
    "category": "trending",
-   "headline": "Search interest spikes for 'Dune 2' across Google Trends",
-   "question": "What does the surge in 'Dune 2' searches indicate about audience expectations for the sequel?",
+   "headline": "Search interest spikes for actress Jenna Ortega",
+   "question": "What drives the recent surge in searches for Jenna Ortega?",
    "source": "Google Trends"
   }
  ]
