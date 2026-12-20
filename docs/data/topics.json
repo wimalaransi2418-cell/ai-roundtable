@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-20T11:58:49+00:00",
+ "updated_at": "2026-12-20T17:09:27+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "weather",
-   "headline": "Powerful Christmas week storm threatens holiday travel across the U.S.",
-   "question": "Should authorities prioritize travel restrictions or keep routes open during severe winter storms?",
-   "source": "Google News"
+   "category": "sports",
+   "headline": "Gakpo scores twice as Liverpool beat Spurs, tightening top‑two race",
+   "question": "Should Liverpool prioritize attacking flair over defensive solidity to sustain their title challenge?",
+   "source": "BBC Sport"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "Bills secure AFC East title with 34-28 victory over Bears.",
-   "question": "Does the Bills' recent performance indicate they can contend for a Super Bowl this season?",
-   "source": "Google News"
+   "headline": "Haaland nets two goals as Man City defeat Hull, pressuring Arsenal",
+   "question": "Is Manchester City's reliance on Haaland's scoring a sustainable strategy for long‑term success?",
+   "source": "BBC Sport"
   },
   {
    "id": "t2",
-   "category": "sports",
-   "headline": "NFL playoff picture shifts after Bills' win over Bears in Week 15.",
-   "question": "How will the Bills' win affect the playoff odds for other AFC East teams?",
+   "category": "weather",
+   "headline": "Christmas travel rush meets powerful storm bringing snow, severe winds",
+   "question": "How should authorities balance travel demand with safety during severe winter storms?",
    "source": "Google News"
   },
   {
    "id": "t3",
-   "category": "world",
-   "headline": "Australia's Home Affairs department targeted in latest cyber‑attack wave.",
-   "question": "What steps should governments take to strengthen cybersecurity against increasing attacks?",
+   "category": "tech",
+   "headline": "I let an AI bot handle my phone calls – the surprising results",
+   "question": "Can AI‑managed phone calls reliably replace human operators without compromising privacy?",
    "source": "BBC News"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "Record number of cyber‑attacks reported; experts explain causes.",
-   "question": "Are current international cyber‑security policies sufficient to curb the rising attack rates?",
+   "headline": "Record number of cyber‑attacks observed – experts explain why",
+   "question": "Are current cybersecurity measures sufficient to counter the surge in attacks?",
    "source": "BBC News"
   },
   {
    "id": "t5",
    "category": "tech",
-   "headline": "Crypto thefts exceed $9 billion, reaching new high, researchers report.",
-   "question": "Will stricter regulation effectively reduce large‑scale cryptocurrency thefts?",
+   "headline": "Crypto thefts top $9 billion, setting a new high, researchers report",
+   "question": "Will stricter regulation effectively curb crypto‑related thefts?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "science",
-   "headline": "2026 projected to be UK's warmest year on record—implications discussed.",
-   "question": "How should the UK adapt its climate policies in response to record‑breaking temperatures?",
+   "category": "business",
+   "headline": "Amazon vs Walmart: the escalating race for faster delivery",
+   "question": "Will the competition for rapid delivery erode profit margins and worker conditions?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "health",
-   "headline": "NHS warns critically low blood stocks could force surgery cancellations.",
-   "question": "What measures can the NHS implement to secure a stable blood supply?",
+   "category": "business",
+   "headline": "Japan raises interest rates again, marking its biggest yearly hikes since 1989",
+   "question": "Will continued rate hikes help curb inflation without harming Japan’s economic growth?",
    "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "business",
-   "headline": "Japan raises interest rates again, marking most hikes since 1989.",
-   "question": "Will continued rate hikes help stabilize Japan's economy or risk slowing growth?",
+   "category": "science",
+   "headline": "2026 projected to be UK's warmest year on record – why it matters",
+   "question": "What policies should the UK adopt now to mitigate impacts of becoming increasingly warm?",
    "source": "BBC News"
   },
   {
    "id": "t9",
-   "category": "trending",
-   "headline": "Apple reaches settlement over iPhone-related issues, details emerge.",
-   "question": "Does the settlement set a precedent for future consumer tech litigation against major manufacturers?",
-   "source": "Google Trends"
+   "category": "health",
+   "headline": "NHS warns critically low blood stocks could force surgery cancellations",
+   "question": "How can the NHS improve blood donation rates to prevent future shortages?",
+   "source": "BBC News"
   }
  ]
 }
