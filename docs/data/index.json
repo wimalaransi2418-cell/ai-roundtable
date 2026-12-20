@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261220-0905",
+   "started_at": "2026-12-20T09:05:34+00:00",
+   "question_en": "Should low-cost, open-source hardware that uses regulated radio frequencies, like the ESP‑DECT base station, be permitted to operate without formal certification?"
+  },
+  {
    "id": "20261219-1902",
    "started_at": "2026-12-19T19:02:01+00:00",
    "question_en": "Should major video platforms be allowed to label self‑hosted media as harmful and restrict its distribution?"
