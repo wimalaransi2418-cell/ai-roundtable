@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-20T00:43:07+00:00",
+ "updated_at": "2026-12-20T06:03:22+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Springlike warmth expected before a cold front hits Christmas week",
-   "question": "How should households prepare for sudden temperature swings during the holidays?",
+   "headline": "Portland may see 2 inches of snow or more on Sunday",
+   "question": "Should the city invest more in snow removal infrastructure to handle heavy snowfall?",
    "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "Gakpo scores twice as Liverpool defeat Spurs",
+   "headline": "Gakpo scores twice as Liverpool beat Spurs",
    "question": "Will Liverpool's recent form make them serious title contenders this season?",
    "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Haaland nets two goals as Man City beat Hull",
-   "question": "Can Manchester City maintain their dominance in the league after this win?",
+   "headline": "Haaland scores twice as Man City beat Hull",
+   "question": "Can Manchester City maintain their dominance in the league despite squad rotations?",
    "source": "BBC Sport"
   },
   {
    "id": "t3",
    "category": "world",
-   "headline": "Anglo American copper mine in Chile halted after environmental spill",
-   "question": "What stricter regulations are needed to prevent future mining accidents?",
+   "headline": "Anglo American copper mine in Chile suspended after spill",
+   "question": "Should mining companies be held strictly liable for environmental damages in host countries?",
    "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "world",
-   "headline": "Fiji extends disaster state as El Niño worsens drought",
-   "question": "How can Pacific nations improve resilience against climate‑driven droughts?",
+   "category": "tech",
+   "headline": "I asked an AI bot to make my phone calls – here's what happened",
+   "question": "Will AI-driven voice assistants replace human operators for routine calls?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "tech",
-   "headline": "Experiment: AI bot placed phone calls on behalf of user",
-   "question": "Should AI-driven phone calls be regulated to protect privacy?",
+   "category": "science",
+   "headline": "Ursid meteor shower to light up the night sky this week",
+   "question": "Do public meteor shower events boost interest in astronomy among youth?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "tech",
-   "headline": "Crypto thefts exceed $9 billion, reaching new record",
-   "question": "What steps can users and platforms take to curb cryptocurrency fraud?",
+   "category": "health",
+   "headline": "Flu warning ahead of Christmas parties",
+   "question": "Should workplaces enforce mandatory flu vaccinations during the holiday season?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "science",
-   "headline": "Ursid meteor shower set to illuminate night sky this week",
-   "question": "What factors influence the visibility of meteor showers for casual observers?",
+   "category": "business",
+   "headline": "Japan lifts interest rate again, most hikes since 1989",
+   "question": "Will Japan's aggressive rate hikes curb inflation without harming growth?",
    "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "health",
-   "headline": "NHS warns critically low blood stocks may cause surgery delays",
-   "question": "How can the healthcare system ensure a stable blood supply during shortages?",
-   "source": "BBC News"
+   "category": "trending",
+   "headline": "John Mulaney trending online",
+   "question": "Does John Mulaney's recent material reflect a shift in modern comedy?",
+   "source": "Google Trends"
   },
   {
    "id": "t9",
    "category": "trending",
-   "headline": "Christmas storm forecast raises travel concerns",
-   "question": "What precautions should travelers take amid the upcoming holiday storm?",
+   "headline": "Tom Hiddleston trending online",
+   "question": "Will Tom Hiddleston's upcoming projects revive interest in classic superhero adaptations?",
    "source": "Google Trends"
   }
  ]
