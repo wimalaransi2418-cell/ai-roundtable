@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-20T06:03:22+00:00",
+ "updated_at": "2026-12-20T11:58:49+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Portland may see 2 inches of snow or more on Sunday",
-   "question": "Should the city invest more in snow removal infrastructure to handle heavy snowfall?",
+   "headline": "Powerful Christmas week storm threatens holiday travel across the U.S.",
+   "question": "Should authorities prioritize travel restrictions or keep routes open during severe winter storms?",
    "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "Gakpo scores twice as Liverpool beat Spurs",
-   "question": "Will Liverpool's recent form make them serious title contenders this season?",
-   "source": "BBC Sport"
+   "headline": "Bills secure AFC East title with 34-28 victory over Bears.",
+   "question": "Does the Bills' recent performance indicate they can contend for a Super Bowl this season?",
+   "source": "Google News"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Haaland scores twice as Man City beat Hull",
-   "question": "Can Manchester City maintain their dominance in the league despite squad rotations?",
-   "source": "BBC Sport"
+   "headline": "NFL playoff picture shifts after Bills' win over Bears in Week 15.",
+   "question": "How will the Bills' win affect the playoff odds for other AFC East teams?",
+   "source": "Google News"
   },
   {
    "id": "t3",
    "category": "world",
-   "headline": "Anglo American copper mine in Chile suspended after spill",
-   "question": "Should mining companies be held strictly liable for environmental damages in host countries?",
+   "headline": "Australia's Home Affairs department targeted in latest cyber‑attack wave.",
+   "question": "What steps should governments take to strengthen cybersecurity against increasing attacks?",
    "source": "BBC News"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "I asked an AI bot to make my phone calls – here's what happened",
-   "question": "Will AI-driven voice assistants replace human operators for routine calls?",
+   "headline": "Record number of cyber‑attacks reported; experts explain causes.",
+   "question": "Are current international cyber‑security policies sufficient to curb the rising attack rates?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "science",
-   "headline": "Ursid meteor shower to light up the night sky this week",
-   "question": "Do public meteor shower events boost interest in astronomy among youth?",
+   "category": "tech",
+   "headline": "Crypto thefts exceed $9 billion, reaching new high, researchers report.",
+   "question": "Will stricter regulation effectively reduce large‑scale cryptocurrency thefts?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "health",
-   "headline": "Flu warning ahead of Christmas parties",
-   "question": "Should workplaces enforce mandatory flu vaccinations during the holiday season?",
+   "category": "science",
+   "headline": "2026 projected to be UK's warmest year on record—implications discussed.",
+   "question": "How should the UK adapt its climate policies in response to record‑breaking temperatures?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "business",
-   "headline": "Japan lifts interest rate again, most hikes since 1989",
-   "question": "Will Japan's aggressive rate hikes curb inflation without harming growth?",
+   "category": "health",
+   "headline": "NHS warns critically low blood stocks could force surgery cancellations.",
+   "question": "What measures can the NHS implement to secure a stable blood supply?",
    "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "trending",
-   "headline": "John Mulaney trending online",
-   "question": "Does John Mulaney's recent material reflect a shift in modern comedy?",
-   "source": "Google Trends"
+   "category": "business",
+   "headline": "Japan raises interest rates again, marking most hikes since 1989.",
+   "question": "Will continued rate hikes help stabilize Japan's economy or risk slowing growth?",
+   "source": "BBC News"
   },
   {
    "id": "t9",
    "category": "trending",
-   "headline": "Tom Hiddleston trending online",
-   "question": "Will Tom Hiddleston's upcoming projects revive interest in classic superhero adaptations?",
+   "headline": "Apple reaches settlement over iPhone-related issues, details emerge.",
+   "question": "Does the settlement set a precedent for future consumer tech litigation against major manufacturers?",
    "source": "Google Trends"
   }
  ]
