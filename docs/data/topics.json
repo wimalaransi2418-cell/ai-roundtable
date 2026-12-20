@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-19T21:58:53+00:00",
+ "updated_at": "2026-12-20T00:43:07+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "world",
-   "headline": "Romania accuses Russia of attacking three cargo ships in NATO waters",
-   "question": "What steps should the international community take to address alleged attacks on commercial shipping in NATO waters?",
-   "source": "BBC News"
+   "category": "weather",
+   "headline": "Springlike warmth expected before a cold front hits Christmas week",
+   "question": "How should households prepare for sudden temperature swings during the holidays?",
+   "source": "Google News"
   },
   {
    "id": "t1",
-   "category": "world",
-   "headline": "Fiji extends state of disaster as El Niño drives severe drought",
-   "question": "How can Fiji and the region improve resilience to El Niño‑related droughts?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Gakpo scores twice as Liverpool defeat Spurs",
+   "question": "Will Liverpool's recent form make them serious title contenders this season?",
+   "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Gakpo scores twice as Liverpool beat Spurs to stay near league summit",
-   "question": "Will Liverpool’s recent form be enough to challenge for the title this season?",
+   "headline": "Haaland nets two goals as Man City beat Hull",
+   "question": "Can Manchester City maintain their dominance in the league after this win?",
    "source": "BBC Sport"
   },
   {
    "id": "t3",
-   "category": "sports",
-   "headline": "Haaland nets two goals as Man City defeat Hull, keeping pressure on Arsenal",
-   "question": "Can Manchester City maintain its momentum to clinch the Premier League?",
-   "source": "BBC Sport"
+   "category": "world",
+   "headline": "Anglo American copper mine in Chile halted after environmental spill",
+   "question": "What stricter regulations are needed to prevent future mining accidents?",
+   "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "tech",
-   "headline": "Meta loses legal challenge against Ofcom fines under the Online Safety Act",
-   "question": "Should regulators impose stricter penalties on platforms that breach online safety rules?",
+   "category": "world",
+   "headline": "Fiji extends disaster state as El Niño worsens drought",
+   "question": "How can Pacific nations improve resilience against climate‑driven droughts?",
    "source": "BBC News"
   },
   {
    "id": "t5",
    "category": "tech",
-   "headline": "TikTok fined €1.9 bn and ordered to remove addictive design features",
-   "question": "Will heavy fines effectively curb the use of persuasive design in social media apps?",
+   "headline": "Experiment: AI bot placed phone calls on behalf of user",
+   "question": "Should AI-driven phone calls be regulated to protect privacy?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "science",
-   "headline": "Ursid meteor shower set to light up night skies this week",
-   "question": "How can public outreach improve interest in annual meteor shower events?",
+   "category": "tech",
+   "headline": "Crypto thefts exceed $9 billion, reaching new record",
+   "question": "What steps can users and platforms take to curb cryptocurrency fraud?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "health",
-   "headline": "NHS warns critically low blood stocks could force surgery cancellations",
-   "question": "What measures can the NHS take to secure a stable blood supply for surgeries?",
+   "category": "science",
+   "headline": "Ursid meteor shower set to illuminate night sky this week",
+   "question": "What factors influence the visibility of meteor showers for casual observers?",
    "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "business",
-   "headline": "Amazon and Walmart intensify competition to deliver packages faster",
-   "question": "Will the race for ultra‑fast delivery benefit consumers or harm workers?",
+   "category": "health",
+   "headline": "NHS warns critically low blood stocks may cause surgery delays",
+   "question": "How can the healthcare system ensure a stable blood supply during shortages?",
    "source": "BBC News"
   },
   {
    "id": "t9",
-   "category": "weather",
-   "headline": "Massive storm threatens travel across the Eastern U.S. ahead of Christmas",
-   "question": "How should travelers and authorities prepare for the impending Eastern U.S. storm?",
-   "source": "Google News"
+   "category": "trending",
+   "headline": "Christmas storm forecast raises travel concerns",
+   "question": "What precautions should travelers take amid the upcoming holiday storm?",
+   "source": "Google Trends"
   }
  ]
 }
