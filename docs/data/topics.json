@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-20T21:25:55+00:00",
+ "updated_at": "2026-12-21T01:05:03+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "world",
-   "headline": "Hezbollah supporters stage mass protest in central Beirut",
-   "question": "What impact could the large Beirut protest have on Lebanon's political stability?",
-   "source": "BBC News"
+   "category": "weather",
+   "headline": "Snow falls in Seattle as winter weather moves across Western Washington",
+   "question": "How should cities like Seattle prepare for increasing winter snowfall due to climate change?",
+   "source": "Google News"
   },
   {
    "id": "t1",
-   "category": "world",
-   "headline": "Maldives presents documents asserting historic claim to Chagos Islands",
-   "question": "Should historical claims influence the future sovereignty of the Chagos Islands?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "NFL roundup: Panthers expose Bengals; Ravens and Steelers settle for ugly tie",
+   "question": "Do the recent NFL game outcomes indicate a shift in league competitiveness?",
+   "source": "Google News"
   },
   {
    "id": "t2",
-   "category": "tech",
-   "headline": "User tests AI bot for making phone calls: outcomes and insights",
-   "question": "Can AI-driven phone calls improve efficiency without compromising privacy?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Protect College Sports Act impacts on college football: transfer portal, caps, recruiting",
+   "question": "Will the Protect College Sports Act improve fairness in college football or hinder athlete freedom?",
+   "source": "Google News"
   },
   {
    "id": "t3",
-   "category": "tech",
-   "headline": "Meta loses legal challenge against Ofcom fines under Online Safety Act",
-   "question": "What does Meta's loss mean for regulation of online platforms?",
+   "category": "world",
+   "headline": "Maldives says it has documents showing historic claim to Chagos Islands",
+   "question": "Should historic documents be enough for nations to claim sovereignty over disputed territories?",
    "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "science",
-   "headline": "Wales enforces UK's first plastic wet wipes ban, but faces enforcement limits",
-   "question": "Will limited enforcement undermine the effectiveness of the wet wipes ban?",
+   "category": "tech",
+   "headline": "I asked an AI bot to make my phone calls. Here's what happened",
+   "question": "Can AI-driven phone calls enhance productivity without compromising privacy?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "health",
-   "headline": "NHS warns critically low blood stocks could force surgery cancellations",
-   "question": "How can the NHS address the blood shortage to avoid canceling surgeries?",
+   "category": "tech",
+   "headline": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+   "question": "Do fines under the Online Safety Act effectively curb harmful online content?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "weather",
-   "headline": "Winter weather advisory in New York predicts up to 6 inches of snow",
-   "question": "How should New Yorkers prepare for the potential six‑inch snowfall this weekend?",
-   "source": "Google News"
+   "category": "science",
+   "headline": "Ursid meteor shower to light up the night sky this week",
+   "question": "Are meteor showers like Ursids significant for scientific research or mainly for public interest?",
+   "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "sports",
-   "headline": "Man United sits at bottom of table at Christmas: historical perspective",
-   "question": "Can historical patterns help Man United avoid a relegation battle this season?",
-   "source": "BBC Sport"
+   "category": "health",
+   "headline": "Flu warning ahead of Christmas parties",
+   "question": "Should workplaces enforce stricter health measures during holiday seasons to prevent flu spread?",
+   "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "sports",
-   "headline": "Live updates: Packers vs Dolphins game highlights and score",
-   "question": "What key factors are likely to determine the outcome of the Packers‑Dolphins matchup?",
-   "source": "Google News"
+   "category": "business",
+   "headline": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+   "question": "Is Japan's aggressive rate-hiking strategy the right response to inflation pressures?",
+   "source": "BBC News"
   },
   {
    "id": "t9",
    "category": "trending",
-   "headline": "Lamar Jackson trending: surge in online searches and discussions",
-   "question": "What factors are driving the recent spike in interest around Lamar Jackson?",
+   "headline": "Netflix thriller streaming charts",
+   "question": "Do streaming charts accurately reflect viewer preferences, or are they driven by platform algorithms?",
    "source": "Google Trends"
   }
  ]
