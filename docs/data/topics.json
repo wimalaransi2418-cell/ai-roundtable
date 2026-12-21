@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-21T07:10:45+00:00",
+ "updated_at": "2026-12-21T17:49:10+00:00",
  "items": [
   {
    "id": "t0",
    "category": "world",
-   "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-   "question": "How might the disruption of the Crimean Bridge affect regional stability and trade?",
+   "headline": "China vows measures against US laws to restrict AI chip exports",
+   "question": "How should countries balance national security with global tech collaboration?",
    "source": "BBC News"
   },
   {
    "id": "t1",
-   "category": "sports",
-   "headline": "Man Utd bottom of the table at Christmas – historical perspective",
-   "question": "Can historical patterns predict Manchester United's chances of recovery this season?",
-   "source": "BBC Sport"
+   "category": "world",
+   "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "question": "What responsibilities do AI developers have when their models generate unexpected content?",
+   "source": "BBC News"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Rams eliminate Cowboys from playoff race with 30-23 victory",
-   "question": "Did the Rams' win reflect a broader shift in NFL power dynamics?",
-   "source": "Google News"
+   "headline": "Wimbledon expansion plans survive legal challenge",
+   "question": "Should major sporting events prioritize tradition over modernization?",
+   "source": "BBC Sport"
   },
   {
    "id": "t3",
-   "category": "tech",
-   "headline": "We have never seen this many cyber-attacks. This is why they're happening",
-   "question": "What underlying factors are driving the recent surge in cyber-attacks?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Tottenham agree to sell Richarlison to Trabzonspor",
+   "question": "How do player transfers impact team performance and fan loyalty?",
+   "source": "BBC Sport"
   },
   {
    "id": "t4",
-   "category": "science",
-   "headline": "Ursid meteor shower to light up the night sky this week",
-   "question": "How can increased public interest in meteor showers be leveraged for science education?",
+   "category": "tech",
+   "headline": "I asked an AI bot to make my phone calls. Here's what happened",
+   "question": "Can AI assistants reliably handle personal communications without human oversight?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "health",
-   "headline": "Flu warning ahead of Christmas parties",
-   "question": "Should holiday gatherings be limited to curb flu spread this season?",
+   "category": "science",
+   "headline": "How to spot the peak of the Ursid meteor shower this week",
+   "question": "What factors make meteor showers more visible to the public?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "business",
-   "headline": "Crypto thefts soar past $9bn to new high, researchers say",
-   "question": "What regulatory measures could effectively reduce large‑scale crypto thefts?",
+   "category": "health",
+   "headline": "Flu warning ahead of Christmas parties",
+   "question": "How effective are seasonal flu warnings in changing public behavior?",
    "source": "BBC News"
   },
   {
    "id": "t7",
    "category": "business",
-   "headline": "UK's first plastic wet wipes ban begins in Wales, limited enforcement",
-   "question": "Will limited enforcement undermine the effectiveness of the wet wipes ban?",
+   "headline": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+   "question": "Is reselling unwanted gifts a sustainable business model during the holidays?",
    "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "trending",
-   "headline": "OpenAI agents",
-   "question": "What potential impacts could OpenAI agents have on the future of work?",
-   "source": "Google Trends"
+   "category": "weather",
+   "headline": "Congress Passes Weather Forecasting Modernization Act",
+   "question": "Will modernizing weather forecasting improve disaster preparedness?",
+   "source": "Google News"
   },
   {
    "id": "t9",
-   "category": "weather",
-   "headline": "Powerful storm system threatens Christmas travel across much of the U.S.",
-   "question": "How should travelers adapt to the impending storm to ensure safety?",
-   "source": "Google News"
+   "category": "trending",
+   "headline": "space x stock price",
+   "question": "What factors are driving fluctuations in SpaceX's market valuation?",
+   "source": "Google Trends"
   }
  ]
 }
