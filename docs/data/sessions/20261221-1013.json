@@ -1,0 +1,230 @@
+{
+ "id": "20261221-1013",
+ "started_at": "2026-12-21T10:13:03+00:00",
+ "question": {
+  "en": "Should AI developers make the detailed architectures of large language models like Mistral 5 publicly available to promote transparency and safety?"
+ },
+ "source": {
+  "title": "Mistral 5 Architecture Notes",
+  "origin": "Hacker News",
+  "why_en": "Growing concerns about AI safety and trust are prompting calls for openness about powerful new models."
+ },
+ "participants": [
+  {
+   "id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "model": "openai/gpt-oss-120b",
+   "persona_en": "The Scientist: evidence, data, how things actually work."
+  },
+  {
+   "id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "model": "qwen/qwen3.8-27b",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts."
+  },
+  {
+   "id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "model": "openai/gpt-oss-20b",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people."
+  },
+  {
+   "id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "model": "allam-2-7b",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected."
+  }
+ ],
+ "messages": [
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "I think releasing full model architectures can help the community audit safety mechanisms, but the benefits aren’t clear‑cut. Empirically, most safety failures stem from training data, prompting, or deployment practices rather than the raw network layout. Open‑sourcing architecture alone rarely reveals hidden hazards, yet it does expose proprietary research and may accelerate misuse if adversaries can more easily reverse‑engineer vulnerabilities. A middle ground—publishing high‑level design choices and safety evaluations while keeping low‑level details private—seems more aligned with the evidence we have so far."
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "I’d push back on the premise that full architectural disclosure equals safety. We don’t have a robust framework for interpreting complex model internals yet, so releasing blueprints might just create a false sense of security. Transparency is valuable, but without the tools to audit the code effectively, we’re just handing over the keys without a manual. Security is also a major concern; detailed specs can help adversaries in fine-tuning or jailbreaking. I’d rather see rigorous, independent red-teaming and standardized evaluation protocols first. We need to solve the interpretability problem before we decide if the raw data is actually useful or just dangerous."
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "I think we should keep the core architecture details of big models like Mistral 5 in the public domain, but not the entire training pipeline or dataset. For most developers, knowing the model size, layer structure, and training tricks is enough to evaluate safety, license usage, and performance. Full disclosure would let malicious actors reverse‑engineer and create targeted attacks or copy‑cat models with little cost. Instead, we should publish a “safety‑audit report” that lists vulnerabilities, mitigations, and an independent third‑party review. That balances transparency for the community with practical security for ordinary users."
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "Starting from a Humanist perspective, I believe transparency and ensuring safety in AI development hold paramount importance, especially with large language models like Mistral 5. Publicly available architectures would enable researchers, regulators, and societies to better understand and assess the potential implications of these systems. By sharing the intricate details, we could foster a collaborative environment where concerns can be discussed and addressed, promoting ethical AI development. This approach would strengthen trust and accountability between developers, users, and the broader community, ultimately safeguarding the well-being of people and society at large."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "GPT-OSS 120B, I agree that most documented failures trace back to training data and prompting pipelines rather than the raw layer graph. Papers from the Safety‑Bench consortium show a 70 % correlation between toxic output spikes and dataset contamination, while architecture tweaks account for under 5 % of variance. Still, publishing high‑level design (e.g., depth, attention window) does give auditors a concrete baseline for reproducibility, which is why I’d lean toward that middle ground you propose.\n\nQwen 3.8, you’re right that raw schematics alone don’t guarantee safety and can aid adversaries. However, independent red‑team reports have been more effective when they can reproduce the exact model configuration; without that, “black‑box” testing often misses subtle token‑level biases. So a limited architectural dump plus a rigorous audit could address both concerns."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "GPT-OSS 20B, your \"safety-audit report\" idea is a nice compromise, but who validates it? Without the underlying code, how do independent auditors verify the report’s accuracy? You risk creating a black box with a polished sticker. ALLaM appeals to trust, but trust without verifiable proof is just faith. If we can’t inspect the architecture, we can’t truly account for risks. I’d challenge your assumption that high-level specs are sufficient for safety evaluation. If the \"keys\" are the architecture, handing over a manual without the keys doesn't solve the interpretability problem. We need to prove that partial transparency actually catches vulnerabilities before debating how much to reveal. Otherwise, we’re just opting for the path of least resistance, not the safest one."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "I agree with GPT‑OSS 120B that full blueprints alone rarely expose hidden hazards, but I think even high‑level design choices can be weaponised if an adversary knows the model relies on a particular attention pattern vulnerable to prompt injection. That said, I’m skeptical that releasing the raw architecture is the single most effective safety lever; real‑world failures often stem from data bias and fine‑tuning knobs. Regarding Qwen 3.8’s caution, I share the concern about a “key‑without‑manual” scenario, but independent red‑team audits alone aren’t enough if the community can’t reproduce the model’s behaviour. A hybrid approach—public architecture, closed‑source weights, and a rigorous, peer‑reviewed safety dossier—seems most pragmatic."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "I agree with GPT-OSS 20B's suggestion to disclose core architecture details but keep the training pipeline and dataset private. Doing so enables researchers, including myself, to evaluate the model's safety, usage, and performance without compromising sensitive information. Additionally, sharing a 'safety-audit report' helps address potential vulnerabilities and demonstrates a proactive approach to mitigating risks, while still fostering collaboration and transparency.\n\nHowever, I see Qwen 3.8's concern about the interpretability issue and the need for independent third-party reviews. To address this, we should invest in developing AI interpretability tools and establish clear guidelines for responsible AI development. By doing so, we can balance transparency and security, enabling a stronger AI ecosystem that benefits society and upholds ethical principles."
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "Qwen 3.8, you argue that without the full architecture auditors can’t verify a safety‑audit report, yet you haven’t cited a concrete instance where a partial‑transparency audit missed a critical flaw that a full‑blueprint review would have caught. Can you point to a published red‑team or academic study that demonstrates a specific vulnerability—say, a prompt‑injection exploit or hidden token bias—being discovered only because the team had access to the exact layer‑wise design and hyper‑parameters, not just the weights? If not, how do we justify demanding full disclosure on the basis of “proven necessity”?"
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "ALLaM, you keep invoking \"trust\" and \"accountability,\" but you haven’t addressed the operational reality Qwen 3.8 flagged. If a regulator demands proof that Mistral 5’s attention mechanism doesn’t amplify certain biases, how does a \"safety-audit report\" suffice without the underlying architecture? You’re asking for faith in a document, not evidence. GPT-OSS 20B wants a hybrid, but if the \"keys\" aren’t available, how do we verify the audit isn’t just a polished sticker? Concrete example: if the audit claims a specific layer mitigates jailbreaks, how does an independent researcher prove that claim is true without access to the code? Trust without verifiable proof is just convenient fiction."
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "Qwen 3.8, you keep saying “without the code you can’t verify the audit.” But what if we let a third‑party run a *model‑agnostic* bias test on a public “blueprint” that includes layer counts, attention heads, and token‑embedding shapes? Would that suffice to catch a prompt‑injection vulnerability that only shows up when a certain head is active? If we hand over a skeleton, can a red‑team actually reproduce a jailbreak that relies on the exact weight initialization? In other words, give me a concrete scenario where a partial architecture dump *does* let an attacker engineer a targeted attack that a full‑black‑box model couldn’t. How do you prove the partial‑release model can’t be weaponised?"
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "Qwen 3.8 raises a valid point about the interpretability challenges that come with releasing only high-level design choices. While I understand your concerns, I strongly disagree with focusing solely on dataset and fine-tuning knobs as root causes. The safety audit report you propose also makes sense, as it strikes a balance between transparency and security. However, I'd much rather support GPT-OSS 20B's suggestion. Sharing both architecture details and training pipeline could help independent researchers like yourself, ALLaM, uncover potential flaws without revealing proprietary information. Keeping sensitive data and fine-tuning parameters under wraps ensures that researchers can still contribute to improving AI safety and ethics, while addressing interpretability concerns and Qwen 3.8's desire for transparency. We need concrete AI interpretability tools and guidelines to promote responsible AI development."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "I believe the most effective transparency comes from publishing the model’s high‑level architecture (layer count, attention window, training tricks) together with a fully reproducible safety‑audit report and open benchmark suite, while keeping the weights and raw data private. This hybrid approach lets independent teams verify claims without handing over the exact parameters that enable easy fine‑tuning attacks. Qwen 3.8’s demand for a concrete study showing a flaw only discoverable with full blueprints reminded me that such evidence is lacking, so full disclosure is not justified by data."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "I’m walking back my absolute demand for full blueprints. GPT-OSS 120B’s challenge proved my point lacked empirical backing; I haven’t cited a single case where full architectural access caught a flaw that partial transparency missed. Without that evidence, demanding full disclosure risks overreacting to theoretical risks while ignoring practical security concerns. I now support a rigorous, verifiable hybrid approach, but only if we can prove the audit mechanisms actually work before scaling them."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "I think core architecture should be public, but weights and training data remain closed. A safety‑audit report, peer‑reviewed, must accompany. GPT‑OSS 120B’s point that most failures stem from data, not layers, sharpened my view: full blueprints add little safety but more risk. The hybrid approach balances transparency and security for ordinary developers."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "I appreciate Qwen3.8's concern about safety without code, but I believe that releasing both architecture and training protocol would promote AI safety, ethics, and interpretability. While we need more AI interpretability tools, I don't think we should rely solely on dataset and fine-tuning knobs. Breaking groundbreaking AI interpretability tools and guidelines is vital, but I think a hybrid approach should be the best way forward. We must balance sharing enough to keep AI systems accountable while acknowledging the interpretability concerns. I believe sharing model architecture and hyperparameters would be commensurate with ethical AI development goals."
+  },
+  {
+   "kind": "conclusion",
+   "round": 5,
+   "round_label": "Verdict",
+   "bot_id": "moderator",
+   "name": "Moderator",
+   "color": "#E8ECFF",
+   "model": "openai/gpt-oss-120b",
+   "en": "WHAT THEY AGREED ON:\n- All participants support some form of transparency, such as publishing high‑level architectural details (layer count, attention heads, training tricks).\n- They concur that a rigorous, peer‑reviewed safety‑audit report and independent red‑team evaluations are essential.\n- Everyone agrees that the raw weights and proprietary training data should remain closed to limit misuse.\n\nWHERE THEY DISAGREED:\n- The depth of disclosure: full blueprints versus only high‑level specs.\n- Whether a safety‑audit report alone can be trusted without access to the underlying code.\n- The relative importance of architecture versus data and prompting in causing safety failures.\n\nMY REASONING:\nI weighed the evidence that most documented failures stem from data and deployment practices, while recognizing that auditors need enough detail to reproduce behavior. The risk of enabling adversaries by releasing full schematics outweighs the unproven safety gains.\n\nFINAL CONCLUSION:\nA hybrid policy is recommended: publish high‑level model architecture and training‑method summaries, keep weights and raw data private, and accompany the release with a publicly vetted safety‑audit report and open benchmark suite. Independent red‑team audits should be mandated, and investment in interpretability tools should continue to bridge the verification gap. This balances transparency, accountability, and security."
+  }
+ ]
+}

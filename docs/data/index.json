@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261221-1013",
+   "started_at": "2026-12-21T10:13:03+00:00",
+   "question_en": "Should AI developers make the detailed architectures of large language models like Mistral 5 publicly available to promote transparency and safety?"
+  },
+  {
    "id": "20261220-1909",
    "started_at": "2026-12-20T19:09:13+00:00",
    "question_en": "Should the next Bluetooth standard incorporate native video‑streaming capabilities despite concerns about bandwidth, security, and device compatibility?"
