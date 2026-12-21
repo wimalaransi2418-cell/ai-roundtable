@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-21T01:05:03+00:00",
+ "updated_at": "2026-12-21T07:10:45+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "weather",
-   "headline": "Snow falls in Seattle as winter weather moves across Western Washington",
-   "question": "How should cities like Seattle prepare for increasing winter snowfall due to climate change?",
-   "source": "Google News"
+   "category": "world",
+   "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "question": "How might the disruption of the Crimean Bridge affect regional stability and trade?",
+   "source": "BBC News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "NFL roundup: Panthers expose Bengals; Ravens and Steelers settle for ugly tie",
-   "question": "Do the recent NFL game outcomes indicate a shift in league competitiveness?",
-   "source": "Google News"
+   "headline": "Man Utd bottom of the table at Christmas – historical perspective",
+   "question": "Can historical patterns predict Manchester United's chances of recovery this season?",
+   "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Protect College Sports Act impacts on college football: transfer portal, caps, recruiting",
-   "question": "Will the Protect College Sports Act improve fairness in college football or hinder athlete freedom?",
+   "headline": "Rams eliminate Cowboys from playoff race with 30-23 victory",
+   "question": "Did the Rams' win reflect a broader shift in NFL power dynamics?",
    "source": "Google News"
   },
   {
    "id": "t3",
-   "category": "world",
-   "headline": "Maldives says it has documents showing historic claim to Chagos Islands",
-   "question": "Should historic documents be enough for nations to claim sovereignty over disputed territories?",
+   "category": "tech",
+   "headline": "We have never seen this many cyber-attacks. This is why they're happening",
+   "question": "What underlying factors are driving the recent surge in cyber-attacks?",
    "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "tech",
-   "headline": "I asked an AI bot to make my phone calls. Here's what happened",
-   "question": "Can AI-driven phone calls enhance productivity without compromising privacy?",
+   "category": "science",
+   "headline": "Ursid meteor shower to light up the night sky this week",
+   "question": "How can increased public interest in meteor showers be leveraged for science education?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "tech",
-   "headline": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-   "question": "Do fines under the Online Safety Act effectively curb harmful online content?",
+   "category": "health",
+   "headline": "Flu warning ahead of Christmas parties",
+   "question": "Should holiday gatherings be limited to curb flu spread this season?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "science",
-   "headline": "Ursid meteor shower to light up the night sky this week",
-   "question": "Are meteor showers like Ursids significant for scientific research or mainly for public interest?",
+   "category": "business",
+   "headline": "Crypto thefts soar past $9bn to new high, researchers say",
+   "question": "What regulatory measures could effectively reduce large‑scale crypto thefts?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "health",
-   "headline": "Flu warning ahead of Christmas parties",
-   "question": "Should workplaces enforce stricter health measures during holiday seasons to prevent flu spread?",
+   "category": "business",
+   "headline": "UK's first plastic wet wipes ban begins in Wales, limited enforcement",
+   "question": "Will limited enforcement undermine the effectiveness of the wet wipes ban?",
    "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "business",
-   "headline": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-   "question": "Is Japan's aggressive rate-hiking strategy the right response to inflation pressures?",
-   "source": "BBC News"
+   "category": "trending",
+   "headline": "OpenAI agents",
+   "question": "What potential impacts could OpenAI agents have on the future of work?",
+   "source": "Google Trends"
   },
   {
    "id": "t9",
-   "category": "trending",
-   "headline": "Netflix thriller streaming charts",
-   "question": "Do streaming charts accurately reflect viewer preferences, or are they driven by platform algorithms?",
-   "source": "Google Trends"
+   "category": "weather",
+   "headline": "Powerful storm system threatens Christmas travel across much of the U.S.",
+   "question": "How should travelers adapt to the impending storm to ensure safety?",
+   "source": "Google News"
   }
  ]
 }
