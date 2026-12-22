@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-22T15:45:32+00:00",
+ "updated_at": "2026-12-22T21:22:57+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Snow and rain threaten Christmas travel for millions across the U.S.",
-   "question": "How should travelers adjust plans to cope with widespread winter storms?",
-   "source": "Google News"
+   "headline": "Severe weather threatens US holiday travel plans",
+   "question": "How should authorities balance travel safety with holiday disruptions caused by severe weather?",
+   "source": "BBC News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "NFL power rankings released for Week 16, with offseason wish lists.",
-   "question": "Which teams are overrated or underrated in this week's rankings?",
-   "source": "Google News"
+   "headline": "Manchester United eye England striker Toney for next transfer window",
+   "question": "Will signing Toney improve United's attacking options enough to justify the investment?",
+   "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Jaguars and Panthers clinch divisions; Cowboys miss playoffs.",
-   "question": "What factors led to the Cowboys' playoff elimination this season?",
+   "headline": "NFL Week 16 power rankings place Panthers and Giants in top ten",
+   "question": "Do the current power rankings accurately reflect team performance heading into the playoffs?",
    "source": "Google News"
   },
   {
    "id": "t3",
    "category": "world",
-   "headline": "China and EU criticize U.S. move to restrict AI chip exports.",
-   "question": "Will the U.S. restrictions on AI chips affect global tech competition?",
+   "headline": "China and EU criticize US restrictions on AI chip exports",
+   "question": "Are US export controls on AI chips an effective security measure or a hindrance to global tech development?",
    "source": "BBC News"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "OpenAI shuts down model after it generated a virtual wedding world.",
-   "question": "What ethical considerations arise from AI creating immersive virtual experiences?",
+   "headline": "Major Xbox outage resolved after widespread login failures",
+   "question": "What steps should gaming platforms take to prevent large‑scale service outages in the future?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "science",
-   "headline": "SpaceX successfully catches booster after Starship launch.",
-   "question": "How does booster recovery impact the economics of space travel?",
+   "category": "tech",
+   "headline": "User tests AI bot for making phone calls, shares results",
+   "question": "Can AI‑driven phone assistants reliably replace human operators without compromising privacy?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "health",
-   "headline": "Early Alzheimer's vaccine trial shows promising results.",
-   "question": "Could early vaccination become standard for Alzheimer's prevention?",
+   "category": "science",
+   "headline": "SpaceX achieves historic double catch of Starship rocket",
+   "question": "What are the long‑term implications of successful Starship recoveries for space travel?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "business",
-   "headline": "UK government borrows less than expected in November.",
-   "question": "What are the implications of lower-than-expected borrowing for the UK economy?",
+   "category": "science",
+   "headline": "Hydropower project threatens biodiversity hotspot in India",
+   "question": "Should economic benefits of hydropower outweigh potential damage to critical ecosystems?",
    "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "trending",
-   "headline": "Stock market futures surge amid mixed economic data.",
-   "question": "Are current futures trends reliable indicators of upcoming market performance?",
-   "source": "Google Trends"
+   "category": "health",
+   "headline": "Early‑stage Alzheimer’s vaccine shows promising trial results",
+   "question": "Is early vaccination the key to preventing Alzheimer’s, or are other approaches more viable?",
+   "source": "BBC News"
   },
   {
    "id": "t9",
-   "category": "tech",
-   "headline": "AI bot attempts to make phone calls; results reveal strengths and limits.",
-   "question": "Can AI-driven phone assistants replace human operators for routine calls?",
+   "category": "business",
+   "headline": "UK government borrows less than expected in November",
+   "question": "What does the lower borrowing figure indicate about the UK’s fiscal outlook?",
    "source": "BBC News"
   }
  ]
