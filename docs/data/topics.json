@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-22T00:22:24+00:00",
+ "updated_at": "2026-12-22T07:28:30+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "world",
-   "headline": "Archaeologists uncover large mosaic at school linked to Aristotle and Alexander",
-   "question": "How should such archaeological discoveries be balanced with modern educational needs?",
+   "category": "weather",
+   "headline": "Winter storm threatens Christmas travel across the US, power outages reported",
+   "question": "Should authorities prioritize keeping holiday travelers safe over maintaining power supply during the storm?",
    "source": "BBC News"
   },
   {
    "id": "t1",
-   "category": "world",
-   "headline": "Canada urges citizens to keep cash on hand amid banking concerns",
-   "question": "Is maintaining cash reserves a prudent strategy for individuals in today's economy?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Aston Villa red‑card chaos leads to a heated match outcome",
+   "question": "Do red‑card decisions in football reflect consistent officiating standards across leagues?",
+   "source": "BBC Sport"
   },
   {
    "id": "t2",
-   "category": "tech",
-   "headline": "OpenAI disables AI model after it generated a virtual wedding world",
-   "question": "Should AI developers be allowed to release models that can create immersive virtual experiences?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Cricket star Root close to breaking run‑scoring record, experts weigh in",
+   "question": "Should historical run‑scoring records be adjusted for modern changes in game formats?",
+   "source": "BBC Sport"
   },
   {
    "id": "t3",
-   "category": "science",
-   "headline": "SpaceX successfully recovers Starship booster after launch",
-   "question": "What are the long‑term implications of reusable boosters for space travel costs?",
+   "category": "world",
+   "headline": "Ancient mosaic discovered at school once attended by Aristotle and Alexander",
+   "question": "How should newly uncovered artifacts be balanced between preservation and public display?",
    "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "health",
-   "headline": "Health officials issue flu warning ahead of Christmas gatherings",
-   "question": "Will increased flu vaccinations this season reduce holiday illness rates?",
+   "category": "tech",
+   "headline": "OpenAI disables model after it generated a virtual wedding world",
+   "question": "What responsibilities do AI developers have when their systems create unexpected immersive content?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "business",
-   "headline": "Workplace romances: potential benefits and risks of dating coworkers",
-   "question": "Should companies implement formal policies on employee relationships?",
+   "category": "science",
+   "headline": "Seven major scientific discoveries of the year revealed in new report",
+   "question": "Which of this year's scientific breakthroughs will have the greatest societal impact?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "weather",
-   "headline": "Meteorologists warn of an impactful winter storm approaching",
-   "question": "How can communities better prepare for sudden winter storms?",
-   "source": "Google News"
+   "category": "health",
+   "headline": "Early‑stage Alzheimer's vaccine trial shows promising results",
+   "question": "Can early vaccination strategies realistically alter the progression of Alzheimer's disease?",
+   "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "sports",
-   "headline": "Chiefs aim to rebound in Monday Night Football against Patriots",
-   "question": "Can the Chiefs overcome recent setbacks to secure a win?",
-   "source": "Google News"
+   "category": "business",
+   "headline": "Canada urges citizens to keep cash on hand amid banking concerns",
+   "question": "Is maintaining cash reserves a prudent personal finance strategy in today's digital economy?",
+   "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "sports",
-   "headline": "Steelers promote Will Howard to starting QB after Rudolph injury",
-   "question": "Will Howard be able to lead the Steelers effectively as the new starter?",
-   "source": "Google News"
+   "category": "trending",
+   "headline": "Hayley Atwell trends worldwide as fans discuss her latest role",
+   "question": "Do celebrity role choices influence public perception of historical figures they portray?",
+   "source": "Google Trends"
   },
   {
    "id": "t9",
-   "category": "trending",
-   "headline": "Top Christmas movies streaming on Netflix this holiday season",
-   "question": "Which classic holiday film should be considered essential viewing?",
-   "source": "Google Trends"
+   "category": "tech",
+   "headline": "User tests AI bot for making phone calls: surprising outcomes reported",
+   "question": "Should AI assistants be allowed to handle personal communications without explicit consent?",
+   "source": "BBC News"
   }
  ]
 }
