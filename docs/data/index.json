@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261222-0955",
+   "started_at": "2026-12-22T09:55:39+00:00",
+   "question_en": "Should users be required to share their interaction logs with open‑source large language model projects to accelerate research, even if it may compromise personal privacy?"
+  },
+  {
    "id": "20261221-2226",
    "started_at": "2026-12-21T22:26:21+00:00",
    "question_en": "Should industry‑led AI model forums such as the Frontier Model Forum be permitted to set technical standards and influence policy without direct governmental oversight?"
