@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-21T17:49:10+00:00",
+ "updated_at": "2026-12-22T00:22:24+00:00",
  "items": [
   {
    "id": "t0",
    "category": "world",
-   "headline": "China vows measures against US laws to restrict AI chip exports",
-   "question": "How should countries balance national security with global tech collaboration?",
+   "headline": "Archaeologists uncover large mosaic at school linked to Aristotle and Alexander",
+   "question": "How should such archaeological discoveries be balanced with modern educational needs?",
    "source": "BBC News"
   },
   {
    "id": "t1",
    "category": "world",
-   "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "question": "What responsibilities do AI developers have when their models generate unexpected content?",
+   "headline": "Canada urges citizens to keep cash on hand amid banking concerns",
+   "question": "Is maintaining cash reserves a prudent strategy for individuals in today's economy?",
    "source": "BBC News"
   },
   {
    "id": "t2",
-   "category": "sports",
-   "headline": "Wimbledon expansion plans survive legal challenge",
-   "question": "Should major sporting events prioritize tradition over modernization?",
-   "source": "BBC Sport"
+   "category": "tech",
+   "headline": "OpenAI disables AI model after it generated a virtual wedding world",
+   "question": "Should AI developers be allowed to release models that can create immersive virtual experiences?",
+   "source": "BBC News"
   },
   {
    "id": "t3",
-   "category": "sports",
-   "headline": "Tottenham agree to sell Richarlison to Trabzonspor",
-   "question": "How do player transfers impact team performance and fan loyalty?",
-   "source": "BBC Sport"
+   "category": "science",
+   "headline": "SpaceX successfully recovers Starship booster after launch",
+   "question": "What are the long‑term implications of reusable boosters for space travel costs?",
+   "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "tech",
-   "headline": "I asked an AI bot to make my phone calls. Here's what happened",
-   "question": "Can AI assistants reliably handle personal communications without human oversight?",
+   "category": "health",
+   "headline": "Health officials issue flu warning ahead of Christmas gatherings",
+   "question": "Will increased flu vaccinations this season reduce holiday illness rates?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "science",
-   "headline": "How to spot the peak of the Ursid meteor shower this week",
-   "question": "What factors make meteor showers more visible to the public?",
+   "category": "business",
+   "headline": "Workplace romances: potential benefits and risks of dating coworkers",
+   "question": "Should companies implement formal policies on employee relationships?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "health",
-   "headline": "Flu warning ahead of Christmas parties",
-   "question": "How effective are seasonal flu warnings in changing public behavior?",
-   "source": "BBC News"
+   "category": "weather",
+   "headline": "Meteorologists warn of an impactful winter storm approaching",
+   "question": "How can communities better prepare for sudden winter storms?",
+   "source": "Google News"
   },
   {
    "id": "t7",
-   "category": "business",
-   "headline": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-   "question": "Is reselling unwanted gifts a sustainable business model during the holidays?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Chiefs aim to rebound in Monday Night Football against Patriots",
+   "question": "Can the Chiefs overcome recent setbacks to secure a win?",
+   "source": "Google News"
   },
   {
    "id": "t8",
-   "category": "weather",
-   "headline": "Congress Passes Weather Forecasting Modernization Act",
-   "question": "Will modernizing weather forecasting improve disaster preparedness?",
+   "category": "sports",
+   "headline": "Steelers promote Will Howard to starting QB after Rudolph injury",
+   "question": "Will Howard be able to lead the Steelers effectively as the new starter?",
    "source": "Google News"
   },
   {
    "id": "t9",
    "category": "trending",
-   "headline": "space x stock price",
-   "question": "What factors are driving fluctuations in SpaceX's market valuation?",
+   "headline": "Top Christmas movies streaming on Netflix this holiday season",
+   "question": "Which classic holiday film should be considered essential viewing?",
    "source": "Google Trends"
   }
  ]
