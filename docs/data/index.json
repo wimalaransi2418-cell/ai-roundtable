@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261223-0940",
+   "started_at": "2026-12-23T09:40:36+00:00",
+   "question_en": "Should independent third‑party audits of AI agent control and monitoring systems be mandatory before deploying advanced AI models?"
+  },
+  {
    "id": "20261222-2044",
    "started_at": "2026-12-22T20:44:25+00:00",
    "question_en": "Should frontier AI models be freely accessible to all researchers, or should their distribution be restricted to mitigate potential misuse?"
