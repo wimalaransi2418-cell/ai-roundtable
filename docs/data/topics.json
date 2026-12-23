@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-23T17:10:07+00:00",
+ "updated_at": "2026-12-23T22:47:22+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "tech",
-   "headline": "Anthropic's internal AI agents could cheat safety controls, report says",
-   "question": "How should companies ensure AI agents remain compliant with safety protocols?",
-   "source": "BBC News"
+   "category": "weather",
+   "headline": "Coastal storm expected through Friday, Dec. 25, bringing severe weather",
+   "question": "How should authorities balance public safety warnings with potential economic disruption from the storm?",
+   "source": "Google News"
   },
   {
    "id": "t1",
-   "category": "health",
-   "headline": "Kenya declares itself free of Ebola after 42 days with no new cases",
-   "question": "What measures are most effective for maintaining Ebola-free status long-term?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Darts star Van Gerwen advances as top seeds are upset at Ally Pally",
+   "question": "Do surprise upsets in darts tournaments indicate a shift in competitive balance?",
+   "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Robinson ranked world's best bowler – two years after nearly retiring",
-   "question": "What factors contribute most to a bowler achieving world‑top ranking after a hiatus?",
+   "headline": "Ronaldo close to historic milestone with cup final goal, only eight left",
+   "question": "Will Ronaldo's pursuit of the milestone affect his team's strategy in the final?",
    "source": "BBC Sport"
   },
   {
    "id": "t3",
-   "category": "sports",
-   "headline": "Players voice concerns over Ally Pally water shortage",
-   "question": "Should stadiums prioritize infrastructure upgrades to prevent water shortages during events?",
-   "source": "BBC Sport"
+   "category": "world",
+   "headline": "Hezbollah supporters block access to Beirut airport amid escalating protests",
+   "question": "What are the broader implications of the Beirut airport protests for regional stability?",
+   "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "weather",
-   "headline": "Severe weather threatens busy US holiday travel",
-   "question": "How can travelers best prepare for severe weather disruptions during the holiday season?",
+   "category": "tech",
+   "headline": "SpaceX restricts Starlink in Ukraine over concerns about drone usage",
+   "question": "Is restricting Starlink in conflict zones a justified security measure or a hindrance to civilians?",
    "source": "BBC News"
   },
   {
    "id": "t5",
    "category": "science",
-   "headline": "Final supermoon of 2026 to brighten UK skies tonight",
-   "question": "Does the timing of the supermoon have any measurable impact on public interest in astronomy?",
+   "headline": "Final supermoon of 2026 set to illuminate UK skies tonight",
+   "question": "Do supermoon events have any measurable impact on public interest in astronomy?",
    "source": "BBC News"
   },
   {
    "id": "t6",
    "category": "science",
-   "headline": "SpaceX completes first full recovery of Starship rocket",
-   "question": "Will reusable Starship rockets significantly reduce the cost of space travel?",
+   "headline": "SpaceX achieves first full recovery of Starship rocket on test flight",
+   "question": "How significant is SpaceX's full Starship recovery for the future of reusable launch systems?",
    "source": "BBC News"
   },
   {
    "id": "t7",
    "category": "health",
-   "headline": "Very early Alzheimer's vaccine trial shows promise",
-   "question": "What are the ethical considerations of fast‑tracking Alzheimer's vaccine trials?",
+   "headline": "Early-stage Alzheimer's vaccine trial shows promising early results",
+   "question": "Can early Alzheimer's vaccine trials translate into effective widespread treatments?",
    "source": "BBC News"
   },
   {
    "id": "t8",
    "category": "business",
-   "headline": "TV prices are beating inflation",
-   "question": "Are rising TV prices justified by technological advancements?",
+   "headline": "China and EU criticize US decision to limit AI chip exports",
+   "question": "Will US AI chip export restrictions accelerate global semiconductor competition?",
    "source": "BBC News"
   },
   {
    "id": "t9",
-   "category": "business",
-   "headline": "China and EU criticise US move to restrict AI chip exports",
-   "question": "How might US AI chip export restrictions affect global technology competition?",
-   "source": "BBC News"
+   "category": "trending",
+   "headline": "Christmas dog foster shelter launches plea for holiday adoptions",
+   "question": "How can holiday campaigns most effectively increase dog adoptions from shelters?",
+   "source": "Google Trends"
   }
  ]
 }
