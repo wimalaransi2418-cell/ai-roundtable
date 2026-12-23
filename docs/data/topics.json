@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-22T21:22:57+00:00",
+ "updated_at": "2026-12-23T02:05:56+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Severe weather threatens US holiday travel plans",
-   "question": "How should authorities balance travel safety with holiday disruptions caused by severe weather?",
-   "source": "BBC News"
+   "headline": "Holiday storm causes flight delays across US",
+   "question": "How should travelers adjust plans during sudden winter storms?",
+   "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "Manchester United eye England striker Toney for next transfer window",
-   "question": "Will signing Toney improve United's attacking options enough to justify the investment?",
-   "source": "BBC Sport"
+   "headline": "NFL Week 16 power rankings: Panthers, Giants rise to top ten",
+   "question": "Do the latest power rankings accurately reflect team performance this season?",
+   "source": "Google News"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "NFL Week 16 power rankings place Panthers and Giants in top ten",
-   "question": "Do the current power rankings accurately reflect team performance heading into the playoffs?",
+   "headline": "NBA approves Las Vegas expansion team for 2029‑30 season",
+   "question": "Will adding a Las Vegas franchise benefit the NBA’s competitive balance?",
    "source": "Google News"
   },
   {
    "id": "t3",
    "category": "world",
-   "headline": "China and EU criticize US restrictions on AI chip exports",
-   "question": "Are US export controls on AI chips an effective security measure or a hindrance to global tech development?",
+   "headline": "China and EU condemn US restrictions on AI chip exports",
+   "question": "Are US AI chip export limits justified for national security?",
    "source": "BBC News"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "Major Xbox outage resolved after widespread login failures",
-   "question": "What steps should gaming platforms take to prevent large‑scale service outages in the future?",
+   "headline": "OpenAI shuts down model after it generated a virtual wedding world",
+   "question": "Should AI developers halt projects that produce unexpected virtual environments?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "tech",
-   "headline": "User tests AI bot for making phone calls, shares results",
-   "question": "Can AI‑driven phone assistants reliably replace human operators without compromising privacy?",
+   "category": "science",
+   "headline": "SpaceX achieves first full recovery of Starship rocket",
+   "question": "What impact will Starship’s full recovery have on future space missions?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "science",
-   "headline": "SpaceX achieves historic double catch of Starship rocket",
-   "question": "What are the long‑term implications of successful Starship recoveries for space travel?",
+   "category": "health",
+   "headline": "Early‑stage Alzheimer’s vaccine trial shows promising results",
+   "question": "Can early vaccines realistically prevent Alzheimer’s disease progression?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "science",
-   "headline": "Hydropower project threatens biodiversity hotspot in India",
-   "question": "Should economic benefits of hydropower outweigh potential damage to critical ecosystems?",
+   "category": "business",
+   "headline": "TV prices rise slower than inflation, defying expectations",
+   "question": "What factors are keeping TV prices below inflation rates?",
    "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "health",
-   "headline": "Early‑stage Alzheimer’s vaccine shows promising trial results",
-   "question": "Is early vaccination the key to preventing Alzheimer’s, or are other approaches more viable?",
-   "source": "BBC News"
+   "category": "trending",
+   "headline": "Search interest spikes for actor Channing Tatum",
+   "question": "What drives sudden spikes in celebrity search trends?",
+   "source": "Google Trends"
   },
   {
    "id": "t9",
-   "category": "business",
-   "headline": "UK government borrows less than expected in November",
-   "question": "What does the lower borrowing figure indicate about the UK’s fiscal outlook?",
+   "category": "tech",
+   "headline": "China vows retaliation against US AI chip export restrictions",
+   "question": "How might China’s response affect the global AI hardware market?",
    "source": "BBC News"
   }
  ]
