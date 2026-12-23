@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-23T02:05:56+00:00",
+ "updated_at": "2026-12-23T09:47:05+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Holiday storm causes flight delays across US",
-   "question": "How should travelers adjust plans during sudden winter storms?",
+   "headline": "Weather Alert: Prepare for Wind and Rain Ahead",
+   "question": "How should local authorities balance warning residents with avoiding unnecessary panic during severe weather?",
    "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "NFL Week 16 power rankings: Panthers, Giants rise to top ten",
-   "question": "Do the latest power rankings accurately reflect team performance this season?",
-   "source": "Google News"
+   "headline": "Man Utd's relegation warning",
+   "question": "What steps should Manchester United take to avoid relegation this season?",
+   "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "NBA approves Las Vegas expansion team for 2029‑30 season",
-   "question": "Will adding a Las Vegas franchise benefit the NBA’s competitive balance?",
+   "headline": "Las Vegas expansion team to join NBA for 2029-30 season",
+   "question": "Will the addition of a Las Vegas NBA team improve the league's competitiveness and market reach?",
    "source": "Google News"
   },
   {
    "id": "t3",
    "category": "world",
-   "headline": "China and EU condemn US restrictions on AI chip exports",
-   "question": "Are US AI chip export limits justified for national security?",
+   "headline": "Uncontacted Amazon tribe emerges in Brazil: what should happen now?",
+   "question": "What ethical responsibilities do governments have when a previously uncontacted tribe makes contact?",
    "source": "BBC News"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "OpenAI shuts down model after it generated a virtual wedding world",
-   "question": "Should AI developers halt projects that produce unexpected virtual environments?",
+   "headline": "FTC sues Roblox over child safety claims",
+   "question": "Are current regulations sufficient to protect children on gaming platforms like Roblox?",
    "source": "BBC News"
   },
   {
    "id": "t5",
    "category": "science",
-   "headline": "SpaceX achieves first full recovery of Starship rocket",
-   "question": "What impact will Starship’s full recovery have on future space missions?",
+   "headline": "Final supermoon of 2026 to brighten UK skies tonight",
+   "question": "How do supermoons affect public interest in astronomy and science education?",
    "source": "BBC News"
   },
   {
    "id": "t6",
    "category": "health",
-   "headline": "Early‑stage Alzheimer’s vaccine trial shows promising results",
-   "question": "Can early vaccines realistically prevent Alzheimer’s disease progression?",
+   "headline": "Early Alzheimer's vaccine trial shows promise",
+   "question": "Should early‑stage Alzheimer's vaccines be fast‑tracked for approval?",
    "source": "BBC News"
   },
   {
    "id": "t7",
    "category": "business",
-   "headline": "TV prices rise slower than inflation, defying expectations",
-   "question": "What factors are keeping TV prices below inflation rates?",
+   "headline": "Dunesday lifts Hollywood box office past $10bn since pandemic",
+   "question": "What factors are driving the recent surge in Hollywood box office revenues?",
    "source": "BBC News"
   },
   {
    "id": "t8",
    "category": "trending",
-   "headline": "Search interest spikes for actor Channing Tatum",
-   "question": "What drives sudden spikes in celebrity search trends?",
+   "headline": "Power outage",
+   "question": "What infrastructure improvements can reduce the frequency of large‑scale power outages?",
    "source": "Google Trends"
   },
   {
    "id": "t9",
    "category": "tech",
-   "headline": "China vows retaliation against US AI chip export restrictions",
-   "question": "How might China’s response affect the global AI hardware market?",
+   "headline": "Major Xbox outage resolved after gamers couldn't log in",
+   "question": "How can major gaming platforms improve resilience against widespread service outages?",
    "source": "BBC News"
   }
  ]
