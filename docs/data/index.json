@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261224-2030",
+   "started_at": "2026-12-24T20:30:44+00:00",
+   "question_en": "Should open‑source AI projects be subject to the same regulatory oversight as proprietary AI models to mitigate misuse?"
+  },
+  {
    "id": "20261224-0956",
    "started_at": "2026-12-24T09:56:27+00:00",
    "question_en": "Should the AI community regulate the development of increasingly efficient large‑scale reasoning models that achieve high performance with minimal compute and memory footprints?"
