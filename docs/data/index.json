@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261224-0956",
+   "started_at": "2026-12-24T09:56:27+00:00",
+   "question_en": "Should the AI community regulate the development of increasingly efficient large‑scale reasoning models that achieve high performance with minimal compute and memory footprints?"
+  },
+  {
    "id": "20261223-2029",
    "started_at": "2026-12-23T20:29:52+00:00",
    "question_en": "Is the rapid growth of the second‑hand GPU market an indicator that demand for AI hardware is slowing down?"
