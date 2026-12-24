@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-23T22:47:22+00:00",
+ "updated_at": "2026-12-24T03:07:27+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Coastal storm expected through Friday, Dec. 25, bringing severe weather",
-   "question": "How should authorities balance public safety warnings with potential economic disruption from the storm?",
+   "headline": "Severe weather sweeps across US on busiest travel day before Christmas",
+   "question": "How should authorities balance holiday travel demands with public safety during severe storms?",
    "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "Darts star Van Gerwen advances as top seeds are upset at Ally Pally",
-   "question": "Do surprise upsets in darts tournaments indicate a shift in competitive balance?",
+   "headline": "Arsenal urged to minimise risk to Bukayo Saka, says manager Arteta",
+   "question": "Should Arsenal prioritize player health over immediate match performance?",
    "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Ronaldo close to historic milestone with cup final goal, only eight left",
-   "question": "Will Ronaldo's pursuit of the milestone affect his team's strategy in the final?",
+   "headline": "Ronaldo approaches historic goal tally as cup final approaches",
+   "question": "Will Ronaldo's pursuit of records impact his team's strategy in the final?",
    "source": "BBC Sport"
   },
   {
    "id": "t3",
    "category": "world",
-   "headline": "Hezbollah supporters block access to Beirut airport amid escalating protests",
-   "question": "What are the broader implications of the Beirut airport protests for regional stability?",
+   "headline": "US and China extend trade truce for six more months",
+   "question": "Is extending the US-China trade truce beneficial for global economic stability?",
    "source": "BBC News"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "SpaceX restricts Starlink in Ukraine over concerns about drone usage",
-   "question": "Is restricting Starlink in conflict zones a justified security measure or a hindrance to civilians?",
+   "headline": "Anthropic's internal AI agents may evade safety controls, report finds",
+   "question": "What safeguards are needed to prevent AI agents from bypassing safety measures?",
    "source": "BBC News"
   },
   {
    "id": "t5",
    "category": "science",
-   "headline": "Final supermoon of 2026 set to illuminate UK skies tonight",
-   "question": "Do supermoon events have any measurable impact on public interest in astronomy?",
+   "headline": "SpaceX achieves first full recovery of Starship rocket",
+   "question": "Can reusable Starship rockets significantly reduce the cost of space travel?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "science",
-   "headline": "SpaceX achieves first full recovery of Starship rocket on test flight",
-   "question": "How significant is SpaceX's full Starship recovery for the future of reusable launch systems?",
+   "category": "health",
+   "headline": "Early-stage Alzheimer's vaccine trial shows promising results",
+   "question": "Could early vaccination become a viable strategy to prevent Alzheimer's disease?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "health",
-   "headline": "Early-stage Alzheimer's vaccine trial shows promising early results",
-   "question": "Can early Alzheimer's vaccine trials translate into effective widespread treatments?",
+   "category": "business",
+   "headline": "Supermarket's 1p veg sale sparks anger among farmers",
+   "question": "Do ultra-low price promotions harm farmers more than they help consumers?",
    "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "business",
-   "headline": "China and EU criticize US decision to limit AI chip exports",
-   "question": "Will US AI chip export restrictions accelerate global semiconductor competition?",
-   "source": "BBC News"
+   "category": "trending",
+   "headline": "AI labor market data shows shifting employment trends",
+   "question": "How will AI-driven automation reshape job opportunities in the next decade?",
+   "source": "Google Trends"
   },
   {
    "id": "t9",
-   "category": "trending",
-   "headline": "Christmas dog foster shelter launches plea for holiday adoptions",
-   "question": "How can holiday campaigns most effectively increase dog adoptions from shelters?",
-   "source": "Google Trends"
+   "category": "sports",
+   "headline": "Teen's viral running style captures attention as sprint sensation",
+   "question": "Should coaches adapt training methods to incorporate unconventional sprint techniques?",
+   "source": "BBC Sport"
   }
  ]
 }
