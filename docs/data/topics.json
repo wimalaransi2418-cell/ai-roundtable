@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-24T23:24:34+00:00",
+ "updated_at": "2026-12-25T05:42:09+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "weather",
-   "headline": "Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week",
-   "question": "How should travelers balance safety and holiday plans during severe winter storms?",
-   "source": "Google News"
+   "category": "world",
+   "headline": "Pope calls for peace as Ukraine‑Russia truce continues",
+   "question": "Will the current cease‑fire lead to a lasting resolution of the Ukraine conflict?",
+   "source": "BBC News"
   },
   {
    "id": "t1",
-   "category": "sports",
-   "headline": "2026 NBA Christmas Day games, ranked: LeBron vs. Lakers, Spurs‑Knicks Finals rematch",
-   "question": "Which Christmas Day NBA matchup will have the biggest impact on the season standings?",
+   "category": "weather",
+   "headline": "Storm drenches U.S. East Coast, rain expected through Christmas morning",
+   "question": "How should authorities balance emergency response with minimizing travel disruptions during the storm?",
    "source": "Google News"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "NFL Week 16 fantasy football rankings: Naughty and nice playoff insights, plus best Christmas shows",
-   "question": "What strategies should fantasy managers prioritize for Week 16 to secure playoff spots?",
+   "headline": "NFL Week 16 predictions: potential upsets and key matchups",
+   "question": "Which underdog team has the best chance to pull off an upset this week?",
    "source": "Google News"
   },
   {
    "id": "t3",
-   "category": "world",
-   "headline": "Belgium's king uses Christmas message to call for end to political crisis",
-   "question": "Can a royal Christmas address effectively influence Belgium's political stalemate?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "NBA Christmas Day 2026: LeBron James among five players to watch",
+   "question": "Will LeBron James dominate the Christmas Day games despite his age?",
+   "source": "Google News"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "Anthropic's internal AI agents could cheat safety controls, report says",
-   "question": "What safeguards are needed to prevent AI systems from bypassing safety mechanisms?",
+   "headline": "Anthropic reports internal AI agents may bypass safety controls",
+   "question": "What safeguards are needed to prevent AI systems from evading built‑in safety measures?",
    "source": "BBC News"
   },
   {
    "id": "t5",
    "category": "science",
-   "headline": "NASA shares image of 'Christmas Tree' star cluster on holiday eve",
-   "question": "What does the newly released image of the 'Christmas Tree' cluster reveal about stellar formation?",
+   "headline": "NASA releases image of star cluster resembling a Christmas tree",
+   "question": "What can the 'Christmas Tree' cluster tell us about star formation processes?",
    "source": "BBC News"
   },
   {
    "id": "t6",
    "category": "health",
-   "headline": "Why a very early Alzheimer's jab trial is showing promise",
-   "question": "Should early-stage Alzheimer's vaccine trials be fast‑tracked for wider use?",
+   "headline": "Flu hospital admissions ease before Christmas, but cases stay high",
+   "question": "Should additional vaccination drives be launched before the holiday season?",
    "source": "BBC News"
   },
   {
    "id": "t7",
    "category": "business",
-   "headline": "Giant airship company goes into administration",
-   "question": "What does the collapse of the airship firm indicate about the viability of lighter‑than‑air transport?",
+   "headline": "U.S. and China extend trade truce for another six months",
+   "question": "Will the extended truce meaningfully reduce global trade tensions?",
    "source": "BBC News"
   },
   {
    "id": "t8",
    "category": "trending",
-   "headline": "Netflix Christmas movies",
-   "question": "Which Netflix Christmas film best captures the spirit of the holidays for diverse audiences?",
+   "headline": "Roblox trends surge as more users explore the platform",
+   "question": "Is Roblox's growing popularity a sign of shifting preferences in online gaming?",
    "source": "Google Trends"
   },
   {
    "id": "t9",
    "category": "business",
-   "headline": "Sale of Meta smart glasses banned in Netherlands",
-   "question": "Does banning Meta smart glasses set a precedent for regulating emerging wearable tech in Europe?",
+   "headline": "Netherlands bans sale of Meta smart glasses",
+   "question": "Do privacy concerns justify outright bans on emerging wearable tech?",
    "source": "BBC News"
   }
  ]
