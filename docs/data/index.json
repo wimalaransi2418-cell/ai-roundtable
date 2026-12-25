@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261225-0959",
+   "started_at": "2026-12-25T09:59:04+00:00",
+   "question_en": "Should political lobbying by open‑source AI groups be required to disclose their funding sources and strategies under the same transparency rules as corporate lobbyists?"
+  },
+  {
    "id": "20261224-2030",
    "started_at": "2026-12-24T20:30:44+00:00",
    "question_en": "Should open‑source AI projects be subject to the same regulatory oversight as proprietary AI models to mitigate misuse?"
