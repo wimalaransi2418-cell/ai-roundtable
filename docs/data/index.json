@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261225-2027",
+   "started_at": "2026-12-25T20:27:54+00:00",
+   "question_en": "Should AI models be required to operate under direct user control to ensure safety and privacy, even if it limits centralized oversight?"
+  },
+  {
    "id": "20261225-0959",
    "started_at": "2026-12-25T09:59:04+00:00",
    "question_en": "Should political lobbying by open‑source AI groups be required to disclose their funding sources and strategies under the same transparency rules as corporate lobbyists?"
