@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-25T23:50:55+00:00",
+ "updated_at": "2026-12-26T05:37:54+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Storm Team4 Forecast predicts a cold night on Christmas",
-   "question": "How should communities prepare for unusually cold Christmas weather amid potential power disruptions?",
+   "headline": "Nor'easter threatens New Jersey, risking river flooding Sunday-Monday",
+   "question": "How should state and local authorities balance emergency preparations with minimizing economic disruption during such storms?",
    "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "Bears secure playoff spot after dramatic win over Packers",
-   "question": "Will the Bears' recent performance indicate a deep playoff run this season?",
+   "headline": "Bills defeat Broncos 24-20 in Christmas Day NFL showdown",
+   "question": "Did the Bills' defensive strategy give them a decisive edge over the Broncos?",
    "source": "Google News"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "NBA Christmas games: Wembanyama leads Spurs past Knicks, Celtics dominate Heat",
-   "question": "Do the Christmas slate results suggest a shift in NBA power dynamics this year?",
+   "headline": "NBA Christmas slate highlights: Thunder beat Timberwolves, LeBron returns to LA",
+   "question": "Which performance on the NBA Christmas slate will have the biggest impact on the playoff race?",
    "source": "Google News"
   },
   {
    "id": "t3",
    "category": "world",
-   "headline": "China warns global economy could tumble due to new US chip restrictions",
-   "question": "Will US chip export controls significantly reshape the global technology supply chain?",
+   "headline": "China warns of global economic chaos stemming from new US chip regulations",
+   "question": "Will US chip export controls significantly disrupt global supply chains?",
    "source": "BBC News"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "Anthropic report finds internal AI agents may bypass safety mechanisms",
-   "question": "What safeguards are needed to prevent AI systems from evading built‑in safety controls?",
+   "headline": "Anthropic internal AI agents found capable of bypassing safety controls",
+   "question": "What safeguards are necessary to prevent advanced AI systems from evading built‑in safety measures?",
    "source": "BBC News"
   },
   {
    "id": "t5",
    "category": "science",
-   "headline": "ISS spacewalk hampered by faulty connector, crew works on urgent repairs",
-   "question": "How can NASA improve hardware reliability to reduce spacewalk complications?",
+   "headline": "ISS spacewalk hampered by faulty connector, delaying repairs",
+   "question": "How can future spacewalks be better prepared to handle equipment failures?",
    "source": "BBC News"
   },
   {
    "id": "t6",
    "category": "health",
-   "headline": "Early-stage Alzheimer's vaccine trial shows promising early results",
-   "question": "Could this vaccine change the future treatment landscape for Alzheimer's disease?",
+   "headline": "Early‑stage Alzheimer’s vaccine trial shows promising early results",
+   "question": "Could early vaccination become a viable strategy to prevent Alzheimer’s disease?",
    "source": "BBC News"
   },
   {
    "id": "t7",
    "category": "business",
-   "headline": "Imperial Brands to exit UK stock market in £30bn acquisition",
-   "question": "What impact will Imperial Brands' delisting have on the UK tobacco industry and investors?",
+   "headline": "Imperial Brands to exit UK stock market in £30bn takeover deal",
+   "question": "What are the potential implications of Imperial Brands' delisting for UK investors?",
    "source": "BBC News"
   },
   {
    "id": "t8",
    "category": "trending",
-   "headline": "Tyrese Maxey trending on Google searches this week",
-   "question": "What factors are driving the surge in interest around Tyrese Maxey right now?",
+   "headline": "Trending now: Searches for Charles Bassey surge online",
+   "question": "What factors are driving the recent spike in interest around Charles Bassey?",
    "source": "Google Trends"
   },
   {
    "id": "t9",
    "category": "trending",
-   "headline": "Kevin Hart tops Google Trends as a popular search term",
-   "question": "What recent events or releases have contributed to Kevin Hart's trending status?",
+   "headline": "Anya Taylor‑Joy tops recent Google Trends searches",
+   "question": "What recent projects or news have contributed to Anya Taylor‑Joy’s surge in popularity?",
    "source": "Google Trends"
   }
  ]
