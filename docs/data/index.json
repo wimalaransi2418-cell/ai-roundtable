@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261226-1919",
+   "started_at": "2026-12-26T19:19:39+00:00",
+   "question_en": "Should the deployment of frontier AI models on consumer laptops be allowed given their potential risks and benefits?"
+  },
+  {
    "id": "20261226-0931",
    "started_at": "2026-12-26T09:31:13+00:00",
    "question_en": "Should society promote the development and widespread adoption of decentralized anonymous networks like Freenet despite their potential for facilitating illicit activities?"
