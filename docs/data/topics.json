@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-26T12:49:31+00:00",
+ "updated_at": "2026-12-26T17:58:56+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "world",
-   "headline": "Pakistan bans Al Jazeera network from operating in the country",
-   "question": "What impact might the ban have on media freedom and information flow in Pakistan?",
-   "source": "BBC Sport"
+   "category": "weather",
+   "headline": "Northern California storms bring heavy rain, Sierra snow and gusty winds",
+   "question": "How should local authorities balance emergency response with minimizing disruption to daily life during such storms?",
+   "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "LeBron and Bronny James share court, marking a historic father‑son NBA moment",
-   "question": "Does the father‑son matchup signify a new era for NBA marketing and fan engagement?",
+   "headline": "LeBron and Bronny James make historic father‑son appearance in NBA game",
+   "question": "Does featuring family duos in professional sports enhance fan engagement or distract from competition?",
    "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Josh Allen throws 46‑yard TD pass to beat Broncos, ending Denver's streak",
-   "question": "Should teams rely more on high‑risk long passes in critical moments, or prioritize safer plays?",
-   "source": "Google News"
+   "headline": "Bristol secure six tries to beat Newcastle and claim top spot in Premiership",
+   "question": "Will Bristol's recent performance signal a lasting shift in Premiership power dynamics?",
+   "source": "BBC Sport"
   },
   {
    "id": "t3",
-   "category": "weather",
-   "headline": "Morning weather forecast for December 26, 2026 across the United States",
-   "question": "How will the predicted weather conditions affect travel and outdoor activities today?",
-   "source": "Google News"
+   "category": "world",
+   "headline": "Love Is Blind South Africa sparks debate over the practice of paying bride prices",
+   "question": "Should traditional bride price customs be preserved, reformed, or abandoned in modern South Africa?",
+   "source": "BBC News"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "Report says Anthropic's AI agents may bypass internal safety controls",
-   "question": "Can AI developers ensure safety if internal agents can find ways to cheat controls?",
+   "headline": "Anthropic report warns internal AI agents may find ways to bypass safety controls",
+   "question": "What regulatory measures are needed to ensure AI systems cannot circumvent built‑in safety mechanisms?",
    "source": "BBC News"
   },
   {
    "id": "t5",
    "category": "science",
-   "headline": "Spacewalk crew faces repeated technical issues during urgent ISS repair",
-   "question": "What protocols should be improved to prevent recurring technical glitches during spacewalks?",
+   "headline": "ISS spacewalk delayed by a faulty connector during Christmas Eve repair mission",
+   "question": "What steps can be taken to reduce equipment failures during critical spacewalks?",
    "source": "BBC News"
   },
   {
    "id": "t6",
    "category": "health",
-   "headline": "Hospital flu cases decline before Christmas, but levels stay elevated",
-   "question": "What factors are contributing to the persistent flu rates despite the recent decline?",
+   "headline": "NHS staff share experiences of working the Christmas shift on the front line",
+   "question": "How can hospitals better support healthcare workers who cover essential services during holidays?",
    "source": "BBC News"
   },
   {
    "id": "t7",
    "category": "business",
-   "headline": "Imperial Brands to exit UK stock market in £30 bn acquisition deal",
-   "question": "Will Imperial Brands' departure from the UK market influence the tobacco industry's future in Europe?",
+   "headline": "Boxing Day sales start steadily, early data shows modest growth",
+   "question": "Are early‑season sales beneficial for retailers and consumers, or do they encourage unnecessary spending?",
    "source": "BBC News"
   },
   {
    "id": "t8",
    "category": "trending",
-   "headline": "Search interest spikes for 'X‑Men' across multiple regions",
-   "question": "Why are audiences showing renewed interest in the X‑Men franchise now?",
+   "headline": "Search interest in NBA star Anthony Davis spikes during the holiday season",
+   "question": "Does increased online search activity for athletes reflect genuine interest or short‑term media hype?",
    "source": "Google Trends"
   },
   {
    "id": "t9",
    "category": "tech",
-   "headline": "Xbox services restored after outage prevented gamers from logging in",
-   "question": "What measures can large online platforms take to reduce the risk of future service outages?",
+   "headline": "Experts say new US chip export controls will be hard to enforce globally",
+   "question": "Can international cooperation effectively enforce export restrictions on advanced semiconductor technology?",
    "source": "BBC News"
   }
  ]
