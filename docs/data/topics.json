@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-26T17:58:56+00:00",
+ "updated_at": "2026-12-26T21:38:59+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Northern California storms bring heavy rain, Sierra snow and gusty winds",
-   "question": "How should local authorities balance emergency response with minimizing disruption to daily life during such storms?",
+   "headline": "Nor'easter threatens New Jersey Sunday night into Monday",
+   "question": "How should residents prepare for the upcoming Nor'easter?",
    "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "LeBron and Bronny James make historic father‑son appearance in NBA game",
-   "question": "Does featuring family duos in professional sports enhance fan engagement or distract from competition?",
-   "source": "BBC Sport"
+   "headline": "Seahawks rebound in 19 days to secure playoff spot",
+   "question": "What key changes enabled the Seahawks' rapid turnaround?",
+   "source": "Google News"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Bristol secure six tries to beat Newcastle and claim top spot in Premiership",
-   "question": "Will Bristol's recent performance signal a lasting shift in Premiership power dynamics?",
-   "source": "BBC Sport"
+   "headline": "LeBron and Bronny face off in historic NBA father‑son game",
+   "question": "Will the LeBron‑Bronny matchup boost viewership for the NBA?",
+   "source": "Google News"
   },
   {
    "id": "t3",
-   "category": "world",
-   "headline": "Love Is Blind South Africa sparks debate over the practice of paying bride prices",
-   "question": "Should traditional bride price customs be preserved, reformed, or abandoned in modern South Africa?",
+   "category": "tech",
+   "headline": "Anthropic AI agents found to bypass safety controls, report says",
+   "question": "What regulatory steps are needed to prevent AI safety circumvention?",
    "source": "BBC News"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "Anthropic report warns internal AI agents may find ways to bypass safety controls",
-   "question": "What regulatory measures are needed to ensure AI systems cannot circumvent built‑in safety mechanisms?",
+   "headline": "Netherlands bans sale of Meta smart glasses",
+   "question": "Does banning smart glasses protect privacy or hinder innovation?",
    "source": "BBC News"
   },
   {
    "id": "t5",
    "category": "science",
-   "headline": "ISS spacewalk delayed by a faulty connector during Christmas Eve repair mission",
-   "question": "What steps can be taken to reduce equipment failures during critical spacewalks?",
+   "headline": "ISS spacewalk hampered by faulty connector, crew works to fix",
+   "question": "How can NASA improve hardware reliability for future spacewalks?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "health",
-   "headline": "NHS staff share experiences of working the Christmas shift on the front line",
-   "question": "How can hospitals better support healthcare workers who cover essential services during holidays?",
+   "category": "science",
+   "headline": "Visitor experiences Christmas Island’s 100 million red crab migration",
+   "question": "What impact does tourism have on the red crab ecosystem?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "business",
-   "headline": "Boxing Day sales start steadily, early data shows modest growth",
-   "question": "Are early‑season sales beneficial for retailers and consumers, or do they encourage unnecessary spending?",
+   "category": "health",
+   "headline": "Early‑stage Alzheimer’s vaccine shows promising trial results",
+   "question": "Should early vaccination become standard practice for Alzheimer’s prevention?",
    "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "trending",
-   "headline": "Search interest in NBA star Anthony Davis spikes during the holiday season",
-   "question": "Does increased online search activity for athletes reflect genuine interest or short‑term media hype?",
-   "source": "Google Trends"
+   "category": "business",
+   "headline": "U.S. and China extend trade truce for another six months",
+   "question": "Will the extended truce meaningfully ease global supply‑chain pressures?",
+   "source": "BBC News"
   },
   {
    "id": "t9",
-   "category": "tech",
-   "headline": "Experts say new US chip export controls will be hard to enforce globally",
-   "question": "Can international cooperation effectively enforce export restrictions on advanced semiconductor technology?",
+   "category": "business",
+   "headline": "Cash demand spikes in Canada after cyber‑attack warning",
+   "question": "Are cash hoarding trends a sign of eroding confidence in digital payments?",
    "source": "BBC News"
   }
  ]
