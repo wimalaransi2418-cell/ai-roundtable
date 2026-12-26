@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261226-0931",
+   "started_at": "2026-12-26T09:31:13+00:00",
+   "question_en": "Should society promote the development and widespread adoption of decentralized anonymous networks like Freenet despite their potential for facilitating illicit activities?"
+  },
+  {
    "id": "20261225-2027",
    "started_at": "2026-12-25T20:27:54+00:00",
    "question_en": "Should AI models be required to operate under direct user control to ensure safety and privacy, even if it limits centralized oversight?"
