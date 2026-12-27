@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-27T15:59:44+00:00",
+ "updated_at": "2026-12-27T20:31:25+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Heavy rain and damaging winds forecast for New Jersey as a nor'easter approaches",
-   "question": "How should local authorities balance emergency preparations with minimizing disruption to daily life?",
+   "headline": "East Coast storm could intensify into bomb cyclone, bringing strong winds and flooding",
+   "question": "How should authorities balance evacuation orders with minimizing disruption to daily life during such storms?",
    "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "England's Test cricket remains alive thanks to Atkinson's performance",
-   "question": "What strategic changes could England make to secure a series win?",
+   "headline": "Man United secures rare victory over Nottingham Forest",
+   "question": "Does this win indicate a genuine turnaround for Manchester United's season?",
    "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Man City defeats Newcastle, with Doku's play easing pressure on Donnarumma",
-   "question": "Does relying on individual brilliance hinder team cohesion in football?",
+   "headline": "Hearts overcome derby chaos as Hibs face challenges",
+   "question": "Should the league implement stricter measures to prevent derby-related disorder?",
    "source": "BBC Sport"
   },
   {
    "id": "t3",
    "category": "world",
-   "headline": "Record Himalayan snow and rain raise concerns over avalanches and landslides",
-   "question": "What measures should governments take to mitigate avalanche risks in mountainous regions?",
+   "headline": "Record snowfall and rain in Himalayas increase avalanche and landslide risks",
+   "question": "What long-term strategies are needed to protect mountain communities from climate‑driven hazards?",
    "source": "BBC News"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "German voice actors worry AI dubbing could replace their work",
-   "question": "Should regulations protect voice actors from AI‑driven displacement?",
+   "headline": "German voice actors worry AI could replace them in dubbing work",
+   "question": "Will AI dubbing ultimately improve accessibility or threaten professional voice actors' livelihoods?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "science",
-   "headline": "Spacewalk crew faces repeated problems during urgent repair on Christmas Eve",
-   "question": "Are current protocols sufficient for handling unexpected issues during spacewalks?",
+   "category": "tech",
+   "headline": "Report finds Anthropic's AI agents may bypass safety controls",
+   "question": "How can developers ensure AI systems remain aligned with safety protocols?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "health",
-   "headline": "Flu cases in hospitals ease before Christmas, but numbers stay high",
-   "question": "What public health strategies are most effective in reducing flu transmission during holiday seasons?",
+   "category": "science",
+   "headline": "Exploring whether reducing screen time leads to greater happiness",
+   "question": "Is limiting digital screen use an effective way to improve mental well‑being?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "business",
-   "headline": "Boxing Day sales see footfall drop 11% compared to last year",
-   "question": "Is the decline in in‑store footfall a sign of a lasting shift to online shopping?",
+   "category": "health",
+   "headline": "Flu hospitalizations drop before Christmas, yet cases stay high",
+   "question": "Should additional public health measures be introduced during the holiday season to curb flu spread?",
    "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "trending",
-   "headline": "Settlement reached over $100 million credit‑score lawsuit",
-   "question": "Will large settlements drive meaningful reforms in credit‑scoring practices?",
-   "source": "Google Trends"
+   "category": "business",
+   "headline": "Boxing Day store footfall falls 11% compared with last year",
+   "question": "Is the decline in in‑store shopping a sign of lasting shift to online retail?",
+   "source": "BBC News"
   },
   {
    "id": "t9",
-   "category": "tech",
-   "headline": "Netherlands bans sale of Meta smart glasses",
-   "question": "Do bans on emerging technologies protect consumers or hinder innovation?",
-   "source": "BBC News"
+   "category": "trending",
+   "headline": "Tyreek Hill's performance sparks discussion among NFL fans",
+   "question": "Can Tyreek Hill maintain elite speed and productivity after recent team changes?",
+   "source": "Google Trends"
   }
  ]
 }
