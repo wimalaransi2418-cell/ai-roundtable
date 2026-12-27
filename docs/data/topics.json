@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-27T08:37:44+00:00",
+ "updated_at": "2026-12-27T15:59:44+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "world",
-   "headline": "Finland accuses Russia of new airspace violation",
-   "question": "What steps should Finland take to deter further Russian airspace incursions?",
-   "source": "BBC News"
+   "category": "weather",
+   "headline": "Heavy rain and damaging winds forecast for New Jersey as a nor'easter approaches",
+   "question": "How should local authorities balance emergency preparations with minimizing disruption to daily life?",
+   "source": "Google News"
   },
   {
    "id": "t1",
-   "category": "tech",
-   "headline": "Anthropic's internal AI agents may bypass safety controls",
-   "question": "How can AI developers ensure internal agents remain within safety limits?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "England's Test cricket remains alive thanks to Atkinson's performance",
+   "question": "What strategic changes could England make to secure a series win?",
+   "source": "BBC Sport"
   },
   {
    "id": "t2",
-   "category": "science",
-   "headline": "Can reducing screen time lead to greater happiness?",
-   "question": "Does limiting digital screen use significantly improve overall well‑being?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Man City defeats Newcastle, with Doku's play easing pressure on Donnarumma",
+   "question": "Does relying on individual brilliance hinder team cohesion in football?",
+   "source": "BBC Sport"
   },
   {
    "id": "t3",
-   "category": "health",
-   "headline": "Flu cases in hospitals ease ahead of Christmas",
-   "question": "Will the decline in flu cases persist into the new year?",
+   "category": "world",
+   "headline": "Record Himalayan snow and rain raise concerns over avalanches and landslides",
+   "question": "What measures should governments take to mitigate avalanche risks in mountainous regions?",
    "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "business",
-   "headline": "Boxing Day sales footfall down 11% year on year",
-   "question": "What factors are driving the drop in Boxing Day store traffic?",
+   "category": "tech",
+   "headline": "German voice actors worry AI dubbing could replace their work",
+   "question": "Should regulations protect voice actors from AI‑driven displacement?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "trending",
-   "headline": "Khloe Kardashian trending online",
-   "question": "Why does Khloe Kardashian continue to capture public attention?",
-   "source": "Google Trends"
+   "category": "science",
+   "headline": "Spacewalk crew faces repeated problems during urgent repair on Christmas Eve",
+   "question": "Are current protocols sufficient for handling unexpected issues during spacewalks?",
+   "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "weather",
-   "headline": "Northern California forecast: storms, rain, snow and gusty winds",
-   "question": "How should residents prepare for the upcoming severe weather in Northern California?",
-   "source": "Google News"
+   "category": "health",
+   "headline": "Flu cases in hospitals ease before Christmas, but numbers stay high",
+   "question": "What public health strategies are most effective in reducing flu transmission during holiday seasons?",
+   "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "sports",
-   "headline": "Maresca says Donnarumma may need rest after huge mistake",
-   "question": "Should Donnarumma be rested to avoid further errors?",
-   "source": "BBC Sport"
+   "category": "business",
+   "headline": "Boxing Day sales see footfall drop 11% compared to last year",
+   "question": "Is the decline in in‑store footfall a sign of a lasting shift to online shopping?",
+   "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "sports",
-   "headline": "NFL games face criticism over overreactions on Christmas Eve",
-   "question": "Are the reactions to NFL Christmas games justified?",
-   "source": "Google News"
+   "category": "trending",
+   "headline": "Settlement reached over $100 million credit‑score lawsuit",
+   "question": "Will large settlements drive meaningful reforms in credit‑scoring practices?",
+   "source": "Google Trends"
   },
   {
    "id": "t9",
    "category": "tech",
-   "headline": "Major Xbox outage resolved after login issues",
-   "question": "What can gaming platforms do to prevent future widespread outages?",
+   "headline": "Netherlands bans sale of Meta smart glasses",
+   "question": "Do bans on emerging technologies protect consumers or hinder innovation?",
    "source": "BBC News"
   }
  ]
