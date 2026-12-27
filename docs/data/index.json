@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261227-1930",
+   "started_at": "2026-12-27T19:30:35+00:00",
+   "question_en": "Should the security community accelerate the deprecation of SHA-512 in favor of newer hash functions after the discovery of new collision attacks?"
+  },
+  {
    "id": "20261227-0956",
    "started_at": "2026-12-27T09:56:09+00:00",
    "question_en": "Should the development and public release of large‑scale text‑to‑video generation models be restricted to prevent misuse such as deep‑fake misinformation?"

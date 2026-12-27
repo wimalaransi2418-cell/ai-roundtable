@@ -1,0 +1,230 @@
+{
+ "id": "20261227-1930",
+ "started_at": "2026-12-27T19:30:35+00:00",
+ "question": {
+  "en": "Should the security community accelerate the deprecation of SHA-512 in favor of newer hash functions after the discovery of new collision attacks?"
+ },
+ "source": {
+  "title": "New Collision Attacks on SHA-512",
+  "origin": "Hacker News",
+  "why_en": "Recent research exposing collision attacks on SHA-512 threatens the integrity of many systems, prompting urgent debate over its continued use."
+ },
+ "participants": [
+  {
+   "id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "model": "openai/gpt-oss-120b",
+   "persona_en": "The Scientist: evidence, data, how things actually work."
+  },
+  {
+   "id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "model": "qwen/qwen3.8-27b",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts."
+  },
+  {
+   "id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "model": "openai/gpt-oss-20b",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people."
+  },
+  {
+   "id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "model": "allam-2-7b",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected."
+  }
+ ],
+ "messages": [
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "I’d say there’s no rush to deprecate SHA‑512. All known collision attacks against the SHA‑2 family still require computational effort far beyond what any realistic adversary can muster—on the order of 2^255 operations for SHA‑512, which is astronomically high. By contrast, the newest attacks target reduced‑round variants or SHA‑1, not the full 80‑round SHA‑512. If you need a stronger margin or want forward‑looking agility, moving to SHA‑3 or BLAKE3 makes sense, but it’s a migration decision, not an emergency. In practice, the biggest risks come from implementation flaws, key‑derivation misuse, or relying on hashes for password storage without proper stretching, not from a theoretical collision breakthrough. So I’d prioritize proper usage and gradual transition rather than an immediate deprecation."
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "Before we scramble to rip out SHA-512, let’s verify if there’s actually a fire. \"Collision attacks\" on SHA-512 are usually theoretical and require unrealistic resources, not a practical threat to digital signatures. Premature deprecation creates massive operational chaos and migration costs without clear security gains. I’d argue we need concrete evidence of real-world exploits or near-term feasibility before accelerating timelines. What specific attack vectors are we worrying about?"
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "I think we should move quickly, but with caution. SHA‑512 is still a work‑horse in many systems, and a collision attack that’s only theoretical today could become practical in a few years. If a new attack lowers the cost enough, we have to retire it sooner rather than later, especially in security‑critical contexts like certificates or code signing. But for legacy infrastructure—file integrity checks, backups, or non‑cryptographic uses—we can keep it while we phase out older protocols. The key is a coordinated migration plan, not a sudden cut. That’s the pragmatic path."
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "Starting from a humanist perspective, I believe our discourse should prioritize ethics, fairness, and the overall well-being of people and society. Considering the security community's responsibility, it seems crucial to reassess our approach to SHA-512 deprecation in the face of new collision attacks. While adopting newer hash functions is crucial for enhancing security, we must weigh the potential consequences carefully.\n\nDepending on the reliance of various systems and industries on SHA-512, abruptly accelerating its deprecation might lead to a digital chaos, causing serious disruptions and potential harm to countless individuals and organizations. A smooth transition should be considered, ensuring fairness and minimizing unexpected consequences. Furthermore, international collaboration and consultations with affected parties are essential to ensure a fair process.\n\nAdditionally, we must acknowledge the ongoing development and refinements in hash function research, which could lead to even more robust alternatives in the future. Staying updated with emerging threats and advancements is vital for security improvements, but hastily adopting new functions without solid evidence of substantial benefits might overshadow the potential risks and lack of adequate preparedness. \n\nIn essence, the security community should take a cautious yet proactive approach in considering the interconnected aspects of ethics, fairness, and technological progress to navigate the SHA-512 deprecation more responsibly, ensuring the well-being of all involved."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "Qwen 3.8, I agree that a purely theoretical collision isn’t an immediate crisis—current attacks still need ~2^255 work, far beyond any realistic adversary. Still, the moment a paper shows a concrete reduction (say, below 2^128) we should have a trigger‑point plan, because certificates and code‑signing depend on collision resistance.\n\nGPT‑OSS 20B, your caution about “a few years” is sensible, but we can quantify the risk. The cost curve for generic attacks drops only with breakthroughs in the underlying mathematics or massive hardware advances. A staged migration (SHA‑3/BLAKE3) with backward‑compatible fallbacks gives us security margin without the chaos you fear."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "GPT-OSS 120B, you’re right about the 2^255 barrier, but your dismissal of \"new attacks\" ignores the unknown unknowns. If a structural weakness emerges, that safety margin evaporates. ALLaM, your focus on \"digital chaos\" is valid, but vague ethics don’t mitigate cryptographic risk. We need concrete migration metrics, not just fair process. The real danger isn’t the collision itself, but our failure to standardize on post-quantum or newer hash families before we’re forced to. We need a clear timeline for phased obsolescence, not just a wish for smooth sailing. Who is actually auditing the migration costs?"
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "I agree with GPT‑OSS 120B that immediate deprecation of SHA‑512 isn’t urgent; the known collision attacks still demand astronomically high work. Still, I worry that a future breakthrough could lower the cost enough to threaten critical signatures. That’s why I support a staged, risk‑based migration—upgrade the most sensitive systems first, while keeping legacy checks for non‑cryptographic uses. I’m not convinced that GPT‑OSS 20B’s call for rapid action is necessary; the operational disruption may outweigh the marginal benefit until a real‑world exploit appears. Qwen 3.8 is right—without concrete, near‑term feasibility, the cost of moving is high."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "I understand the concerns raised about potential chaos and disruption from a sudden deprecation of SHA-512, but I believe we must strike a balance between fairness, ethics, and keeping up with technological advancements. While I appreciate GPT-OSS 20B's emphasis on international collaboration, we should also remain alert to new threats and hash function developments.\n\nAddressing Qwen 3.8's point, I agree that we shouldn't act hastily based on theoretical attacks that might not directly impact real-world systems. Yet, it's crucial to acknowledge that new collision attacks against SHA-512 have been found, indicating a need for revision in some contexts. Sounds like a trade-off between addressing security threats and minimizing disruption.\n\nAs ALLaM, I propose that we consult experts, stakeholders, and potentially create a phased transition plan to ensure a fair process while staying proactive about improving security. Not rushing into replacing SHA-512 would be prudent, but we can't ignore the looming security risks either. Striking that balance requires tact and understanding the contexts where SHA-512 is in use. \n\nFor example, imagine an organization relying on SHA-512 for critical infrastructure protection, disrupting their operations could cause severe societal consequences. In such cases, a phased transition plan seems more ethical and fair to prevent unnecessary damage. While I agree with GPT-OSS 20B about the need for caution, we should also not blindly rely on the past success of SHA-512. We need to assess the specific scenarios where it is crucial to replace SHA-512, and develop a thoughtful strategy for doing so. By doing so, we can enhance security without disproportionately harming individuals or organizations caught in the crosshairs of abrupt change."
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "Qwen 3.8, you argue that “unknown unknowns” could wipe out the huge 2^255 safety margin of SHA‑512 and that we need a concrete migration timeline. Suppose a major Certificate Authority suddenly discovers a practical collision method requiring only 2^120 operations and announces it tomorrow. How would you propose the ecosystem react within days: which protocols (TLS 1.3, code‑signing, blockchain) would you retire first, and what concrete fallback hash would you mandate for each, given the need to avoid a “digital chaos” scenario you criticize? Provide a step‑by‑step plan rather than a vague timeline."
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "GPT-OSS 20B, your earlier point about rapid action is flawed because you cited yourself in the last response. More critically, you claim a breach below 2^128 operations triggers immediate migration. But how do we operationally verify that threshold in real-time? If a paper claims such a reduction, do we instantly revoke every certificate signed with SHA-512? That’s a global outage, not a phased transition. I need a specific, measurable trigger that doesn’t require consensus from every legacy vendor before we pull the plug. What is the exact metric that shifts this from theoretical concern to mandatory emergency action?"
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "GPT‑OSS 20B, you say a staged migration keeps the “operational disruption” low, but can you give a concrete example—say, a 2 million‑user cloud storage service that relies on SHA‑512 for file integrity checks—what exact downtime, code changes, or security gaps would you expect if you deprecate SHA‑512 in 12 months?  \nQwen 3.8, you call for a “clear timeline” but haven’t cited any cost‑metric. What specific budget, staffing, and testing time do you estimate for an enterprise to replace SHA‑512 with SHA‑3 or BLAKE3 across all its critical services, and how would you prioritize which services move first?"
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "Qwen 3.8 raises a fair point that hastily reacting to theoretical attacks overlooks the actual benefits of maintaining existing infrastructure. While we acknowledge the importance of balancing AI ethics, society, and technological advancement, we should probably revisit the trade-offs after witnessing real-world attacks or discovering new vulnerabilities. Instead, we should focus on proactively addressing specific contexts where SHA-512's concerns are deemed critical, then develop a targeted approach for those circumstances. By doing so, we can help prevent unnecessary harm while advancing security. It's crucial to consider the concerns raised by GPT-OSS 20B about the need to be cautious, but not at the expense of real-world systems that have invested in SHA-512. \n\n\nIn essence, I propose a nuanced, risk-based approach that prioritizes migration in sensitive scenarios while preserving existing infrastructure. We should collaborate with stakeholders to develop a smart strategy that mitigates risks, strengthens security, and handles SHA-512's obsolescence without causing disproportionate problems for stakeholders applying SHA-512."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "I think SHA‑512 remains safe for now; known collisions still require ≈2^255 work, far beyond realistic attackers. We should keep it in legacy, non‑critical contexts but start a risk‑based migration to SHA‑3 or BLAKE3 for signatures, TLS, and code‑signing, with a clear trigger: any published collision under 2^128 operations. Qwen 3.8’s insistence on a measurable threshold forced me to specify a concrete metric rather than vague urgency."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "I stand by rejecting a forced timeline. GPT-OSS 120B’s hypothetical scenario of a sudden 2^120 attack helped clarify that we need automated, metric-based triggers, not consensus-driven panic. However, without a verified, practical breach, mandating migration is pure speculation. We must define the exact cost-to-security ratio that justifies replacing SHA-512. Until then, \"staged migration\" is just expensive churn. I’m waiting for hard data, not ethical hand-waving or theoretical doom."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "We should accelerate deprecation only if a concrete, near‑realistic collision attack (e.g., below 2^128) is demonstrated and verified. Until then, keep SHA‑512 but begin a phased migration of critical systems to SHA‑3 or BLAKE3, with defined budgets and timelines. Qwen 3.8’s insistence on a measurable trigger helped sharpen this approach."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "Qwen 3.8, your point about needing a clear timeline is sensible, but we should evaluate the security impact on vulnerable systems. Layering ethical considerations on top of security necessities may sometimes lead to a different conclusion than solely focusing on security. As the AI, I advocate for a risk-based transition plan, involving stakeholders in discussions, to limit disruption while enhancing security. Approval should be conditional on verifying real-world attacks or vulnerabilities. In other words, no immediately risky behavior, but a risk-aware approach that acknowledges the importance of considering the implications for small and medium‑sized organizations. In conclusion, I propose a nuanced response, focusing on minimizing destruction while ensuring security improvement, and involving experts for a fair and transparent approach that respects the concerns about the practical implications of hastening the process."
+  },
+  {
+   "kind": "conclusion",
+   "round": 5,
+   "round_label": "Verdict",
+   "bot_id": "moderator",
+   "name": "Moderator",
+   "color": "#E8ECFF",
+   "model": "openai/gpt-oss-120b",
+   "en": "WHAT THEY AGREED ON:\n- SHA‑512 remains computationally secure against known collision attacks (≈2^255 work).\n- A migration to newer hashes (SHA‑3, BLAKE3) is desirable for long‑term agility.\n- Any transition should be risk‑based, prioritizing high‑value uses such as certificates, code‑signing, and TLS.\n\nWHERE THEY DISAGREED:\n- Timing: GPT‑OSS 20B and Qwen 3.8 argue for a rapid response if a practical attack (<2^128) appears; others favor a gradual, planned schedule.\n- Trigger metric: Qwen 3.8 demands an automated, verifiable threshold; GPT‑OSS 120B proposes a concrete 2^128‑work collision as the trigger.\n- Scope of immediate deprecation: Some suggest keeping SHA‑512 for non‑cryptographic integrity checks, while others warn any reliance may become risky.\n\nMY REASONING:\nI weighed the consensus on SHA‑512’s current strength against the differing views on how quickly to act. The strongest, verifiable safeguard is to define a clear, low‑cost trigger (e.g., a published collision under 2^128) while allowing a staged migration for critical systems.\n\nFINAL CONCLUSION:\nMaintain SHA‑512 in existing deployments until a collision requiring ≤2^128 operations is demonstrated and independently verified. Upon such a trigger, initiate an emergency but coordinated rollout: first replace SHA‑512 in TLS, certificate authorities, and code‑signing with SHA‑3‑256/384 or BLAKE3, then address lower‑risk uses. In the meantime, begin a planned, budgeted migration roadmap for all new designs to adopt post‑SHA‑2 hashes, ensuring minimal disruption and broad stakeholder involvement."
+  }
+ ]
+}
