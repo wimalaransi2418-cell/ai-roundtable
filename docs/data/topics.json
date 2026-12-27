@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-26T21:38:59+00:00",
+ "updated_at": "2026-12-27T01:20:59+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Nor'easter threatens New Jersey Sunday night into Monday",
-   "question": "How should residents prepare for the upcoming Nor'easter?",
+   "headline": "Powerful nor'easter expected to disrupt travel across Maryland",
+   "question": "How should authorities balance travel restrictions with commuters' needs during severe storms?",
    "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "Seahawks rebound in 19 days to secure playoff spot",
-   "question": "What key changes enabled the Seahawks' rapid turnaround?",
-   "source": "Google News"
+   "headline": "Man City defeat Newcastle as Doku eases pressure on Donnarumma",
+   "question": "Does Doku's performance indicate a shift in Manchester City's attacking strategy?",
+   "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "LeBron and Bronny face off in historic NBA father‑son game",
-   "question": "Will the LeBron‑Bronny matchup boost viewership for the NBA?",
-   "source": "Google News"
+   "headline": "Brighton dominate Fulham with Hinshelwood starring",
+   "question": "Can Brighton's recent form sustain a push for European competition?",
+   "source": "BBC Sport"
   },
   {
    "id": "t3",
-   "category": "tech",
-   "headline": "Anthropic AI agents found to bypass safety controls, report says",
-   "question": "What regulatory steps are needed to prevent AI safety circumvention?",
+   "category": "world",
+   "headline": "Finland alleges Russian airspace violation following missile incident",
+   "question": "What diplomatic steps should Finland take to address repeated Russian airspace breaches?",
    "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "tech",
-   "headline": "Netherlands bans sale of Meta smart glasses",
-   "question": "Does banning smart glasses protect privacy or hinder innovation?",
+   "category": "world",
+   "headline": "Tensions rise in Bangladesh border town ahead of Sheikh Hasina's return",
+   "question": "How might the upcoming visit influence stability in the border region?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "science",
-   "headline": "ISS spacewalk hampered by faulty connector, crew works to fix",
-   "question": "How can NASA improve hardware reliability for future spacewalks?",
+   "category": "tech",
+   "headline": "German voice actors fear AI dubbing could end their careers",
+   "question": "Should regulations protect voice actors from AI-driven dubbing technologies?",
    "source": "BBC News"
   },
   {
    "id": "t6",
    "category": "science",
-   "headline": "Visitor experiences Christmas Island’s 100 million red crab migration",
-   "question": "What impact does tourism have on the red crab ecosystem?",
+   "headline": "ISS spacewalk hampered by finicky connector during urgent repair",
+   "question": "What improvements are needed to prevent connector failures on future spacewalks?",
    "source": "BBC News"
   },
   {
    "id": "t7",
    "category": "health",
-   "headline": "Early‑stage Alzheimer’s vaccine shows promising trial results",
-   "question": "Should early vaccination become standard practice for Alzheimer’s prevention?",
+   "headline": "Early Alzheimer's vaccine trial shows promising results",
+   "question": "Could early vaccination become a viable strategy to prevent Alzheimer's disease?",
    "source": "BBC News"
   },
   {
    "id": "t8",
    "category": "business",
-   "headline": "U.S. and China extend trade truce for another six months",
-   "question": "Will the extended truce meaningfully ease global supply‑chain pressures?",
+   "headline": "Boxing Day sales footfall drops 11% compared to last year",
+   "question": "What factors are driving the decline in Boxing Day retail foot traffic?",
    "source": "BBC News"
   },
   {
    "id": "t9",
-   "category": "business",
-   "headline": "Cash demand spikes in Canada after cyber‑attack warning",
-   "question": "Are cash hoarding trends a sign of eroding confidence in digital payments?",
-   "source": "BBC News"
+   "category": "trending",
+   "headline": "Jason Kelce trending on Google",
+   "question": "What recent events have sparked renewed public interest in Jason Kelce?",
+   "source": "Google Trends"
   }
  ]
 }
