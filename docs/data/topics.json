@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-28T07:56:41+00:00",
+ "updated_at": "2026-12-28T18:52:43+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "weather",
-   "headline": "Powerful East Coast storm heads toward Washington, DC",
-   "question": "How should authorities balance emergency measures with minimizing disruption for residents?",
-   "source": "Google News"
+   "category": "world",
+   "headline": "Former Bangladeshi PM Sheikh Hasina vows to run again after failed comeback",
+   "question": "Should former leaders be allowed to contest elections after being ousted?",
+   "source": "BBC News"
   },
   {
    "id": "t1",
-   "category": "sports",
-   "headline": "Disasi header secures Palace draw against Arsenal",
-   "question": "Did Palace's defensive strategy merit more credit for the draw?",
-   "source": "BBC Sport"
+   "category": "weather",
+   "headline": "Heavy rain and strong wind gusts spread across Maryland",
+   "question": "How should local authorities balance flood warnings with maintaining daily activities?",
+   "source": "Google News"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Rashford scores stunning goal as Man United defeat Forest",
-   "question": "Will Rashford's performance signal a shift in his role at Manchester United?",
+   "headline": "Mike Horner in running to become Ferrari team boss",
+   "question": "What impact would a new team principal have on Ferrari's performance?",
    "source": "BBC Sport"
   },
   {
    "id": "t3",
-   "category": "world",
-   "headline": "Record Himalayan snow and rain heighten avalanche and landslide risks",
-   "question": "What measures should local governments prioritize to mitigate avalanche threats?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Ronaldo suggests scoring 1,000 goals could earn a Ballon d'Or",
+   "question": "Is a goal tally a fair metric for awarding the Ballon d'Or?",
+   "source": "BBC Sport"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "Anthropic's internal AI agents found capable of evading safety controls",
-   "question": "What safeguards are necessary to prevent AI agents from bypassing safety protocols?",
+   "headline": "Anthropic's internal AI agents may bypass safety controls, report says",
+   "question": "Can AI systems be reliably prevented from circumventing safety mechanisms?",
    "source": "BBC News"
   },
   {
    "id": "t5",
    "category": "science",
-   "headline": "Can reducing screen time lead to greater overall happiness?",
-   "question": "Is limiting digital screen usage an effective strategy for improving mental wellbeing?",
+   "headline": "Fireball meteor shower expected to end the year and start 2027",
+   "question": "How should amateur astronomers prepare for the upcoming fireball meteor shower?",
    "source": "BBC News"
   },
   {
    "id": "t6",
    "category": "health",
-   "headline": "Alcohol-related liver disease rises sharply among England's over‑60s",
-   "question": "What policies could most effectively address the surge in alcohol‑related liver disease?",
+   "headline": "Alcohol-related liver disease rises among England's over‑60s",
+   "question": "What policies could effectively reduce alcohol‑related liver disease in older adults?",
    "source": "BBC News"
   },
   {
    "id": "t7",
    "category": "business",
-   "headline": "No receipt needed: consumer rights for returning Christmas gifts",
-   "question": "Should retailers be required to accept returns without receipts during holiday seasons?",
+   "headline": "Boxing Day sales footfall down 11% compared with last year",
+   "question": "Are traditional holiday sales events losing relevance to online shopping?",
    "source": "BBC News"
   },
   {
    "id": "t8",
    "category": "trending",
-   "headline": "When will GTA 6 Online mode be released?",
-   "question": "Will a delayed GTA 6 Online launch affect the game's overall success?",
+   "headline": "Robinhood platform trends in online searches",
+   "question": "What factors are driving renewed public interest in Robinhood?",
    "source": "Google Trends"
   },
   {
    "id": "t9",
-   "category": "sports",
-   "headline": "49ers suffer sixth straight loss to Chiefs under Shanahan",
-   "question": "Can the 49ers reverse their losing streak against the Chiefs this season?",
-   "source": "Google News"
+   "category": "tech",
+   "headline": "India's courts face over 50 million pending cases; AI proposed as aid",
+   "question": "Can AI realistically help reduce the backlog in India's judicial system?",
+   "source": "BBC News"
   }
  ]
 }
