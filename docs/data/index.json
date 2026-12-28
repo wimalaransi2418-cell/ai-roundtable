@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261228-1102",
+   "started_at": "2026-12-28T11:02:01+00:00",
+   "question_en": "Should societies prioritize AI development that enhances human well‑being over AI that maximizes economic productivity as we approach 2050?"
+  },
+  {
    "id": "20261227-1930",
    "started_at": "2026-12-27T19:30:35+00:00",
    "question_en": "Should the security community accelerate the deprecation of SHA-512 in favor of newer hash functions after the discovery of new collision attacks?"
