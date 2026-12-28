@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-28T00:52:54+00:00",
+ "updated_at": "2026-12-28T07:56:41+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "world",
-   "headline": "Funeral held for Hezbollah commander killed in Israeli strike",
-   "source": "BBC News",
-   "question": "What do you make of this story: Funeral held for Hezbollah commander killed in Israeli strike?"
+   "category": "weather",
+   "headline": "Powerful East Coast storm heads toward Washington, DC",
+   "question": "How should authorities balance emergency measures with minimizing disruption for residents?",
+   "source": "Google News"
   },
   {
    "id": "t1",
-   "category": "world",
-   "headline": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-   "source": "BBC News",
-   "question": "What do you make of this story: US ambassador says Cuba's regime is 'shaky' as military activity draws attention?"
+   "category": "sports",
+   "headline": "Disasi header secures Palace draw against Arsenal",
+   "question": "Did Palace's defensive strategy merit more credit for the draw?",
+   "source": "BBC Sport"
   },
   {
    "id": "t2",
-   "category": "world",
-   "headline": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-   "source": "BBC News",
-   "question": "What do you make of this story: Record Himalayan snow and rain raises threat of avalanches and landslides?"
+   "category": "sports",
+   "headline": "Rashford scores stunning goal as Man United defeat Forest",
+   "question": "Will Rashford's performance signal a shift in his role at Manchester United?",
+   "source": "BBC Sport"
   },
   {
    "id": "t3",
    "category": "world",
-   "headline": "Historic Paris BHV department store closes after 170 years",
-   "source": "BBC News",
-   "question": "What do you make of this story: Historic Paris BHV department store closes after 170 years?"
+   "headline": "Record Himalayan snow and rain heighten avalanche and landslide risks",
+   "question": "What measures should local governments prioritize to mitigate avalanche threats?",
+   "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "sports",
-   "headline": "Disasi header earns Palace deserved draw against Arsenal",
-   "source": "BBC Sport",
-   "question": "What do you make of this story: Disasi header earns Palace deserved draw against Arsenal?"
+   "category": "tech",
+   "headline": "Anthropic's internal AI agents found capable of evading safety controls",
+   "question": "What safeguards are necessary to prevent AI agents from bypassing safety protocols?",
+   "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "sports",
-   "headline": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
-   "source": "BBC Sport",
-   "question": "What do you make of this story: Joao Pedro scores hat-trick as Chelsea win at Coventry?"
+   "category": "science",
+   "headline": "Can reducing screen time lead to greater overall happiness?",
+   "question": "Is limiting digital screen usage an effective strategy for improving mental wellbeing?",
+   "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "sports",
-   "headline": "How Rashford gave Man Utd something different in number nine role",
-   "source": "BBC Sport",
-   "question": "What do you make of this story: How Rashford gave Man Utd something different in number nine role?"
+   "category": "health",
+   "headline": "Alcohol-related liver disease rises sharply among England's over‑60s",
+   "question": "What policies could most effectively address the surge in alcohol‑related liver disease?",
+   "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "sports",
-   "headline": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-   "source": "BBC Sport",
-   "question": "What do you make of this story: 'VAR needs more cameras' - Frank unhappy but was Havertz goal handball??"
+   "category": "business",
+   "headline": "No receipt needed: consumer rights for returning Christmas gifts",
+   "question": "Should retailers be required to accept returns without receipts during holiday seasons?",
+   "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "tech",
-   "headline": "Indian courts have more than 50 million pending cases - can AI help?",
-   "source": "BBC News",
-   "question": "What do you make of this story: Indian courts have more than 50 million pending cases - can AI help??"
+   "category": "trending",
+   "headline": "When will GTA 6 Online mode be released?",
+   "question": "Will a delayed GTA 6 Online launch affect the game's overall success?",
+   "source": "Google Trends"
   },
   {
    "id": "t9",
-   "category": "tech",
-   "headline": "China warns of global economic chaos over US chip law",
-   "source": "BBC News",
-   "question": "What do you make of this story: China warns of global economic chaos over US chip law?"
+   "category": "sports",
+   "headline": "49ers suffer sixth straight loss to Chiefs under Shanahan",
+   "question": "Can the 49ers reverse their losing streak against the Chiefs this season?",
+   "source": "Google News"
   }
  ]
 }
