@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261229-1033",
+   "started_at": "2026-12-29T10:33:06+00:00",
+   "question_en": "Should the United States keep the scheduled 2027 public‑domain entry for works, or extend copyright terms to keep them protected longer?"
+  },
+  {
    "id": "20261229-0007",
    "started_at": "2026-12-29T00:07:53+00:00",
    "question_en": "Should the original source code of historic malware like the Morris Worm be publicly released for educational purposes despite potential misuse?"

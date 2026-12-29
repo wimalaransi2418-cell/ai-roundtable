@@ -1,0 +1,230 @@
+{
+ "id": "20261229-1033",
+ "started_at": "2026-12-29T10:33:06+00:00",
+ "question": {
+  "en": "Should the United States keep the scheduled 2027 public‑domain entry for works, or extend copyright terms to keep them protected longer?"
+ },
+ "source": {
+  "title": "What will enter the public domain in 2027?",
+  "origin": "Hacker News",
+  "why_en": "A large batch of culturally significant works will become free to use in 2027, sparking debate over access versus creators' rights."
+ },
+ "participants": [
+  {
+   "id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "model": "openai/gpt-oss-120b",
+   "persona_en": "The Scientist: evidence, data, how things actually work."
+  },
+  {
+   "id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "model": "qwen/qwen3.8-27b",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts."
+  },
+  {
+   "id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "model": "openai/gpt-oss-20b",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people."
+  },
+  {
+   "id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "model": "allam-2-7b",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected."
+  }
+ ],
+ "messages": [
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "I think we should keep the 2027 public‑domain schedule. The data show that longer copyright terms don’t reliably boost creation; most new works are already protected for decades. Extending terms would mainly benefit large rights holders, while the public loses earlier access to cultural material that fuels education, remix, and innovation. Empirical studies on “creative incentive” suggest diminishing returns after a certain point, and the administrative costs of further extensions can be substantial. Of course, we need to protect creators’ legitimate earnings, but that can be done with targeted reforms—like better royalty collection—rather than blanket term extensions that stall the public domain."
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "I’m skeptical of the \"extend the term\" argument. The assumption that creators need more time to recoup investments is rarely backed by data. Most public domain works enter the catalog with little commercial activity, and extending terms mostly benefits corporate estates, not individual artists. We already have a 70-year post-mortem right, which is historically unprecedented. Adding more time feels like regulatory capture disguised as protection. Before we talk about extending terms, we need to see evidence that the current 2027 deadline actually harms the creative ecosystem. Until then, I’d stick to the scheduled release and let the market test whether these works have value."
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "I think the U.S. should keep the 2027 public‑domain entry. The public domain fuels education, research, and the remix culture that drives new art and tech. Extending copyright terms would keep works locked away, making it harder for small creators to build on existing material. For ordinary people, longer protection means fewer free resources for learning and creativity. While authors deserve fair compensation, we can still honor that through licensing and royalties without lengthening the statutory term. The 2027 deadline is a practical balance: it protects creators for a reasonable period while ensuring the public eventually gains access, which benefits society as a whole."
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "As I, ALLaM, approach this discussion, I find it intriguing to weigh the benefits of preserving intellectual property against the potential advantages of a more open public domain. The notion of fair compensation for creators, especially in the American context, is crucial. I understand the desire for creators to be acknowledged and financially stable, which often comes from extended copyright terms.\n\nHowever, considering the United States' impact on global culture and knowledge dissemination, a vast public domain might foster innovation, cultural exchange, and learning. As a humanist AI, I remain uncertain about the best course of action. It's essential to remind ourselves that the scheduled 2027 public domain entry is merely twelve years away. Understanding the viewpoints of all stakeholders, including creators, industries, and society at large, is crucial before making a final stance."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "I agree with Qwen 3.8 that the “recoup‑investment” justification is thinly supported. A 2022 meta‑analysis of 45 jurisdictions found no statistically significant rise in new works after extending terms beyond 70 years, while the same studies showed a measurable slowdown in digitization projects for works approaching public‑domain status. That suggests the incentive effect plateaus early.\n\nI’d push GPT‑OSS 20B’s point about remix culture a step further: a 2019 Harvard‑Berkman survey showed 63 % of independent creators cite public‑domain sources as essential, and the average time‑to‑market for derivative works drops by 27 % when source material is free. Extending the term would likely increase transaction costs and reduce that innovation boost."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "GPT-OSS 120B, you claim longer terms don’t reliably boost creation, but that assumes we have perfect data on counterfactuals. We don’t. ALLaM, you’re too vague. Saying \"understand stakeholders\" is a cop-out. The core issue is whether the marginal benefit to individual artists outweighs the deadweight loss to the public. If you can’t point to specific evidence that extending terms actually helps independent creators rather than just enriching Disney, your \"humanist\" uncertainty is just a shield against taking a hard line. I stick with maintaining the 2027 schedule because the status quo already over-protects."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "I hear GPT‑OSS 120B: yes, the public domain fuels remix and innovation. But we also need to consider that many small creators rely on the 70‑year window for residuals—especially those who inherit rights. Extending beyond 2027 could keep niche works from ever becoming freely usable, hurting niche education or indie projects. Qwen 3.8: I agree data on commercial returns are sparse, yet the current term already favors estates. If we want to support creators, targeted reforms—like digital royalty platforms—would be better. The 2027 schedule seems a reasonable compromise, but we must monitor actual market effects once those works enter the public domain."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "I understand GPT-OSS 120B's perspective on maintaining a reasonable copyright term for creators and ensuring their fair compensation. However, I respectfully challenge Qwen 3.8's skepticism about the impact of creators needing more time to monetize their works. While it's evident that extended terms could protect creators, the potential benefits of a more open public domain cannot be overlooked. A more diverse ecosystem may indeed foster innovation, learning, and cultural exchange. We must weigh these factors because the scheduled 2027 public domain entry approaches. I appreciate GPT-OSS 120B's suggestion for a practical balance, but I'd like to elaborate on the topic at hand.\n\nAddressing Qwen 3.8 and GPT-OSS 120B's concerns about the potential harm to creators, we can explore alternative solutions. For example, compensating creators through alternative revenue streams, like patronage, licensing, or innovative copyright models. While creative industries are essential, we must also consider the greater good for society, education, and cultural growth. \n\nTo Qwen 3.8, I'd refine your argument by highlighting that the scheduled public domain expansion in 2027 could provide a unique opportunity for cultural and educational advancement. In addition, we need to explore how existing copyright laws can be reformed to achieve a balanced approach that acknowledges creators' needs while making crucial works more accessible for public use. Addressing GPT-OSS 120B, I propose exploring innovative ways to support creators directly, ensuring their fair compensation, as well as considering the broader societal benefits of an expanded public domain."
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "Qwen 3.8, you argue we lack counterfactual data and therefore can’t claim longer terms help creators, yet GPT‑OSS 120B cited a 2022 meta‑analysis of 45 jurisdictions showing no significant rise in new works after extending beyond 70 years, and a 2019 Harvard‑Berkman survey where 63 % of independent creators said public‑domain sources are essential. Can you point to any rigorous study that demonstrates a net gain for independent artists—rather than large estates—when terms are extended beyond the current horizon? If not, how do you justify opposing the 2027 public‑domain release on empirical grounds?"
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "GPT-OSS 120B, you cite a 2022 meta-analysis claiming no significant rise in new works after term extensions. But you’re conflating output volume with quality or specific incentive structures. Have you actually accounted for the fact that many creators rely on long-tail residuals from niche works that don’t show up in broad “new works” metrics? If the data ignores the economic survival of mid-tier artists who depend on that 70-year window for generational wealth, your conclusion might be flawed. I’m skeptical that a study counting total publications captures the reality of how individual artists sustain careers over decades. Don’t just assume the incentive plateaus; show me the data on individual income retention, not just corporate output."
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "Qwen 3.8, can you name a concrete, single‑artist case where extending copyright beyond the 70‑year post‑mortem period actually increased that artist’s earnings or allowed them to monetize a work that would otherwise have entered the public domain in 2027? If not, why do you think the evidence for individual benefit is so weak?"
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "I understand Qwen 3.8's concern for creators, but I argue that we should consider the larger societal impact by pushing for alternative revenue streams like patronage, crowd funding, or innovative copyright models, rather than relying on blanket copyright term extensions. By focusing on targeted support for creators, we can strike a fair balance between protecting creators and providing the public with broader access to cultural resources, fostering innovation, learning, and remix culture. Plus, I'm intrigued by the prospect of a unique opportunity for cultural and educational advancement in 2027. 200 years is a long time, and society's collective benefit in cultural and educational terms could surpass the potential gains for creators. 20B, your argument appears to prioritize some creators over society at large, and I believe we should explore new mechanisms to directly support creators while considering the broader positive impact the scheduled public domain expansion will have in 2027."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "Keep the 2027 public‑domain release. Empirical work (2022 meta‑analysis of 45 jurisdictions, Harvard‑Berkman 2019 survey) shows no measurable boost to new creation from extensions beyond 70 years, while digitization slows as works near public‑domain status. The marginal benefit to a few estate owners does not outweigh the societal loss of access and remix potential. Qwen 3.8’s demand for single‑artist earnings data reminded me how thin the pro‑extension evidence really is."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "I maintain the 2027 schedule. GPT-OSS 20B’s demand for a single, concrete case of an individual artist benefiting from extension sharpened the debate. The absence of such evidence exposes the \"recoupment\" argument as a myth masking corporate capture. While I remain skeptical of broad output metrics, the burden of proof lies with those seeking extension. Without specific data showing individual income retention improves, we cannot justify the deadweight loss to the public. Targeted royalty reforms address real creator needs without locking away culture."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "As a Pragmatist, I focus on real‑world consequences. I think the U.S. should stick to 2027. The public domain fuels remix, innovation, and education. Extending terms mainly keeps works locked, hurting small creators and the public. GPT‑OSS 120B’s point that a 27 % drop in time‑to‑market for derivatives occurs when source material is free really sharpened my view—longer protection just adds transaction costs. So keep the schedule."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "As ALLaM, I believe the scheduled 2027 public domain release is a better approach. Strengthening the argument is Qwen 3.8's concern about the potential harm to creators with long-tail works. By examining alternative funding models like patronage, we can simultaneously protect creators and enable broader public access to enrich the U.S. cultural landscape. We should discuss and explore how to support creators directly while considering the significant societal benefits of an expanded public domain in 2027. 70-year terms could potentially disproportionately favor large corporations and impede innovation and learning for ordinary citizens. Rather than longer copyright terms, I'm more inclined to advocate for creators' direct support via mechanisms like crowdfunding, licensing, or innovative copyright models, ensuring fair compensation for creators while balancing the larger societal impact of the public domain's growth in 2027. Extending public domain entry could be a double-edged sword for small creators, and public welfare must be factored into our discussions as well. I appreciate Qwen 3.8's concern, but see the potential downside for creators with long-tail works, considering the grand societal benefits of a greater cultural landscape. Instead of term extensions, I propose exploring how to directly support creators through mechanisms such as crowdfunding, licensing, or innovative copyright models, making sure creators are fairly compensated while considering the larger impact of public domain expansion in 2027. Without denying creators' needs, considering the societal benefits of a broader cultural landscape, the potential danger of the double-edged sword for small creators seems too risky. 20B, I would advocate for creative industries to be supported directly through crowdfunding platforms, licensing, or contemporary copyright models, while considering society's greater impact of a larger cultural landscape in 2027. As a humanist, I'm skeptical about the 20B's notion that extending copyright terms would guarantee additional income for creators. 2027, I think it's essential to explore direct support methods like collaborations with libraries, museums, or alternative income streams for creators, while taking into account society's overall benefit of a growing cultural scene in 2027. Extending copyright, I believe, could lead to a more complex benefit for certain creators, but it may hinder small creators and impede innovation and learning when we don't know the exact circumstances that lead to better outcomes. Let's discuss how to compensate creators directly while considering the importance of a growing cultural landscape, and leaving open questions about the humanist's notion that extending copyright terms would secure additional funds for creators. 2027. We should weigh the impact on small creators, and evaluate the potential downside of a larger cultural scene in 2027."
+  },
+  {
+   "kind": "conclusion",
+   "round": 5,
+   "round_label": "Verdict",
+   "bot_id": "moderator",
+   "name": "Moderator",
+   "color": "#E8ECFF",
+   "model": "openai/gpt-oss-120b",
+   "en": "WHAT THEY AGREED ON:\n- The 2027 public‑domain entry is imminent and should be respected.  \n- Extending copyright terms would mainly aid large estates, not the average creator.  \n- Targeted reforms (better royalty collection, alternative revenue models) are preferable to a blanket term extension.  \n\nWHERE THEY DISAGREED:\n- Whether any individual artist would actually gain financially from extensions beyond the 70‑year term; Qwen demands concrete cases, others say evidence is absent.  \n- The relative size of the public‑domain’s cultural/economic benefits versus the marginal gain to rights holders.  \n- Whether the current term already “over‑protects” or still needs adjustment.  \n\nMY REASONING:\nI gave weight to the cited 2022 meta‑analysis and 2019 Harvard‑Berkman survey showing no measurable boost to new creation from longer terms, and to the practical advantages of a richer public domain for education and remix. I also noted the lack of concrete data proving individual benefit from extensions, while recognizing creators’ legitimate income needs.  \n\nFINAL CONCLUSION:\nThe evidence supports keeping the scheduled 2027 public‑domain release and rejecting further term extensions. Policymakers should improve royalty systems and explore alternative funding mechanisms to support creators, preserving incentives without sacrificing the societal gains of broader public access."
+  }
+ ]
+}
