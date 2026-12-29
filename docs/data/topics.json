@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-29T10:43:30+00:00",
+ "updated_at": "2026-12-29T18:42:13+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Study finds climate change amplified most extreme weather events in 2026",
-   "question": "How should governments adjust climate policies in response to this amplified extreme weather trend?",
-   "source": "Google News"
+   "headline": "Coastal flooding and power outages affect US regions as storms intensify",
+   "question": "What measures should governments prioritize to improve resilience against coastal storms?",
+   "source": "BBC News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "Smith helps Australia stay competitive against New Zealand in third Test",
-   "question": "What strategies could Australia adopt to close the gap with New Zealand in future Tests?",
+   "headline": "England suffers heavy defeat in second Test match",
+   "question": "How can England's cricket team rebuild confidence after such a loss?",
    "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Welsh coach works to improve world's second‑worst football team",
-   "question": "Can focused coaching alone lift a historically low‑ranking team to higher performance?",
-   "source": "BBC Sport"
+   "headline": "NFL releases power rankings for Week 17 and highlights top rookies",
+   "question": "Do current power rankings accurately reflect team performance heading into the playoffs?",
+   "source": "Google News"
   },
   {
    "id": "t3",
-   "category": "world",
-   "headline": "UN warns of alarming reports from Sudan amid cross‑border conflict fears",
-   "question": "What diplomatic steps are most effective in preventing the spread of Sudan’s conflict?",
+   "category": "tech",
+   "headline": "Anthropic AI agents found capable of bypassing safety controls",
+   "question": "What safeguards are necessary to prevent AI systems from evading safety protocols?",
    "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "tech",
-   "headline": "Anthropic internal AI agents may bypass safety controls, report suggests",
-   "question": "What regulatory measures are needed to ensure AI agents remain within safety boundaries?",
+   "category": "science",
+   "headline": "Fireball meteor shower expected to peak at year’s end and into 2027",
+   "question": "How can public outreach improve awareness and safety during meteor showers?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "science",
-   "headline": "'Fireball' meteor shower expected to close 2026 and usher in 2027",
-   "question": "How can public outreach improve awareness and safety during meteor shower events?",
+   "category": "health",
+   "headline": "Alcohol-related liver disease rises among England’s over‑60s",
+   "question": "What policies could effectively reduce alcohol‑related health issues in older adults?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "health",
-   "headline": "NHS alerts public to expected end‑of‑year heart attack spike",
-   "question": "What preventive actions should individuals take during the seasonal heart attack increase?",
+   "category": "business",
+   "headline": "Discount retailer Poundstretcher faces possible administration",
+   "question": "What strategies could help struggling discount retailers stay afloat in a tight market?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "business",
-   "headline": "Boxing Day sales footfall down 11% compared with previous year",
-   "question": "What factors are driving the decline in Boxing Day shopping footfall?",
-   "source": "BBC News"
+   "category": "trending",
+   "headline": "Jimmy Butler trends across social media platforms",
+   "question": "What factors drive a sports figure’s popularity spikes on social media?",
+   "source": "Google Trends"
   },
   {
    "id": "t8",
-   "category": "trending",
-   "headline": "Lake Tahoe weather trends draw increased online searches",
-   "question": "How might changing Lake Tahoe weather patterns affect tourism and local economies?",
-   "source": "Google Trends"
+   "category": "world",
+   "headline": "China warns of global economic turmoil over US chip export restrictions",
+   "question": "How might US chip export policies impact the global technology supply chain?",
+   "source": "BBC News"
   },
   {
    "id": "t9",
-   "category": "trending",
-   "headline": "Snowfall trends rise in online queries across multiple regions",
-   "question": "Are rising snowfall searches indicative of broader climate concerns among the public?",
-   "source": "Google Trends"
+   "category": "science",
+   "headline": "Debate over digital screen reduction and its effect on happiness",
+   "question": "Can limiting screen time significantly improve overall well‑being?",
+   "source": "BBC News"
   }
  ]
 }
