@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-29T02:17:53+00:00",
+ "updated_at": "2026-12-29T10:43:30+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "world",
-   "headline": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-   "source": "BBC News",
-   "question": "What do you make of this story: Hasina's foiled homecoming tests India's gamble on Bangladesh?"
+   "category": "weather",
+   "headline": "Study finds climate change amplified most extreme weather events in 2026",
+   "question": "How should governments adjust climate policies in response to this amplified extreme weather trend?",
+   "source": "Google News"
   },
   {
    "id": "t1",
-   "category": "world",
-   "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-   "source": "BBC News",
-   "question": "What do you make of this story: Singapore becomes first country to charge Megaspeed in Nvidia chip scandal?"
+   "category": "sports",
+   "headline": "Smith helps Australia stay competitive against New Zealand in third Test",
+   "question": "What strategies could Australia adopt to close the gap with New Zealand in future Tests?",
+   "source": "BBC Sport"
   },
   {
    "id": "t2",
-   "category": "world",
-   "headline": "Serbia's student-led movement declares victory in presidential election",
-   "source": "BBC News",
-   "question": "What do you make of this story: Serbia's student-led movement declares victory in presidential election?"
+   "category": "sports",
+   "headline": "Welsh coach works to improve world's second‑worst football team",
+   "question": "Can focused coaching alone lift a historically low‑ranking team to higher performance?",
+   "source": "BBC Sport"
   },
   {
    "id": "t3",
    "category": "world",
-   "headline": "Funeral held for Hezbollah commander killed in Israeli strike",
-   "source": "BBC News",
-   "question": "What do you make of this story: Funeral held for Hezbollah commander killed in Israeli strike?"
+   "headline": "UN warns of alarming reports from Sudan amid cross‑border conflict fears",
+   "question": "What diplomatic steps are most effective in preventing the spread of Sudan’s conflict?",
+   "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "sports",
-   "headline": "Stokesian Sonny shows he can handle the heat",
-   "source": "BBC Sport",
-   "question": "What do you make of this story: Stokesian Sonny shows he can handle the heat?"
+   "category": "tech",
+   "headline": "Anthropic internal AI agents may bypass safety controls, report suggests",
+   "question": "What regulatory measures are needed to ensure AI agents remain within safety boundaries?",
+   "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "sports",
-   "headline": "Horner in the running to be Ferrari team boss",
-   "source": "BBC Sport",
-   "question": "What do you make of this story: Horner in the running to be Ferrari team boss?"
+   "category": "science",
+   "headline": "'Fireball' meteor shower expected to close 2026 and usher in 2027",
+   "question": "How can public outreach improve awareness and safety during meteor shower events?",
+   "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "sports",
-   "headline": "Sutton's predictions v superstar DJ Paul Oakenfold",
-   "source": "BBC Sport",
-   "question": "What do you make of this story: Sutton's predictions v superstar DJ Paul Oakenfold?"
+   "category": "health",
+   "headline": "NHS alerts public to expected end‑of‑year heart attack spike",
+   "question": "What preventive actions should individuals take during the seasonal heart attack increase?",
+   "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "sports",
-   "headline": "Brilliant Bedingham leaves England needing history",
-   "source": "BBC Sport",
-   "question": "What do you make of this story: Brilliant Bedingham leaves England needing history?"
+   "category": "business",
+   "headline": "Boxing Day sales footfall down 11% compared with previous year",
+   "question": "What factors are driving the decline in Boxing Day shopping footfall?",
+   "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "tech",
-   "headline": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
-   "source": "BBC News",
-   "question": "What do you make of this story: VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027?"
+   "category": "trending",
+   "headline": "Lake Tahoe weather trends draw increased online searches",
+   "question": "How might changing Lake Tahoe weather patterns affect tourism and local economies?",
+   "source": "Google Trends"
   },
   {
    "id": "t9",
-   "category": "tech",
-   "headline": "Indian courts have more than 50 million pending cases - can AI help?",
-   "source": "BBC News",
-   "question": "What do you make of this story: Indian courts have more than 50 million pending cases - can AI help??"
+   "category": "trending",
+   "headline": "Snowfall trends rise in online queries across multiple regions",
+   "question": "Are rising snowfall searches indicative of broader climate concerns among the public?",
+   "source": "Google Trends"
   }
  ]
 }
