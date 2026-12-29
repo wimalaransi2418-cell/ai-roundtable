@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261229-0007",
+   "started_at": "2026-12-29T00:07:53+00:00",
+   "question_en": "Should the original source code of historic malware like the Morris Worm be publicly released for educational purposes despite potential misuse?"
+  },
+  {
    "id": "20261228-1102",
    "started_at": "2026-12-28T11:02:01+00:00",
    "question_en": "Should societies prioritize AI development that enhances human well‑being over AI that maximizes economic productivity as we approach 2050?"
