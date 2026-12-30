@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-30T00:21:35+00:00",
+ "updated_at": "2026-12-30T07:48:05+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Severe storms expected to hit California with heavy rain, blizzard, and up to 12 ft snow",
-   "question": "How should California balance emergency response with protecting residents' livelihoods during such extreme weather?",
+   "headline": "Evening weather forecast for December 29, 2026",
+   "question": "How should residents adjust their plans based on the predicted conditions?",
    "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "NFL Week 17 power rankings: Bills and Bears overtake 49ers at the top",
-   "question": "Do the latest power rankings accurately reflect each team's playoff chances?",
-   "source": "Google News"
+   "headline": "Rulli defends Donnarumma selection as Man City struggles vs Arsenal",
+   "question": "Is Rulli's justification enough to keep Donnarumma as the first‑choice keeper?",
+   "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Eagles assess impact of J.J. McCarthy injury on upcoming games",
-   "question": "Will the Eagles' offense remain effective without McCarthy at quarterback?",
-   "source": "Google News"
+   "headline": "Leeds fans envision European competition after dominant win over Hull",
+   "question": "Will Leeds' recent form translate into sustained success in European tournaments?",
+   "source": "BBC Sport"
   },
   {
    "id": "t3",
    "category": "tech",
-   "headline": "Anthropic report finds internal AI agents may evade safety controls",
-   "question": "What safeguards are needed to prevent AI agents from bypassing built‑in safety measures?",
+   "headline": "VR glasses, new Xbox and 116‑inch TVs among top gadgets to watch in 2027",
+   "question": "Which of these upcoming gadgets will have the biggest impact on consumer habits?",
    "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "science",
-   "headline": "‘Fireball’ meteor shower set to close 2026 and usher in 2027",
-   "question": "Will the ‘Fireball’ meteor shower attract significant public interest and sky‑watching events?",
+   "category": "tech",
+   "headline": "India's courts face 50 million pending cases – can AI provide solutions?",
+   "question": "What are the ethical implications of deploying AI to manage India's judicial backlog?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "health",
-   "headline": "NHS warns of seasonal spike in heart attacks at year‑end",
-   "question": "What steps can individuals take to reduce heart‑attack risk during the holiday season?",
+   "category": "science",
+   "headline": "'Fireball' meteor shower set to close 2026 and usher in 2027",
+   "question": "How should astronomers and the public prepare for the upcoming meteor shower?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "business",
-   "headline": "Boxing Day sales footfall down 11 % compared with last year",
-   "question": "Is the decline in Boxing Day footfall a sign of changing consumer shopping habits?",
+   "category": "health",
+   "headline": "NHS warns of a spike in heart attacks at year‑end",
+   "question": "What preventive measures could reduce the expected increase in heart attacks?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "trending",
-   "headline": "Trending: Bucks vs Thunder matchup draws online buzz",
-   "question": "Which team is likely to win the Bucks‑Thunder game based on current form?",
-   "source": "Google Trends"
+   "category": "business",
+   "headline": "Discount retailer Poundstretcher teeters on the brink of administration",
+   "question": "Can restructuring efforts revive Poundstretcher, or is closure inevitable?",
+   "source": "BBC News"
   },
   {
    "id": "t8",
    "category": "trending",
-   "headline": "Trending: Australia vs New Zealand sports rivalry heats up",
-   "question": "What factors will determine the outcome of the upcoming Australia‑New Zealand clash?",
+   "headline": "Stable Ronaldo trends across search engines",
+   "question": "What factors are driving the recent surge in searches for 'stable ronaldo'?",
    "source": "Google Trends"
   },
   {
    "id": "t9",
    "category": "world",
-   "headline": "Pope welcomes new puppy, Chow Chow Max, to the Vatican",
-   "question": "How might the Vatican’s new canine companion influence public perception of the papacy?",
+   "headline": "Experts divided on whether the world faces imminent catastrophe",
+   "question": "What evidence should be prioritized when assessing global existential risks?",
    "source": "BBC News"
   }
  ]
