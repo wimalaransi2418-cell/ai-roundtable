@@ -1,75 +1,75 @@
 {
- "updated_at": "2026-12-30T07:48:05+00:00",
+ "updated_at": "2026-12-30T15:58:27+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Evening weather forecast for December 29, 2026",
-   "question": "How should residents adjust their plans based on the predicted conditions?",
+   "headline": "Intense atmospheric river slams California with flash flooding, snow",
+   "question": "How should California balance emergency response with long‑term climate adaptation?",
    "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "Rulli defends Donnarumma selection as Man City struggles vs Arsenal",
-   "question": "Is Rulli's justification enough to keep Donnarumma as the first‑choice keeper?",
-   "source": "BBC Sport"
+   "headline": "NFL Power Rankings: Week 17 Edition",
+   "question": "Do the current power rankings accurately reflect team performance heading into playoffs?",
+   "source": "Google News"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Leeds fans envision European competition after dominant win over Hull",
-   "question": "Will Leeds' recent form translate into sustained success in European tournaments?",
-   "source": "BBC Sport"
+   "headline": "Inside Georgia coach Kirby Smart's viral pregame speeches",
+   "question": "Are motivational speeches a key factor in a team's success or just hype?",
+   "source": "Google News"
   },
   {
    "id": "t3",
    "category": "tech",
-   "headline": "VR glasses, new Xbox and 116‑inch TVs among top gadgets to watch in 2027",
-   "question": "Which of these upcoming gadgets will have the biggest impact on consumer habits?",
+   "headline": "VR glasses, new Xbox and 116‑inch TVs: top gadgets to watch in 2027",
+   "question": "Will these upcoming gadgets reshape consumer habits more than previous tech cycles?",
    "source": "BBC News"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "India's courts face 50 million pending cases – can AI provide solutions?",
-   "question": "What are the ethical implications of deploying AI to manage India's judicial backlog?",
+   "headline": "Indian courts face 50 million pending cases – can AI help?",
+   "question": "Can AI reliably reduce case backlogs without compromising legal fairness?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "science",
-   "headline": "'Fireball' meteor shower set to close 2026 and usher in 2027",
-   "question": "How should astronomers and the public prepare for the upcoming meteor shower?",
+   "category": "tech",
+   "headline": "China warns of global economic chaos over US chip law",
+   "question": "How might US chip export restrictions impact the global tech supply chain?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "health",
-   "headline": "NHS warns of a spike in heart attacks at year‑end",
-   "question": "What preventive measures could reduce the expected increase in heart attacks?",
+   "category": "science",
+   "headline": "'Fireball' meteor shower to end the year and start 2027",
+   "question": "What are the potential scientific benefits of observing the Fireball meteor shower?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "business",
-   "headline": "Discount retailer Poundstretcher teeters on the brink of administration",
-   "question": "Can restructuring efforts revive Poundstretcher, or is closure inevitable?",
+   "category": "health",
+   "headline": "NHS warns of end‑of‑year heart attack spike",
+   "question": "What preventive measures could most effectively reduce the seasonal heart‑attack rise?",
    "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "trending",
-   "headline": "Stable Ronaldo trends across search engines",
-   "question": "What factors are driving the recent surge in searches for 'stable ronaldo'?",
-   "source": "Google Trends"
+   "category": "business",
+   "headline": "Discount retailer Poundstretcher on brink of administration",
+   "question": "Can Poundstretcher restructure quickly enough to avoid liquidation?",
+   "source": "BBC News"
   },
   {
    "id": "t9",
-   "category": "world",
-   "headline": "Experts divided on whether the world faces imminent catastrophe",
-   "question": "What evidence should be prioritized when assessing global existential risks?",
-   "source": "BBC News"
+   "category": "trending",
+   "headline": "Palantir stock trends amid market volatility",
+   "question": "Is Palantir a viable long‑term investment given recent market swings?",
+   "source": "Google Trends"
   }
  ]
 }
