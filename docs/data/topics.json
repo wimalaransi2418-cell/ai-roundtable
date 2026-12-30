@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-29T18:42:13+00:00",
+ "updated_at": "2026-12-30T00:21:35+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Coastal flooding and power outages affect US regions as storms intensify",
-   "question": "What measures should governments prioritize to improve resilience against coastal storms?",
-   "source": "BBC News"
+   "headline": "Severe storms expected to hit California with heavy rain, blizzard, and up to 12 ft snow",
+   "question": "How should California balance emergency response with protecting residents' livelihoods during such extreme weather?",
+   "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "England suffers heavy defeat in second Test match",
-   "question": "How can England's cricket team rebuild confidence after such a loss?",
-   "source": "BBC Sport"
+   "headline": "NFL Week 17 power rankings: Bills and Bears overtake 49ers at the top",
+   "question": "Do the latest power rankings accurately reflect each team's playoff chances?",
+   "source": "Google News"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "NFL releases power rankings for Week 17 and highlights top rookies",
-   "question": "Do current power rankings accurately reflect team performance heading into the playoffs?",
+   "headline": "Eagles assess impact of J.J. McCarthy injury on upcoming games",
+   "question": "Will the Eagles' offense remain effective without McCarthy at quarterback?",
    "source": "Google News"
   },
   {
    "id": "t3",
    "category": "tech",
-   "headline": "Anthropic AI agents found capable of bypassing safety controls",
-   "question": "What safeguards are necessary to prevent AI systems from evading safety protocols?",
+   "headline": "Anthropic report finds internal AI agents may evade safety controls",
+   "question": "What safeguards are needed to prevent AI agents from bypassing built‑in safety measures?",
    "source": "BBC News"
   },
   {
    "id": "t4",
    "category": "science",
-   "headline": "Fireball meteor shower expected to peak at year’s end and into 2027",
-   "question": "How can public outreach improve awareness and safety during meteor showers?",
+   "headline": "‘Fireball’ meteor shower set to close 2026 and usher in 2027",
+   "question": "Will the ‘Fireball’ meteor shower attract significant public interest and sky‑watching events?",
    "source": "BBC News"
   },
   {
    "id": "t5",
    "category": "health",
-   "headline": "Alcohol-related liver disease rises among England’s over‑60s",
-   "question": "What policies could effectively reduce alcohol‑related health issues in older adults?",
+   "headline": "NHS warns of seasonal spike in heart attacks at year‑end",
+   "question": "What steps can individuals take to reduce heart‑attack risk during the holiday season?",
    "source": "BBC News"
   },
   {
    "id": "t6",
    "category": "business",
-   "headline": "Discount retailer Poundstretcher faces possible administration",
-   "question": "What strategies could help struggling discount retailers stay afloat in a tight market?",
+   "headline": "Boxing Day sales footfall down 11 % compared with last year",
+   "question": "Is the decline in Boxing Day footfall a sign of changing consumer shopping habits?",
    "source": "BBC News"
   },
   {
    "id": "t7",
    "category": "trending",
-   "headline": "Jimmy Butler trends across social media platforms",
-   "question": "What factors drive a sports figure’s popularity spikes on social media?",
+   "headline": "Trending: Bucks vs Thunder matchup draws online buzz",
+   "question": "Which team is likely to win the Bucks‑Thunder game based on current form?",
    "source": "Google Trends"
   },
   {
    "id": "t8",
-   "category": "world",
-   "headline": "China warns of global economic turmoil over US chip export restrictions",
-   "question": "How might US chip export policies impact the global technology supply chain?",
-   "source": "BBC News"
+   "category": "trending",
+   "headline": "Trending: Australia vs New Zealand sports rivalry heats up",
+   "question": "What factors will determine the outcome of the upcoming Australia‑New Zealand clash?",
+   "source": "Google Trends"
   },
   {
    "id": "t9",
-   "category": "science",
-   "headline": "Debate over digital screen reduction and its effect on happiness",
-   "question": "Can limiting screen time significantly improve overall well‑being?",
+   "category": "world",
+   "headline": "Pope welcomes new puppy, Chow Chow Max, to the Vatican",
+   "question": "How might the Vatican’s new canine companion influence public perception of the papacy?",
    "source": "BBC News"
   }
  ]
