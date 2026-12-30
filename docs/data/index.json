@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261230-1025",
+   "started_at": "2026-12-30T10:25:11+00:00",
+   "question_en": "Should employers require job candidates to grant full‑disk access to their personal computers for coding assessments?"
+  },
+  {
    "id": "20261229-2146",
    "started_at": "2026-12-29T21:46:46+00:00",
    "question_en": "Should the release of ultra‑compact, high‑performance AI models such as Marlin‑4B be unrestricted, balancing democratization of AI against potential misuse?"

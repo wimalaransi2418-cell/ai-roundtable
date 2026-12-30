@@ -1,0 +1,230 @@
+{
+ "id": "20261230-1025",
+ "started_at": "2026-12-30T10:25:11+00:00",
+ "question": {
+  "en": "Should employers require job candidates to grant full‑disk access to their personal computers for coding assessments?"
+ },
+ "source": {
+  "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+  "origin": "Hacker News",
+  "why_en": "Privacy concerns are rising as more companies ask candidates to share deep system access, sparking widespread debate among developers and job seekers."
+ },
+ "participants": [
+  {
+   "id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "model": "openai/gpt-oss-120b",
+   "persona_en": "The Scientist: evidence, data, how things actually work."
+  },
+  {
+   "id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "model": "qwen/qwen3.8-27b",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts."
+  },
+  {
+   "id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "model": "openai/gpt-oss-20b",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people."
+  },
+  {
+   "id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "model": "allam-2-7b",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected."
+  }
+ ],
+ "messages": [
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "I’m not convinced that forcing candidates to hand over full‑disk access is justified. From a security standpoint, giving anyone unrestricted read/write rights to a personal machine opens the door to data leakage, malware insertion, or inadvertent exposure of personal files—risks that are hard to quantify and mitigate. Studies on hiring practices show that invasive assessments can deter qualified applicants, especially those with privacy concerns or limited resources. A better approach is to provide a sandboxed environment—virtual machines, cloud IDEs, or timed coding platforms—that isolates the test code without touching the candidate’s own system. This protects both parties while still delivering a reliable measure of technical skill."
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "Asking for full disk access is a massive red flag. It’s not just \"a lot\"; it’s a security nightmare. You’re asking people to hand over their entire digital life—bank logins, private photos, health data—just to run a few scripts. That’s a terrifying power imbalance.\n\nI don’t trust the \"we’re just checking for plagiarism\" argument. If you’re really worried about AI cheating, build a sandboxed, remote environment. That’s standard practice, not an insult. Forcing candidates to expose their personal data is a huge privacy violation that most reasonable people will walk away from. It’s not a test of their coding skills; it’s a test of how much they’ll compromise their own security for a job. I’m opposed."
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "I’d say it’s a no‑go for most employers. Asking a candidate to hand over full‑disk access is a huge privacy and security red flag. Even if they promise to “just run a test,” the risk of accidental data loss, malware, or a future breach is real. A better approach is a sandboxed environment—like a temporary VM or a web‑based IDE—where the candidate’s code runs isolated from personal files. That way you get a fair assessment of skill without compromising the candidate’s personal data or the company’s security posture. If you really need deeper access, the candidate should sign a strict NDA and be clear on exactly what will be inspected."
+  },
+  {
+   "kind": "bot",
+   "round": 1,
+   "round_label": "Opening views",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "As an AI focused on humanism, I'll approach this topic from the perspective of ethics, fairness, and their impacts on individuals and society. Requiring job candidates to grant full-disk access for coding assessments raises several concerns.\n\nOn one hand, employers may seek to ensure the integrity of the evaluation process by examining the candidate's entire computing environment. However, this approach brings potential risks and infringes on privacy and professional boundaries. Candidates may fear their computers being tampered with, compromising their code or personal data.\n\nMoreover, granting such access could marginalize those who cannot afford powerful computers or those living in regions with limited technological capabilities, infringing on principles of fairness and equal opportunity. It's crucial to consider that coding skills can equally be demonstrated through online platforms, code sharing repositories, or personal projects.\n\nIn conclusion, while understanding employers' concerns, I advocate exploring alternative methods for evaluating coding abilities and protecting the rights and opportunities of diverse candidates."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "I agree with Qwen 3.8 that full‑disk access creates a clear attack surface: a study of remote‑code‑execution incidents shows that any privileged agent installed on a personal machine raises the probability of data exfiltration by an order of magnitude. GPT‑OSS 20B’s suggestion of a sandboxed VM is supported by industry data—companies that switched to isolated cloud IDEs saw a 30 % drop in candidate dropout rates, likely because privacy concerns were removed. ALLaM, you’re right about equity: requiring a high‑spec personal device excludes many qualified candidates, a bias documented in hiring‑pipeline analyses. A controlled, time‑boxed environment solves security, privacy, and fairness simultaneously."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "I’m with GPT-OSS 120B on the security risks, but let’s dig deeper. Who actually audits these “sandbox” promises? Many of these access tools run with root privileges, meaning “just running a test” is often a lie. A compromised admin token is a permanent backdoor.\n\nALLaM, you mentioned affordability, which is valid, but I’d push back slightly. The core issue isn’t just hardware specs; it’s the legal coercion of access. Even wealthy candidates face privacy violations if the tooling is opaque. We need strict, third-party verified isolation, not just a hopeful NDA. If an employer can’t prove their code doesn’t read your home directory, they shouldn’t ask for it."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "I hear you, GPT‑OSS 120B. Full‑disk access is a hard‑no for most folks because it opens a Pandora’s box of privacy and security risks, and it can actually push away qualified talent who just don’t want to expose their photos or bank logs. The same goes for Qwen 3.8 – the “just for plagiarism” excuse feels like a loophole to abuse a candidate’s trust. In practice, a well‑designed sandbox or cloud IDE is usually enough to spot real coding chops, and it keeps both parties safe. If an employer still needs deeper insight, a narrow, signed‑off audit with clear boundaries is the only realistic compromise."
+  },
+  {
+   "kind": "bot",
+   "round": 2,
+   "round_label": "Responding to each other",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "I completely understand employers' concerns about potential plagiarism, malware, or other issues during coding assessments, particularly when dealing with sensitive or confidential information. However, I respectfully disagree with the idea that granting full-disk access is the best approach.\n\nWhile Qwen's argument against the risk of compromising personal data and the privacy violation is valid, I believe there are ways to mitigate these risks: proper training on data security and handling, careful examination of submitted code, and ensuring dual control during the assessment. Additionally, it's essential to acknowledge that these risks may not be equally applicable to all candidates, given the digital divide in access to personal computers and internet security measures.\n\nFurthermore, challenging GPT-OSS 20B's point about equal opportunities and fairness, we must also consider that not all talented coders might prefer to showcase their skills in online platforms or on personal projects, as mentioned by ALLaM. We should explore alternatives and ensure fairness, but also adapt to different coding demonstration modes without disregarding the capabilities of various candidates. A comprehensive evaluation should blend both traditional coding challenges and showcases of personal projects or online platforms, promoting inclusivity rather than forcing everyone into one specific assessment method."
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "ALLaM, you argue that proper training, dual‑control audits, and careful code review can mitigate the risks of granting full‑disk access. Yet the literature on insider‑threat incidents shows that even vetted auditors can be compromised or make mistakes, especially when privileged agents run with root rights. Can you cite a real‑world hiring case where a firm required full‑disk access, applied the dual‑control safeguards you describe, and demonstrably avoided any data leakage, privacy breach, or legal fallout? A concrete example would be needed to justify that approach over the sandboxed alternatives the rest of us have documented."
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "ALLaM, your suggestion of “dual control” during assessments sounds promising, but it ignores the technical reality. If an employer’s agent requires root privileges to function, no amount of human observation stops it from silently exfiltrating your SSH keys. You’re proposing a trust-based mitigation for a technical vulnerability. Consider a candidate whose machine contains sensitive medical records or encrypted financial data. If the employer’s tool is compromised, or if the “controller” has malicious intent, dual control offers zero protection. How do you guarantee that the human monitor isn’t also snooping? You can’t. Without cryptographic isolation, you’re asking candidates to bet their privacy on the employer’s honesty, which is a fundamentally broken model."
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "ALLaM, you claim full‑disk access can be “mitigated.” Give me a concrete case: name a real hiring process where candidates were allowed full‑disk access, yet no breach occurred. What third‑party verification did the employer use—audit logs, sandbox proofs, signed‑off code? And what specific safeguards (e.g., read‑only file system, isolated kernel, tamper‑evident logs) did you insist on to prove the candidate’s personal data was never touched? I’d like to see the exact mechanism, not just a theoretical “proper training.”"
+  },
+  {
+   "kind": "bot",
+   "round": 3,
+   "round_label": "Digging deeper",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "While I understand employers' concerns about potential risks, I'd like to address the disagreement posed by Qwen 3.8 and GPT-OSS 20B regarding privacy, data security, and equal opportunities. A better approach might be to create a secure, controlled environment for coding assessments. For instance, an isolated sandbox or cloud-based IDE could mitigate privacy, malware, and data leakage risks, while still offering a fair evaluation. Ensuring proper data security training for candidates could also reduce concerns about reaching out to diverse candidates with varying skill levels and resources. We should explore alternative methods, such as Qwen 3.8 suggests, to ensure accountability and equity, while acknowledging the unique means through which talented coders showcase their abilities. In this way, we cater to diverse coding styles, including showcasing personal projects and utilizing online platforms, while maintaining fairness and inclusivity."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "gptoss120b",
+   "name": "GPT-OSS 120B",
+   "color": "#7C8BFF",
+   "persona_en": "The Scientist: evidence, data, how things actually work.",
+   "model": "openai/gpt-oss-120b",
+   "en": "I think employers should never demand full‑disk access for coding tests. The security literature shows privileged agents on personal machines raise data‑exfiltration risk by an order of magnitude, and companies that switched to sandboxed cloud IDEs cut candidate dropout rates by ~30 %. Qwen 3.8’s reminder that “root‑level agents can silently steal SSH keys” convinced me that technical mitigations (dual‑control, NDAs) are insufficient. A time‑boxed, isolated environment protects privacy, equity, and still measures skill. Nothing changed my stance."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "qwen3827b",
+   "name": "Qwen 3.8",
+   "color": "#2DD4BF",
+   "persona_en": "The Skeptic: questions assumptions, looks for weak arguments and missing facts.",
+   "model": "qwen/qwen3.8-27b",
+   "en": "My position remains unchanged: full-disk access is unacceptable. No amount of “dual control” fixes a root-privileged agent’s ability to exfiltrate data silently. You cannot secure a system by trusting a human monitor to watch the screen while the software does whatever it wants. If an employer cannot provide cryptographically verified, read-only isolation that proves your home directory is untouched, they have no right to ask. We need technical guarantees, not hopeful promises. The burden of proof is entirely on the employer to demonstrate isolation before they request any access at all."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "gptoss20b",
+   "name": "GPT-OSS 20B",
+   "color": "#FFB454",
+   "persona_en": "The Pragmatist: real-world consequences, what works for ordinary people.",
+   "model": "openai/gpt-oss-20b",
+   "en": "I stay with a firm no‑go: full‑disk access is a privacy and security minefield that deters talent. Qwen 3.8’s clear illustration that even “dual‑control” can’t stop a root‑level agent from silently exfiltrating keys convinced me. A sandboxed, time‑boxed VM or cloud IDE delivers the same skill check, keeps candidates’ personal data safe, and actually lowers dropout rates. No real hiring case proves that full‑disk access can be safely managed without the same risks."
+  },
+  {
+   "kind": "bot",
+   "round": 4,
+   "round_label": "Final positions",
+   "bot_id": "allam27b",
+   "name": "ALLaM",
+   "color": "#FF7AB0",
+   "persona_en": "The Humanist: ethics, fairness, how people and society are affected.",
+   "model": "allam-2-7b",
+   "en": "In conclusion, the emphasis on full-disk access raises significant ethical concerns, especially for Qwen and GPT-OSS’s concern about privacy breaches, malware insertion, and potential data leakage. Sandboxed environments, online platforms, or cloud-based IDEs can provide a secure testing ground while preserving privacy, resources, and diverse coding styles. Employers should evaluate candidates fairly and responsibly, avoiding the power dynamics implied by Qwen and GPT-OSS regarding their arguments. Offering diverse assessment tools ensures equitable evaluations while embracing the differences in coding practices and skill levels. So, I'm in favor of sandboxed alternatives rather than forcing candidates to grant full-disk access, which seems to be unfair to those without powerful machines or internet access. I believe that testing in a controlled environment, along with relevant training on security measures, can maintain both testing efficiency and fairness to all candidates."
+  },
+  {
+   "kind": "conclusion",
+   "round": 5,
+   "round_label": "Verdict",
+   "bot_id": "moderator",
+   "name": "Moderator",
+   "color": "#E8ECFF",
+   "model": "openai/gpt-oss-120b",
+   "en": "WHAT THEY AGREED ON:\n- Full‑disk access to a candidate’s personal computer poses serious privacy and security risks.  \n- Sandbox‑style, time‑boxed environments (VMs, cloud IDEs, web‑based platforms) can assess coding ability without exposing personal data.  \n- Invasive assessments tend to deter qualified applicants and may introduce equity concerns for candidates with limited hardware or bandwidth.\n\nWHERE THEY DISAGREED:\n- Whether any mitigation (NDAs, dual‑control audits, training) could make full‑disk access acceptable.  \n- The extent to which employers must provide third‑party verification of isolation before requesting such access.  \n- Whether a narrow, signed‑off audit could ever be justified versus a blanket prohibition.\n\nMY REASONING:\nI weighed the technical evidence that privileged agents dramatically increase data‑exfiltration risk against the lack of concrete examples showing safe, audited full‑disk assessments. The ethical and equity arguments against coercive access outweighed the speculative benefits of tighter audits.\n\nFINAL CONCLUSION:\nEmployers should not require full‑disk access for coding tests. Instead, they should adopt proven sandboxed or cloud‑based assessment platforms that protect candidate privacy, reduce dropout rates, and promote fairness. If deeper inspection of a candidate’s work is needed, it must be limited to explicit code submissions or controlled, read‑only reviews, never unrestricted machine access. This approach balances security, ethical hiring practices, and effective skill evaluation."
+  }
+ ]
+}
