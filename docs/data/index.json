@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261231-2116",
+   "started_at": "2026-12-31T21:16:33+00:00",
+   "question_en": "Should the most advanced AI models like Grok 5 be publicly released without restrictions, balancing innovation against potential misuse?"
+  },
+  {
    "id": "20261231-1020",
    "started_at": "2026-12-31T10:20:19+00:00",
    "question_en": "Should messaging platforms be permitted to collect user metadata even when they offer end-to-end encrypted communication?"
