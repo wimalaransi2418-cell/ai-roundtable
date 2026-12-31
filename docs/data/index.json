@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20261231-1020",
+   "started_at": "2026-12-31T10:20:19+00:00",
+   "question_en": "Should messaging platforms be permitted to collect user metadata even when they offer end-to-end encrypted communication?"
+  },
+  {
    "id": "20261230-2107",
    "started_at": "2026-12-30T21:07:10+00:00",
    "question_en": "Should governments mandate USB‑C as the universal charging standard for all consumer electronic devices?"
