@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-31T10:31:41+00:00",
+ "updated_at": "2026-12-31T18:35:15+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Quiet close to 2026: Clear skies and chilly cheers for the New Year",
-   "question": "How might the calm start to 2027 shape public expectations for the year’s weather?",
+   "headline": "Potentially catastrophic New Year’s storm threatens southern California",
+   "question": "How should authorities balance emergency warnings with avoiding public panic during severe storms?",
    "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "Why Man Utd's January agenda hangs on Rashford's future",
-   "question": "Should Manchester United prioritize Rashford's development over immediate results?",
+   "headline": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
+   "question": "Will signing a 16‑year‑old talent like Gabriel benefit Real Madrid's long‑term squad development?",
    "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "49ers lead NFL with 10 Pro Bowl picks; Panthers among seven teams shut out",
-   "question": "Do the Pro Bowl selections accurately reflect the season’s top performers?",
-   "source": "Google News"
+   "headline": "Everton aiming to have new owners by summer 2027",
+   "question": "What impact could new ownership have on Everton's performance and financial stability?",
+   "source": "BBC Sport"
   },
   {
    "id": "t3",
    "category": "tech",
    "headline": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-   "question": "Is the $500 million settlement sufficient to address child‑safety concerns on Snapchat?",
+   "question": "Is a $500 million settlement sufficient to ensure child safety on Snapchat's platform?",
    "source": "BBC News"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "Google says cutting‑edge AI code stolen in Christmas hack",
-   "question": "What steps should companies take to protect AI code from theft?",
+   "headline": "Google says cutting-edge AI code stolen in Christmas hack",
+   "question": "What steps should companies take to protect AI code from theft in an increasingly digital world?",
    "source": "BBC News"
   },
   {
    "id": "t5",
    "category": "science",
-   "headline": "Record rainfall and summer heatwaves, NI's weather in 2026",
-   "question": "How will record rainfall and heatwaves impact Northern Ireland’s infrastructure?",
+   "headline": "England's record-breaking coastal path facing rerouting in battle with sea",
+   "question": "Should the coastal path be rerouted to preserve the environment, even if it limits public access?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "science",
-   "headline": "How raising cows taught city school kids about their food",
-   "question": "Can hands‑on farming projects effectively improve children’s understanding of food sources?",
+   "category": "health",
+   "headline": "Be vigilant for end-of-year heart attack spike, NHS warns",
+   "question": "What measures can the NHS implement to reduce the seasonal rise in heart attacks?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "health",
-   "headline": "Alcohol‑related liver disease rises among England's over‑60s, straining hospitals",
-   "question": "What policies could reduce the rise of alcohol‑related liver disease among older adults?",
+   "category": "business",
+   "headline": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+   "question": "How can the UK address rising energy costs while preventing blackouts?",
    "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "health",
-   "headline": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
-   "question": "Will the dip in flu cases hold through the holidays, or could a resurgence occur?",
-   "source": "BBC News"
+   "category": "trending",
+   "headline": "Tim Walz trending: why the name is surging in searches",
+   "question": "What factors are driving the recent surge in searches for Tim Walz?",
+   "source": "Google Trends"
   },
   {
    "id": "t9",
    "category": "business",
-   "headline": "Woolworths says cyber‑attack cost the Australian supermarket giant $647m",
-   "question": "How can large retailers better defend against costly cyber‑attacks in the future?",
+   "headline": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+   "question": "How can a single executive mistake affect a major brand's reputation and sales?",
    "source": "BBC News"
   }
  ]
