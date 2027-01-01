@@ -1,75 +1,75 @@
 {
- "updated_at": "2027-01-01T08:01:30+00:00",
+ "updated_at": "2027-01-01T16:33:56+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Rose Parade pushed to Saturday as weather forces first‑ever postponement",
-   "question": "Should major public events be rescheduled due to unpredictable weather risks?",
+   "headline": "Global weather updates: latest conditions and forecasts",
+   "question": "How should governments balance immediate disaster response with long‑term climate resilience planning?",
    "source": "Google News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "Real Madrid agree to sign Gabriel, 16, on three‑year deal",
-   "question": "Is signing a 16‑year‑old talent a wise long‑term strategy for top clubs?",
+   "headline": "Debate over the perceived weakness of the current ATP era",
+   "question": "Is the ATP tour truly experiencing a decline in competition, or are perceptions skewed by media narratives?",
    "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Everton to open talks with Espanyol striker Fernandez",
-   "question": "Will Everton's pursuit of Fernandez improve their chances of promotion?",
+   "headline": "Prospects for a new champion at the 2027 Rugby World Cup",
+   "question": "Will emerging rugby nations be able to challenge traditional powerhouses by 2027?",
    "source": "BBC Sport"
   },
   {
    "id": "t3",
-   "category": "tech",
-   "headline": "Google says cutting‑edge AI code stolen in Christmas hack",
-   "question": "What steps should companies take to protect advanced AI code from cyber theft?",
+   "category": "world",
+   "headline": "World celebrates New Year with spectacular global festivities",
+   "question": "Do large‑scale New Year celebrations contribute positively to cultural unity despite environmental costs?",
    "source": "BBC News"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "VR glasses, new Xbox and 116‑inch TVs – five gadgets to watch in 2027",
-   "question": "Which of these upcoming gadgets will have the biggest impact on consumer tech?",
+   "headline": "Google reports theft of advanced AI code in a holiday‑season hack",
+   "question": "What measures can tech companies take to better protect proprietary AI research from cyber‑theft?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "science",
-   "headline": "Meteor shower to light up sky",
-   "question": "How can public outreach maximize interest in the upcoming meteor shower?",
+   "category": "tech",
+   "headline": "Five upcoming gadgets to watch in 2027: VR glasses, new Xbox, 116‑inch TV",
+   "question": "Will the rapid rollout of immersive tech like VR glasses reshape everyday consumer behavior?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "health",
-   "headline": "Lifelong smoking ban for under‑18s starts in UK",
-   "question": "Will banning smoking for under‑18s effectively reduce future health issues?",
+   "category": "science",
+   "headline": "Upcoming meteor shower expected to brighten night skies",
+   "question": "How can public interest in meteor showers be leveraged to promote broader astronomy education?",
    "source": "BBC News"
   },
   {
    "id": "t7",
    "category": "health",
-   "headline": "New year flu surge possible after Christmas meet‑ups, despite fall in cases",
-   "question": "Should health officials issue stronger warnings for post‑holiday flu risks?",
+   "headline": "Experts warn of possible flu surge after holiday gatherings",
+   "question": "Should public health agencies recommend continued mask use during winter holidays to curb flu spread?",
    "source": "BBC News"
   },
   {
    "id": "t8",
    "category": "business",
-   "headline": "Household energy bills forecast to fall in spring – but by just 1%",
-   "question": "Is a 1% reduction in energy bills enough to ease household financial pressure?",
+   "headline": "Energy price cap rises 26%, increasing bills for millions",
+   "question": "Are price cap hikes the most effective way to manage energy affordability, or should alternative subsidies be considered?",
    "source": "BBC News"
   },
   {
    "id": "t9",
-   "category": "business",
-   "headline": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-   "question": "What policies are most effective to prevent blackouts amid rising energy costs?",
-   "source": "BBC News"
+   "category": "trending",
+   "headline": "Notre Dame football schedule released for upcoming season",
+   "question": "How will Notre Dame's new schedule impact its chances for a playoff berth?",
+   "source": "Google Trends"
   }
  ]
 }
