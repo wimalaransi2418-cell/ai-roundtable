@@ -1,75 +1,75 @@
 {
- "updated_at": "2027-01-01T00:15:15+00:00",
+ "updated_at": "2027-01-01T08:01:30+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "world",
-   "headline": "Russia and Ukraine exchange prisoners amid new‑year ceasefire",
-   "question": "Will the prisoner exchange lead to a lasting reduction in hostilities?",
-   "source": "BBC News"
+   "category": "weather",
+   "headline": "Rose Parade pushed to Saturday as weather forces first‑ever postponement",
+   "question": "Should major public events be rescheduled due to unpredictable weather risks?",
+   "source": "Google News"
   },
   {
    "id": "t1",
-   "category": "weather",
-   "headline": "Rose Parade postponed to Saturday due to unprecedented weather",
-   "question": "How should organizers balance tradition with safety in extreme weather events?",
-   "source": "Google News"
+   "category": "sports",
+   "headline": "Real Madrid agree to sign Gabriel, 16, on three‑year deal",
+   "question": "Is signing a 16‑year‑old talent a wise long‑term strategy for top clubs?",
+   "source": "BBC Sport"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "NFL Week 17 predictions: potential upsets and score forecasts",
-   "question": "Which teams are most likely to pull off surprise wins in Week 17?",
-   "source": "Google News"
+   "headline": "Everton to open talks with Espanyol striker Fernandez",
+   "question": "Will Everton's pursuit of Fernandez improve their chances of promotion?",
+   "source": "BBC Sport"
   },
   {
    "id": "t3",
-   "category": "sports",
-   "headline": "Ravens vs Bengals game preview: pundits' predictions and key matchups",
-   "question": "What factors will most influence the outcome of the Ravens‑Bengals matchup?",
-   "source": "Google News"
+   "category": "tech",
+   "headline": "Google says cutting‑edge AI code stolen in Christmas hack",
+   "question": "What steps should companies take to protect advanced AI code from cyber theft?",
+   "source": "BBC News"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "Snapchat parent agrees to up to $500 million US child‑safety settlement",
-   "question": "Will the settlement meaningfully improve child safety on the platform?",
-   "source": "BBC News"
-  },
-  {
-   "id": "t5",
-   "category": "tech",
-   "headline": "Top five gadgets to watch in 2027: VR glasses, new Xbox, 116‑inch TV",
+   "headline": "VR glasses, new Xbox and 116‑inch TVs – five gadgets to watch in 2027",
    "question": "Which of these upcoming gadgets will have the biggest impact on consumer tech?",
    "source": "BBC News"
   },
   {
-   "id": "t6",
+   "id": "t5",
    "category": "science",
-   "headline": "England's record‑breaking coastal path faces rerouting due to sea erosion",
-   "question": "Is rerouting the coastal path the best solution to protect it from rising seas?",
+   "headline": "Meteor shower to light up sky",
+   "question": "How can public outreach maximize interest in the upcoming meteor shower?",
+   "source": "BBC News"
+  },
+  {
+   "id": "t6",
+   "category": "health",
+   "headline": "Lifelong smoking ban for under‑18s starts in UK",
+   "question": "Will banning smoking for under‑18s effectively reduce future health issues?",
    "source": "BBC News"
   },
   {
    "id": "t7",
    "category": "health",
-   "headline": "NHS warns of possible end‑of‑year heart‑attack spike",
-   "question": "What steps can individuals take to reduce heart‑attack risk during the holiday season?",
+   "headline": "New year flu surge possible after Christmas meet‑ups, despite fall in cases",
+   "question": "Should health officials issue stronger warnings for post‑holiday flu risks?",
    "source": "BBC News"
   },
   {
    "id": "t8",
    "category": "business",
-   "headline": "Britain's energy sector battles rising costs and blackout fears",
-   "question": "Can the UK secure reliable power without sharply increasing consumer bills?",
+   "headline": "Household energy bills forecast to fall in spring – but by just 1%",
+   "question": "Is a 1% reduction in energy bills enough to ease household financial pressure?",
    "source": "BBC News"
   },
   {
    "id": "t9",
-   "category": "trending",
-   "headline": "Best movies currently streaming on Netflix",
-   "question": "Which Netflix titles offer the most compelling storytelling right now?",
-   "source": "Google Trends"
+   "category": "business",
+   "headline": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+   "question": "What policies are most effective to prevent blackouts amid rising energy costs?",
+   "source": "BBC News"
   }
  ]
 }
