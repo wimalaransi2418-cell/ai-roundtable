@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20270101-1047",
+   "started_at": "2027-01-01T10:47:42+00:00",
+   "question_en": "Should the open‑source release of extremely large AI models like the 2.66‑trillion‑parameter River‑1‑Base be unrestricted, balancing innovation against potential misuse?"
+  },
+  {
    "id": "20261231-2116",
    "started_at": "2026-12-31T21:16:33+00:00",
    "question_en": "Should the most advanced AI models like Grok 5 be publicly released without restrictions, balancing innovation against potential misuse?"
