@@ -1,75 +1,75 @@
 {
- "updated_at": "2027-01-01T16:33:56+00:00",
+ "updated_at": "2027-01-01T22:38:44+00:00",
  "items": [
   {
    "id": "t0",
    "category": "weather",
-   "headline": "Global weather updates: latest conditions and forecasts",
-   "question": "How should governments balance immediate disaster response with long‑term climate resilience planning?",
-   "source": "Google News"
+   "headline": "Tornado and heavy rain disrupt Los Angeles, Rose Bowl postponed",
+   "question": "Should cities invest more in resilient infrastructure to handle sudden severe weather events?",
+   "source": "BBC News"
   },
   {
    "id": "t1",
    "category": "sports",
-   "headline": "Debate over the perceived weakness of the current ATP era",
-   "question": "Is the ATP tour truly experiencing a decline in competition, or are perceptions skewed by media narratives?",
-   "source": "BBC Sport"
+   "headline": "BYU vs Georgia: College Football Playoff quarterfinal live updates",
+   "question": "Is the current playoff format the best way to determine the national champion?",
+   "source": "Google News"
   },
   {
    "id": "t2",
    "category": "sports",
-   "headline": "Prospects for a new champion at the 2027 Rugby World Cup",
-   "question": "Will emerging rugby nations be able to challenge traditional powerhouses by 2027?",
-   "source": "BBC Sport"
+   "headline": "NBA power rankings: Lakers and Warriors rise in early 2027",
+   "question": "Do power rankings accurately reflect team performance or just hype?",
+   "source": "Google News"
   },
   {
    "id": "t3",
    "category": "world",
-   "headline": "World celebrates New Year with spectacular global festivities",
-   "question": "Do large‑scale New Year celebrations contribute positively to cultural unity despite environmental costs?",
+   "headline": "World celebrates New Year with spectacular fireworks and festivities",
+   "question": "Are large‑scale New Year celebrations worth the environmental impact?",
    "source": "BBC News"
   },
   {
    "id": "t4",
    "category": "tech",
-   "headline": "Google reports theft of advanced AI code in a holiday‑season hack",
-   "question": "What measures can tech companies take to better protect proprietary AI research from cyber‑theft?",
+   "headline": "Google reports cutting‑edge AI code stolen in Christmas‑time hack",
+   "question": "What stronger measures should tech companies take to protect AI research from theft?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "tech",
-   "headline": "Five upcoming gadgets to watch in 2027: VR glasses, new Xbox, 116‑inch TV",
-   "question": "Will the rapid rollout of immersive tech like VR glasses reshape everyday consumer behavior?",
+   "category": "science",
+   "headline": "Meteor shower set to light up night sky this weekend",
+   "question": "Should public observatories increase outreach during meteor events?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "science",
-   "headline": "Upcoming meteor shower expected to brighten night skies",
-   "question": "How can public interest in meteor showers be leveraged to promote broader astronomy education?",
+   "category": "health",
+   "headline": "UK implements lifelong smoking ban for anyone under 18",
+   "question": "Will banning tobacco for under‑18s significantly reduce future smoking rates?",
    "source": "BBC News"
   },
   {
    "id": "t7",
-   "category": "health",
-   "headline": "Experts warn of possible flu surge after holiday gatherings",
-   "question": "Should public health agencies recommend continued mask use during winter holidays to curb flu spread?",
+   "category": "business",
+   "headline": "Energy price cap rises 26%, increasing bills for millions",
+   "question": "Are price caps an effective tool to protect consumers from energy price spikes?",
    "source": "BBC News"
   },
   {
    "id": "t8",
-   "category": "business",
-   "headline": "Energy price cap rises 26%, increasing bills for millions",
-   "question": "Are price cap hikes the most effective way to manage energy affordability, or should alternative subsidies be considered?",
-   "source": "BBC News"
+   "category": "trending",
+   "headline": "How many episodes are in the third season of 'P Valley'?",
+   "question": "Does the episode count affect viewer engagement for serialized dramas?",
+   "source": "Google Trends"
   },
   {
    "id": "t9",
-   "category": "trending",
-   "headline": "Notre Dame football schedule released for upcoming season",
-   "question": "How will Notre Dame's new schedule impact its chances for a playoff berth?",
-   "source": "Google Trends"
+   "category": "tech",
+   "headline": "Top 5 gadgets to watch in 2027: VR glasses, new Xbox, 116‑inch TV",
+   "question": "Will immersive VR devices become mainstream in everyday home entertainment?",
+   "source": "BBC News"
   }
  ]
 }
