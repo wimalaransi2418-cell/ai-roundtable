@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20270101-2138",
+   "started_at": "2027-01-01T21:38:13+00:00",
+   "question_en": "Should adaptations of beloved literary franchises like Harry Potter prioritize fidelity to the original books over creative reinterpretation?"
+  },
+  {
    "id": "20270101-1047",
    "started_at": "2027-01-01T10:47:42+00:00",
    "question_en": "Should the open‑source release of extremely large AI models like the 2.66‑trillion‑parameter River‑1‑Base be unrestricted, balancing innovation against potential misuse?"
