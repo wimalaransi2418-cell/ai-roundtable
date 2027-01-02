@@ -1,75 +1,75 @@
 {
- "updated_at": "2027-01-02T03:17:46+00:00",
+ "updated_at": "2027-01-02T11:16:22+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "world",
-   "headline": "World rings in new year with spectacular celebrations",
-   "question": "How do global New Year celebrations reflect cultural unity or differences?",
-   "source": "BBC News"
+   "category": "weather",
+   "headline": "Heavy rain and flood monitoring across Las Vegas",
+   "question": "How should authorities balance flood warnings with daily life disruptions in Las Vegas?",
+   "source": "Google News"
   },
   {
    "id": "t1",
-   "category": "tech",
-   "headline": "Woolworths says cyber‑attack cost the Australian supermarket giant $647 m",
-   "question": "What steps should large retailers take to prevent costly cyber‑attacks?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Moyes claims to understand Everton DNA, can he end the slump?",
+   "question": "Can Moyes realistically turn Everton's fortunes around this season?",
+   "source": "BBC Sport"
   },
   {
    "id": "t2",
-   "category": "tech",
-   "headline": "Google says cutting‑edge AI code stolen in Christmas hack",
-   "question": "Does the theft of AI code indicate a need for stronger international cybersecurity laws?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Raducanu returns, helps Great Britain win",
+   "question": "Will Raducanu's comeback boost Britain's prospects in upcoming tournaments?",
+   "source": "BBC Sport"
   },
   {
    "id": "t3",
    "category": "tech",
-   "headline": "VR glasses, new Xbox and 116‑inch TVs – five gadgets to watch in 2027",
-   "question": "Will the upcoming VR and ultra‑large TV gadgets reshape consumer entertainment habits?",
+   "headline": "Meta AI boss apologises for slur and calling humans 'stupid'",
+   "question": "What impact does leadership language have on public trust in AI companies?",
    "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "science",
-   "headline": "Five celestial highlights to look forward to in 2027",
-   "question": "Which of the 2027 celestial events will have the biggest impact on public interest in astronomy?",
+   "category": "tech",
+   "headline": "Google reports AI code stolen in Christmas hack",
+   "question": "What steps should tech firms take to protect proprietary AI code from cyber theft?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "weather",
-   "headline": "Storm Eric brings snow and ice to parts of the UK",
-   "question": "How should UK authorities balance public safety and infrastructure resilience during winter storms like Eric?",
+   "category": "science",
+   "headline": "Five celestial events to watch in 2027, including a solar eclipse",
+   "question": "How can public interest in upcoming celestial events be leveraged for science education?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "sports",
-   "headline": "Moyes says he knows Everton DNA – can he halt their slump?",
-   "question": "Can a manager's familiarity with a club's culture truly turn around a team's performance?",
-   "source": "BBC Sport"
-  },
-  {
-   "id": "t7",
-   "category": "sports",
-   "headline": "Arsenal's Rice called the team's 'thermostat' by Arteta",
-   "question": "Is labeling a player as a 'thermostat' effective in highlighting their influence on team dynamics?",
-   "source": "BBC Sport"
-  },
-  {
-   "id": "t8",
-   "category": "business",
-   "headline": "Energy bills rise as price cap jumps 26% for millions",
-   "question": "Are price‑cap increases justified given current energy market pressures?",
+   "category": "health",
+   "headline": "Flu surge possible after Christmas gatherings despite case decline",
+   "question": "Should health agencies promote continued flu vaccinations after the holiday season?",
    "source": "BBC News"
   },
   {
-   "id": "t9",
+   "id": "t7",
+   "category": "business",
+   "headline": "Energy bills rise as price cap jumps 26%",
+   "question": "What measures can consumers take to cope with sharply higher energy costs?",
+   "source": "BBC News"
+  },
+  {
+   "id": "t8",
    "category": "trending",
-   "headline": "Charlotte Flair trending – why is the wrestler back in the spotlight?",
-   "question": "What factors contribute to Charlotte Flair's resurgence in public attention?",
+   "headline": "AI chat",
+   "question": "How is the rise of AI chat tools reshaping online communication norms?",
    "source": "Google Trends"
+  },
+  {
+   "id": "t9",
+   "category": "science",
+   "headline": "Farming and environment face turbulent times, what's ahead?",
+   "question": "What policies are most effective for sustainable farming amid climate challenges?",
+   "source": "BBC News"
   }
  ]
 }
