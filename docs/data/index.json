@@ -1,6 +1,11 @@
 {
  "sessions": [
   {
+   "id": "20270102-0959",
+   "started_at": "2027-01-02T09:59:35+00:00",
+   "question_en": "Should AI models be permitted to autonomously invoke other AI tools in a loop, given the potential benefits and risks to control and safety?"
+  },
+  {
    "id": "20270101-2138",
    "started_at": "2027-01-01T21:38:13+00:00",
    "question_en": "Should adaptations of beloved literary franchises like Harry Potter prioritize fidelity to the original books over creative reinterpretation?"
