@@ -1,75 +1,75 @@
 {
- "updated_at": "2027-01-01T22:38:44+00:00",
+ "updated_at": "2027-01-02T03:17:46+00:00",
  "items": [
   {
    "id": "t0",
-   "category": "weather",
-   "headline": "Tornado and heavy rain disrupt Los Angeles, Rose Bowl postponed",
-   "question": "Should cities invest more in resilient infrastructure to handle sudden severe weather events?",
+   "category": "world",
+   "headline": "World rings in new year with spectacular celebrations",
+   "question": "How do global New Year celebrations reflect cultural unity or differences?",
    "source": "BBC News"
   },
   {
    "id": "t1",
-   "category": "sports",
-   "headline": "BYU vs Georgia: College Football Playoff quarterfinal live updates",
-   "question": "Is the current playoff format the best way to determine the national champion?",
-   "source": "Google News"
+   "category": "tech",
+   "headline": "Woolworths says cyber‑attack cost the Australian supermarket giant $647 m",
+   "question": "What steps should large retailers take to prevent costly cyber‑attacks?",
+   "source": "BBC News"
   },
   {
    "id": "t2",
-   "category": "sports",
-   "headline": "NBA power rankings: Lakers and Warriors rise in early 2027",
-   "question": "Do power rankings accurately reflect team performance or just hype?",
-   "source": "Google News"
+   "category": "tech",
+   "headline": "Google says cutting‑edge AI code stolen in Christmas hack",
+   "question": "Does the theft of AI code indicate a need for stronger international cybersecurity laws?",
+   "source": "BBC News"
   },
   {
    "id": "t3",
-   "category": "world",
-   "headline": "World celebrates New Year with spectacular fireworks and festivities",
-   "question": "Are large‑scale New Year celebrations worth the environmental impact?",
+   "category": "tech",
+   "headline": "VR glasses, new Xbox and 116‑inch TVs – five gadgets to watch in 2027",
+   "question": "Will the upcoming VR and ultra‑large TV gadgets reshape consumer entertainment habits?",
    "source": "BBC News"
   },
   {
    "id": "t4",
-   "category": "tech",
-   "headline": "Google reports cutting‑edge AI code stolen in Christmas‑time hack",
-   "question": "What stronger measures should tech companies take to protect AI research from theft?",
+   "category": "science",
+   "headline": "Five celestial highlights to look forward to in 2027",
+   "question": "Which of the 2027 celestial events will have the biggest impact on public interest in astronomy?",
    "source": "BBC News"
   },
   {
    "id": "t5",
-   "category": "science",
-   "headline": "Meteor shower set to light up night sky this weekend",
-   "question": "Should public observatories increase outreach during meteor events?",
+   "category": "weather",
+   "headline": "Storm Eric brings snow and ice to parts of the UK",
+   "question": "How should UK authorities balance public safety and infrastructure resilience during winter storms like Eric?",
    "source": "BBC News"
   },
   {
    "id": "t6",
-   "category": "health",
-   "headline": "UK implements lifelong smoking ban for anyone under 18",
-   "question": "Will banning tobacco for under‑18s significantly reduce future smoking rates?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Moyes says he knows Everton DNA – can he halt their slump?",
+   "question": "Can a manager's familiarity with a club's culture truly turn around a team's performance?",
+   "source": "BBC Sport"
   },
   {
    "id": "t7",
-   "category": "business",
-   "headline": "Energy price cap rises 26%, increasing bills for millions",
-   "question": "Are price caps an effective tool to protect consumers from energy price spikes?",
-   "source": "BBC News"
+   "category": "sports",
+   "headline": "Arsenal's Rice called the team's 'thermostat' by Arteta",
+   "question": "Is labeling a player as a 'thermostat' effective in highlighting their influence on team dynamics?",
+   "source": "BBC Sport"
   },
   {
    "id": "t8",
-   "category": "trending",
-   "headline": "How many episodes are in the third season of 'P Valley'?",
-   "question": "Does the episode count affect viewer engagement for serialized dramas?",
-   "source": "Google Trends"
+   "category": "business",
+   "headline": "Energy bills rise as price cap jumps 26% for millions",
+   "question": "Are price‑cap increases justified given current energy market pressures?",
+   "source": "BBC News"
   },
   {
    "id": "t9",
-   "category": "tech",
-   "headline": "Top 5 gadgets to watch in 2027: VR glasses, new Xbox, 116‑inch TV",
-   "question": "Will immersive VR devices become mainstream in everyday home entertainment?",
-   "source": "BBC News"
+   "category": "trending",
+   "headline": "Charlotte Flair trending – why is the wrestler back in the spotlight?",
+   "question": "What factors contribute to Charlotte Flair's resurgence in public attention?",
+   "source": "Google Trends"
   }
  ]
 }
